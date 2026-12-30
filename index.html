@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -14,9 +14,6 @@
 @layer properties {
   @supports (((-webkit-hyphens: none)) and (not (margin-trim: block))) or ((-moz-orient: inline) and (not (color: rgb(from red r g b)))) {
     *, :before, :after, ::backdrop {
-      --tw-translate-x: 0;
-      --tw-translate-y: 0;
-      --tw-translate-z: 0;
       --tw-rotate-x: initial;
       --tw-rotate-y: initial;
       --tw-rotate-z: initial;
@@ -73,6 +70,9 @@
       --tw-scale-x: 1;
       --tw-scale-y: 1;
       --tw-scale-z: 1;
+      --tw-translate-x: 0;
+      --tw-translate-y: 0;
+      --tw-translate-z: 0;
     }
   }
 }
@@ -88,7 +88,6 @@
     --color-red-400: oklch(70.4% .191 22.216);
     --color-red-500: oklch(63.7% .237 25.331);
     --color-red-600: oklch(57.7% .245 27.325);
-    --color-orange-400: oklch(75% .183 55.934);
     --color-amber-200: oklch(92.4% .12 95.746);
     --color-amber-300: oklch(87.9% .169 91.605);
     --color-amber-400: oklch(82.8% .189 84.429);
@@ -140,13 +139,10 @@
     --text-3xl--line-height: calc(2.25 / 1.875);
     --text-4xl: 2.25rem;
     --text-4xl--line-height: calc(2.5 / 2.25);
-    --text-5xl: 3rem;
-    --text-5xl--line-height: 1;
     --font-weight-medium: 500;
     --font-weight-semibold: 600;
     --font-weight-bold: 700;
     --tracking-wide: .025em;
-    --tracking-wider: .05em;
     --leading-tight: 1.25;
     --leading-normal: 1.5;
     --leading-relaxed: 1.625;
@@ -452,6 +448,10 @@
     position: relative;
   }
 
+  .static {
+    position: static;
+  }
+
   .inset-0 {
     inset: 0;
   }
@@ -476,32 +476,12 @@
     top: calc(var(--spacing) * 3);
   }
 
-  .top-4 {
-    top: calc(var(--spacing) * 4);
-  }
-
-  .right-2 {
-    right: calc(var(--spacing) * 2);
-  }
-
-  .right-2\.5 {
-    right: calc(var(--spacing) * 2.5);
-  }
-
   .right-3 {
     right: calc(var(--spacing) * 3);
   }
 
-  .right-4 {
-    right: calc(var(--spacing) * 4);
-  }
-
   .bottom-3 {
     bottom: calc(var(--spacing) * 3);
-  }
-
-  .bottom-4 {
-    bottom: calc(var(--spacing) * 4);
   }
 
   .bottom-11 {
@@ -510,10 +490,6 @@
 
   .bottom-12 {
     bottom: calc(var(--spacing) * 12);
-  }
-
-  .left-1 {
-    left: var(--spacing);
   }
 
   .left-2 {
@@ -532,20 +508,12 @@
     left: calc(var(--spacing) * 4);
   }
 
-  .left-5 {
-    left: calc(var(--spacing) * 5);
-  }
-
   .z-10 {
     z-index: 10;
   }
 
   .z-20 {
     z-index: 20;
-  }
-
-  .z-30 {
-    z-index: 30;
   }
 
   .z-50 {
@@ -594,10 +562,6 @@
     margin-inline: auto;
   }
 
-  .my-auto {
-    margin-block: auto;
-  }
-
   .mt-0 {
     margin-top: 0;
   }
@@ -606,16 +570,16 @@
     margin-top: calc(var(--spacing) * .5);
   }
 
+  .mt-1 {
+    margin-top: var(--spacing);
+  }
+
   .mt-2 {
     margin-top: calc(var(--spacing) * 2);
   }
 
   .mt-8 {
     margin-top: calc(var(--spacing) * 8);
-  }
-
-  .mt-14 {
-    margin-top: calc(var(--spacing) * 14);
   }
 
   .mb-0 {
@@ -722,16 +686,8 @@
     height: auto;
   }
 
-  .h-dvh {
-    height: 100dvh;
-  }
-
   .h-full {
     height: 100%;
-  }
-
-  .h-screen {
-    height: 100vh;
   }
 
   .max-h-\[90vh\] {
@@ -778,20 +734,12 @@
     width: 100%;
   }
 
-  .w-px {
-    width: 1px;
-  }
-
   .w-screen {
     width: 100vw;
   }
 
   .max-w-6xl {
     max-width: var(--container-6xl);
-  }
-
-  .max-w-\[54vw\] {
-    max-width: 54vw;
   }
 
   .max-w-\[180px\] {
@@ -830,29 +778,12 @@
     min-width: 0;
   }
 
-  .min-w-\[190px\] {
-    min-width: 190px;
-  }
-
   .flex-1 {
     flex: 1;
   }
 
-  .flex-shrink {
-    flex-shrink: 1;
-  }
-
   .shrink-0 {
     flex-shrink: 0;
-  }
-
-  .border-collapse {
-    border-collapse: collapse;
-  }
-
-  .-translate-x-1 {
-    --tw-translate-x: calc(var(--spacing) * -1);
-    translate: var(--tw-translate-x) var(--tw-translate-y);
   }
 
   .transform {
@@ -901,10 +832,6 @@
 
   .items-center {
     align-items: center;
-  }
-
-  .items-end {
-    align-items: flex-end;
   }
 
   .items-start {
@@ -999,20 +926,12 @@
     column-gap: calc(var(--spacing) * 2.5);
   }
 
-  .gap-x-5 {
-    column-gap: calc(var(--spacing) * 5);
-  }
-
   .gap-y-2 {
     row-gap: calc(var(--spacing) * 2);
   }
 
   .gap-y-2\.5 {
     row-gap: calc(var(--spacing) * 2.5);
-  }
-
-  .gap-y-6 {
-    row-gap: calc(var(--spacing) * 6);
   }
 
   .truncate {
@@ -1374,16 +1293,6 @@
     }
   }
 
-  .bg-black\/85 {
-    background-color: #000000d9;
-  }
-
-  @supports (color: color-mix(in lab, red, red)) {
-    .bg-black\/85 {
-      background-color: color-mix(in oklab, var(--color-black) 85%, transparent);
-    }
-  }
-
   .bg-black\/90 {
     background-color: #000000e6;
   }
@@ -1555,16 +1464,6 @@
   @supports (color: color-mix(in lab, red, red)) {
     .bg-white\/15 {
       background-color: color-mix(in oklab, var(--color-white) 15%, transparent);
-    }
-  }
-
-  .bg-white\/20 {
-    background-color: #fff3;
-  }
-
-  @supports (color: color-mix(in lab, red, red)) {
-    .bg-white\/20 {
-      background-color: color-mix(in oklab, var(--color-white) 20%, transparent);
     }
   }
 
@@ -1746,10 +1645,6 @@
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
 
-  .fill-amber-400 {
-    fill: var(--color-amber-400);
-  }
-
   .stroke-\[2\.8\] {
     stroke-width: 2.8px;
   }
@@ -1760,10 +1655,6 @@
 
   .p-1 {
     padding: var(--spacing);
-  }
-
-  .p-1\.5 {
-    padding: calc(var(--spacing) * 1.5);
   }
 
   .p-2 {
@@ -1822,10 +1713,6 @@
     padding-inline: calc(var(--spacing) * 6);
   }
 
-  .px-7 {
-    padding-inline: calc(var(--spacing) * 7);
-  }
-
   .px-8 {
     padding-inline: calc(var(--spacing) * 8);
   }
@@ -1858,10 +1745,6 @@
     padding-block: calc(var(--spacing) * 4);
   }
 
-  .py-8 {
-    padding-block: calc(var(--spacing) * 8);
-  }
-
   .py-10 {
     padding-block: calc(var(--spacing) * 10);
   }
@@ -1874,20 +1757,8 @@
     padding-top: calc(var(--spacing) * .5);
   }
 
-  .pt-1 {
-    padding-top: var(--spacing);
-  }
-
   .pt-2 {
     padding-top: calc(var(--spacing) * 2);
-  }
-
-  .pb-1 {
-    padding-bottom: var(--spacing);
-  }
-
-  .pb-1\.5 {
-    padding-bottom: calc(var(--spacing) * 1.5);
   }
 
   .pb-2 {
@@ -1916,10 +1787,6 @@
 
   .text-left {
     text-align: left;
-  }
-
-  .text-right {
-    text-align: right;
   }
 
   .font-sans {
@@ -1969,6 +1836,10 @@
     font-size: 11px;
   }
 
+  .text-\[14px\] {
+    font-size: 14px;
+  }
+
   .leading-none {
     --tw-leading: 1;
     line-height: 1;
@@ -2009,11 +1880,6 @@
     letter-spacing: var(--tracking-wide);
   }
 
-  .tracking-wider {
-    --tw-tracking: var(--tracking-wider);
-    letter-spacing: var(--tracking-wider);
-  }
-
   .whitespace-nowrap {
     white-space: nowrap;
   }
@@ -2040,16 +1906,6 @@
 
   .text-cyan-200 {
     color: var(--color-cyan-200);
-  }
-
-  .text-cyan-200\/90 {
-    color: #a2f4fde6;
-  }
-
-  @supports (color: color-mix(in lab, red, red)) {
-    .text-cyan-200\/90 {
-      color: color-mix(in oklab, var(--color-cyan-200) 90%, transparent);
-    }
   }
 
   .text-cyan-300 {
@@ -2084,10 +1940,6 @@
     color: var(--color-neutral-950);
   }
 
-  .text-orange-400 {
-    color: var(--color-orange-400);
-  }
-
   .text-red-300 {
     color: var(--color-red-300);
   }
@@ -2102,16 +1954,6 @@
 
   .text-white {
     color: var(--color-white);
-  }
-
-  .text-white\/50 {
-    color: #ffffff80;
-  }
-
-  @supports (color: color-mix(in lab, red, red)) {
-    .text-white\/50 {
-      color: color-mix(in oklab, var(--color-white) 50%, transparent);
-    }
   }
 
   .text-white\/60 {
@@ -2184,6 +2026,10 @@
     }
   }
 
+  .lowercase {
+    text-transform: lowercase;
+  }
+
   .uppercase {
     text-transform: uppercase;
   }
@@ -2191,10 +2037,6 @@
   .tabular-nums {
     --tw-numeric-spacing: tabular-nums;
     font-variant-numeric: var(--tw-ordinal, ) var(--tw-slashed-zero, ) var(--tw-numeric-figure, ) var(--tw-numeric-spacing, ) var(--tw-numeric-fraction, );
-  }
-
-  .underline {
-    text-decoration-line: underline;
   }
 
   .accent-cyan-400 {
@@ -2241,6 +2083,10 @@
 
   .filter {
     filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+  }
+
+  .filter\! {
+    filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, ) !important;
   }
 
   .transition {
@@ -2304,16 +2150,6 @@
       }
     }
 
-    .hover\:bg-amber-500\/35:hover {
-      background-color: #f99c0059;
-    }
-
-    @supports (color: color-mix(in lab, red, red)) {
-      .hover\:bg-amber-500\/35:hover {
-        background-color: color-mix(in oklab, var(--color-amber-500) 35%, transparent);
-      }
-    }
-
     .hover\:bg-black\/85:hover {
       background-color: #000000d9;
     }
@@ -2331,16 +2167,6 @@
     @supports (color: color-mix(in lab, red, red)) {
       .hover\:bg-cyan-500\/30:hover {
         background-color: color-mix(in oklab, var(--color-cyan-500) 30%, transparent);
-      }
-    }
-
-    .hover\:bg-cyan-500\/35:hover {
-      background-color: #00b7d759;
-    }
-
-    @supports (color: color-mix(in lab, red, red)) {
-      .hover\:bg-cyan-500\/35:hover {
-        background-color: color-mix(in oklab, var(--color-cyan-500) 35%, transparent);
       }
     }
 
@@ -2406,16 +2232,8 @@
       }
     }
 
-    .hover\:text-amber-300:hover {
-      color: var(--color-amber-300);
-    }
-
     .hover\:text-cyan-200:hover {
       color: var(--color-cyan-200);
-    }
-
-    .hover\:text-cyan-300:hover {
-      color: var(--color-cyan-300);
     }
 
     .hover\:text-red-300:hover {
@@ -2477,10 +2295,6 @@
     opacity: .45;
   }
 
-  .disabled\:opacity-60:disabled {
-    opacity: .6;
-  }
-
   @media (min-width: 40rem) {
     .sm\:inset-x-auto {
       inset-inline: auto;
@@ -2536,10 +2350,6 @@
 
     .sm\:w-\[360px\] {
       width: 360px;
-    }
-
-    .sm\:max-w-\[60vw\] {
-      max-width: 60vw;
     }
 
     .sm\:-translate-x-1\/2 {
@@ -2644,17 +2454,9 @@
     .sm\:text-\[32px\] {
       font-size: 32px;
     }
-
-    .sm\:whitespace-normal {
-      white-space: normal;
-    }
   }
 
   @media (min-width: 48rem) {
-    .md\:flex {
-      display: flex;
-    }
-
     .md\:h-7 {
       height: calc(var(--spacing) * 7);
     }
@@ -2682,16 +2484,8 @@
   }
 
   @media (min-width: 64rem) {
-    .lg\:top-3 {
-      top: calc(var(--spacing) * 3);
-    }
-
     .lg\:top-4 {
       top: calc(var(--spacing) * 4);
-    }
-
-    .lg\:right-3 {
-      right: calc(var(--spacing) * 3);
     }
 
     .lg\:right-5 {
@@ -2710,16 +2504,8 @@
       left: auto;
     }
 
-    .lg\:mt-0 {
-      margin-top: 0;
-    }
-
     .lg\:flex {
       display: flex;
-    }
-
-    .lg\:hidden {
-      display: none;
     }
 
     .lg\:h-\[32px\] {
@@ -2742,10 +2528,6 @@
       width: 276px;
     }
 
-    .lg\:max-w-none {
-      max-width: none;
-    }
-
     .lg\:translate-x-0 {
       --tw-translate-x: 0px;
       translate: var(--tw-translate-x) var(--tw-translate-y);
@@ -2765,16 +2547,6 @@
 
     .lg\:gap-4 {
       gap: calc(var(--spacing) * 4);
-    }
-
-    .lg\:bg-black\/80 {
-      background-color: #000c;
-    }
-
-    @supports (color: color-mix(in lab, red, red)) {
-      .lg\:bg-black\/80 {
-        background-color: color-mix(in oklab, var(--color-black) 80%, transparent);
-      }
     }
 
     .lg\:px-4 {
@@ -2867,24 +2639,6 @@
   .animate-pack-in, .animate-star-pop, .animate-finish-in {
     animation: none;
   }
-}
-
-@property --tw-translate-x {
-  syntax: "*";
-  inherits: false;
-  initial-value: 0;
-}
-
-@property --tw-translate-y {
-  syntax: "*";
-  inherits: false;
-  initial-value: 0;
-}
-
-@property --tw-translate-z {
-  syntax: "*";
-  inherits: false;
-  initial-value: 0;
 }
 
 @property --tw-rotate-x {
@@ -3188,6 +2942,24 @@
   inherits: false;
   initial-value: 1;
 }
+
+@property --tw-translate-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-translate-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-translate-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
 /*$vite$:1*/</style>
   </head>
   <body class="bg-black text-white m-0 p-0 overflow-hidden">
@@ -3248,18 +3020,7 @@
 				return localDate.now() - initialTime;
 			};
 		}
-		var taskQueue = [];
-		var timerQueue = [];
-		var taskIdCounter = 1;
-		var currentTask = null;
-		var currentPriorityLevel = 3;
-		var isPerformingWork = !1;
-		var isHostCallbackScheduled = !1;
-		var isHostTimeoutScheduled = !1;
-		var needsPaint = !1;
-		var localSetTimeout = "function" === typeof setTimeout ? setTimeout : null;
-		var localClearTimeout = "function" === typeof clearTimeout ? clearTimeout : null;
-		var localSetImmediate = "undefined" !== typeof setImmediate ? setImmediate : null;
+		var taskQueue = [], timerQueue = [], taskIdCounter = 1, currentTask = null, currentPriorityLevel = 3, isPerformingWork = !1, isHostCallbackScheduled = !1, isHostTimeoutScheduled = !1, needsPaint = !1, localSetTimeout = "function" === typeof setTimeout ? setTimeout : null, localClearTimeout = "function" === typeof clearTimeout ? clearTimeout : null, localSetImmediate = "undefined" !== typeof setImmediate ? setImmediate : null;
 		function advanceTimers(currentTime) {
 			for (var timer = peek(timerQueue); null !== timer;) {
 				if (null === timer.callback) pop(timerQueue);
@@ -3277,10 +3038,7 @@
 				null !== firstTimer && requestHostTimeout(handleTimeout, firstTimer.startTime - currentTime);
 			}
 		}
-		var isMessageLoopRunning = !1;
-		var taskTimeoutID = -1;
-		var frameInterval = 5;
-		var startTime = -1;
+		var isMessageLoopRunning = !1, taskTimeoutID = -1, frameInterval = 5, startTime = -1;
 		function shouldYieldToHost() {
 			return needsPaint ? !0 : exports.unstable_now() - startTime < frameInterval ? !1 : !0;
 		}
@@ -3464,20 +3222,7 @@
 	* LICENSE file in the root directory of this source tree.
 	*/
 	var require_react_production = /* @__PURE__ */ __commonJSMin(((exports) => {
-		var REACT_ELEMENT_TYPE = Symbol.for("react.transitional.element");
-		var REACT_PORTAL_TYPE = Symbol.for("react.portal");
-		var REACT_FRAGMENT_TYPE = Symbol.for("react.fragment");
-		var REACT_STRICT_MODE_TYPE = Symbol.for("react.strict_mode");
-		var REACT_PROFILER_TYPE = Symbol.for("react.profiler");
-		var REACT_CONSUMER_TYPE = Symbol.for("react.consumer");
-		var REACT_CONTEXT_TYPE = Symbol.for("react.context");
-		var REACT_FORWARD_REF_TYPE = Symbol.for("react.forward_ref");
-		var REACT_SUSPENSE_TYPE = Symbol.for("react.suspense");
-		var REACT_MEMO_TYPE = Symbol.for("react.memo");
-		var REACT_LAZY_TYPE = Symbol.for("react.lazy");
-		var REACT_ACTIVITY_TYPE = Symbol.for("react.activity");
-		var REACT_VIEW_TRANSITION_TYPE = Symbol.for("react.view_transition");
-		var MAYBE_ITERATOR_SYMBOL = Symbol.iterator;
+		var REACT_ELEMENT_TYPE = Symbol.for("react.transitional.element"), REACT_PORTAL_TYPE = Symbol.for("react.portal"), REACT_FRAGMENT_TYPE = Symbol.for("react.fragment"), REACT_STRICT_MODE_TYPE = Symbol.for("react.strict_mode"), REACT_PROFILER_TYPE = Symbol.for("react.profiler"), REACT_CONSUMER_TYPE = Symbol.for("react.consumer"), REACT_CONTEXT_TYPE = Symbol.for("react.context"), REACT_FORWARD_REF_TYPE = Symbol.for("react.forward_ref"), REACT_SUSPENSE_TYPE = Symbol.for("react.suspense"), REACT_MEMO_TYPE = Symbol.for("react.memo"), REACT_LAZY_TYPE = Symbol.for("react.lazy"), REACT_ACTIVITY_TYPE = Symbol.for("react.activity"), REACT_VIEW_TRANSITION_TYPE = Symbol.for("react.view_transition"), MAYBE_ITERATOR_SYMBOL = Symbol.iterator;
 		function getIteratorFn(maybeIterable) {
 			if (null === maybeIterable || "object" !== typeof maybeIterable) return null;
 			maybeIterable = MAYBE_ITERATOR_SYMBOL && maybeIterable[MAYBE_ITERATOR_SYMBOL] || maybeIterable["@@iterator"];
@@ -3490,9 +3235,7 @@
 			enqueueForceUpdate: function() {},
 			enqueueReplaceState: function() {},
 			enqueueSetState: function() {}
-		};
-		var assign = Object.assign;
-		var emptyObject = {};
+		}, assign = Object.assign, emptyObject = {};
 		function Component(props, context, updater) {
 			this.props = props;
 			this.context = context;
@@ -3526,8 +3269,7 @@
 			A: null,
 			T: null,
 			S: null
-		};
-		var hasOwnProperty = Object.prototype.hasOwnProperty;
+		}, hasOwnProperty = Object.prototype.hasOwnProperty;
 		function ReactElement(type, key, props) {
 			var refProp = props.ref;
 			return {
@@ -3880,10 +3622,7 @@
 			},
 			p: 0,
 			findDOMNode: null
-		};
-		var REACT_PORTAL_TYPE = Symbol.for("react.portal");
-		var REACT_RECOVERABLE_TYPE = Symbol.for("react.recoverable");
-		var REACT_OPTIMISTIC_KEY = Symbol.for("react.optimistic_key");
+		}, REACT_PORTAL_TYPE = Symbol.for("react.portal"), REACT_RECOVERABLE_TYPE = Symbol.for("react.recoverable"), REACT_OPTIMISTIC_KEY = Symbol.for("react.optimistic_key");
 		function createPortal$1(children, containerInfo, implementation) {
 			var key = 3 < arguments.length && void 0 !== arguments[3] ? arguments[3] : null;
 			return {
@@ -4019,9 +3758,7 @@
 	* LICENSE file in the root directory of this source tree.
 	*/
 	var require_react_dom_client_production = /* @__PURE__ */ __commonJSMin(((exports) => {
-		var Scheduler = require_scheduler();
-		var React = require_react();
-		var ReactDOM = require_react_dom();
+		var Scheduler = require_scheduler(), React = require_react(), ReactDOM = require_react_dom();
 		function formatProdErrorMessage(code) {
 			var url = "https://react.dev/errors/" + code;
 			if (1 < arguments.length) {
@@ -4184,8 +3921,7 @@
 				default: throw Error(formatProdErrorMessage(559));
 			}
 		}
-		var searchTarget = null;
-		var searchBoundary = null;
+		var searchTarget = null, searchBoundary = null;
 		function isFiberPrecedingCheck(child, target, boundary) {
 			return child === boundary ? !0 : child === target ? (searchTarget = child, !0) : !1;
 		}
@@ -4212,26 +3948,9 @@
 			}
 			return null;
 		}
-		var assign = Object.assign;
-		var REACT_LEGACY_ELEMENT_TYPE = Symbol.for("react.element");
-		var REACT_ELEMENT_TYPE = Symbol.for("react.transitional.element");
-		var REACT_PORTAL_TYPE = Symbol.for("react.portal");
-		var REACT_FRAGMENT_TYPE = Symbol.for("react.fragment");
-		var REACT_STRICT_MODE_TYPE = Symbol.for("react.strict_mode");
-		var REACT_PROFILER_TYPE = Symbol.for("react.profiler");
-		var REACT_CONSUMER_TYPE = Symbol.for("react.consumer");
-		var REACT_CONTEXT_TYPE = Symbol.for("react.context");
-		var REACT_FORWARD_REF_TYPE = Symbol.for("react.forward_ref");
-		var REACT_SUSPENSE_TYPE = Symbol.for("react.suspense");
-		var REACT_SUSPENSE_LIST_TYPE = Symbol.for("react.suspense_list");
-		var REACT_MEMO_TYPE = Symbol.for("react.memo");
-		var REACT_LAZY_TYPE = Symbol.for("react.lazy");
-		var REACT_ACTIVITY_TYPE = Symbol.for("react.activity");
-		var REACT_LEGACY_HIDDEN_TYPE = Symbol.for("react.legacy_hidden");
-		var REACT_MEMO_CACHE_SENTINEL = Symbol.for("react.memo_cache_sentinel");
-		var REACT_VIEW_TRANSITION_TYPE = Symbol.for("react.view_transition");
-		var REACT_RECOVERABLE_TYPE = Symbol.for("react.recoverable");
-		var MAYBE_ITERATOR_SYMBOL = Symbol.iterator;
+		var assign = Object.assign, REACT_LEGACY_ELEMENT_TYPE = Symbol.for("react.element"), REACT_ELEMENT_TYPE = Symbol.for("react.transitional.element"), REACT_PORTAL_TYPE = Symbol.for("react.portal"), REACT_FRAGMENT_TYPE = Symbol.for("react.fragment"), REACT_STRICT_MODE_TYPE = Symbol.for("react.strict_mode"), REACT_PROFILER_TYPE = Symbol.for("react.profiler"), REACT_CONSUMER_TYPE = Symbol.for("react.consumer"), REACT_CONTEXT_TYPE = Symbol.for("react.context"), REACT_FORWARD_REF_TYPE = Symbol.for("react.forward_ref"), REACT_SUSPENSE_TYPE = Symbol.for("react.suspense"), REACT_SUSPENSE_LIST_TYPE = Symbol.for("react.suspense_list"), REACT_MEMO_TYPE = Symbol.for("react.memo"), REACT_LAZY_TYPE = Symbol.for("react.lazy");
+		var REACT_ACTIVITY_TYPE = Symbol.for("react.activity"), REACT_LEGACY_HIDDEN_TYPE = Symbol.for("react.legacy_hidden");
+		var REACT_MEMO_CACHE_SENTINEL = Symbol.for("react.memo_cache_sentinel"), REACT_VIEW_TRANSITION_TYPE = Symbol.for("react.view_transition"), REACT_RECOVERABLE_TYPE = Symbol.for("react.recoverable"), MAYBE_ITERATOR_SYMBOL = Symbol.iterator;
 		function getIteratorFn(maybeIterable) {
 			if (null === maybeIterable || "object" !== typeof maybeIterable) return null;
 			maybeIterable = MAYBE_ITERATOR_SYMBOL && maybeIterable[MAYBE_ITERATOR_SYMBOL] || maybeIterable["@@iterator"];
@@ -4270,17 +3989,12 @@
 			}
 			return null;
 		}
-		var isArrayImpl = Array.isArray;
-		var ReactSharedInternals = React.__CLIENT_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE;
-		var ReactDOMSharedInternals = ReactDOM.__DOM_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE;
-		var sharedNotPendingObject = {
+		var isArrayImpl = Array.isArray, ReactSharedInternals = React.__CLIENT_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE, ReactDOMSharedInternals = ReactDOM.__DOM_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE, sharedNotPendingObject = {
 			pending: !1,
 			data: null,
 			method: null,
 			action: null
-		};
-		var valueStack = [];
-		var index = -1;
+		}, valueStack = [], index = -1;
 		function createCursor(defaultValue) {
 			return { current: defaultValue };
 		}
@@ -4292,10 +4006,7 @@
 			valueStack[index] = cursor.current;
 			cursor.current = value;
 		}
-		var contextStackCursor = createCursor(null);
-		var contextFiberStackCursor = createCursor(null);
-		var rootInstanceStackCursor = createCursor(null);
-		var hostTransitionProviderCursor = createCursor(null);
+		var contextStackCursor = createCursor(null), contextFiberStackCursor = createCursor(null), rootInstanceStackCursor = createCursor(null), hostTransitionProviderCursor = createCursor(null);
 		function pushHostContainer(fiber, nextRootInstance) {
 			push(rootInstanceStackCursor, nextRootInstance);
 			push(contextFiberStackCursor, fiber);
@@ -4335,8 +4046,7 @@
 			contextFiberStackCursor.current === fiber && (pop(contextStackCursor), pop(contextFiberStackCursor));
 			hostTransitionProviderCursor.current === fiber && (pop(hostTransitionProviderCursor), HostTransitionContext._currentValue = sharedNotPendingObject);
 		}
-		var prefix;
-		var suffix;
+		var prefix, suffix;
 		function describeBuiltInComponentFrame(name) {
 			if (void 0 === prefix) try {
 				throw Error();
@@ -4457,38 +4167,19 @@
 				return "\nError generating stack: " + x.message + "\n" + x.stack;
 			}
 		}
-		var hasOwnProperty = Object.prototype.hasOwnProperty;
-		var scheduleCallback$3 = Scheduler.unstable_scheduleCallback;
-		var cancelCallback$1 = Scheduler.unstable_cancelCallback;
-		var shouldYield = Scheduler.unstable_shouldYield;
-		var requestPaint = Scheduler.unstable_requestPaint;
-		var now = Scheduler.unstable_now;
-		var getCurrentPriorityLevel = Scheduler.unstable_getCurrentPriorityLevel;
-		var ImmediatePriority = Scheduler.unstable_ImmediatePriority;
-		var UserBlockingPriority = Scheduler.unstable_UserBlockingPriority;
-		var NormalPriority$1 = Scheduler.unstable_NormalPriority;
-		var LowPriority = Scheduler.unstable_LowPriority;
-		var IdlePriority = Scheduler.unstable_IdlePriority;
-		var log$1 = Scheduler.log;
-		var unstable_setDisableYieldValue = Scheduler.unstable_setDisableYieldValue;
-		var rendererID = null;
-		var injectedHook = null;
+		var hasOwnProperty = Object.prototype.hasOwnProperty, scheduleCallback$3 = Scheduler.unstable_scheduleCallback, cancelCallback$1 = Scheduler.unstable_cancelCallback, shouldYield = Scheduler.unstable_shouldYield, requestPaint = Scheduler.unstable_requestPaint, now = Scheduler.unstable_now, getCurrentPriorityLevel = Scheduler.unstable_getCurrentPriorityLevel, ImmediatePriority = Scheduler.unstable_ImmediatePriority, UserBlockingPriority = Scheduler.unstable_UserBlockingPriority, NormalPriority$1 = Scheduler.unstable_NormalPriority, LowPriority = Scheduler.unstable_LowPriority, IdlePriority = Scheduler.unstable_IdlePriority, log$1 = Scheduler.log, unstable_setDisableYieldValue = Scheduler.unstable_setDisableYieldValue, rendererID = null, injectedHook = null;
 		function setIsStrictModeForDevtools(newIsStrictMode) {
 			"function" === typeof log$1 && unstable_setDisableYieldValue(newIsStrictMode);
 			if (injectedHook && "function" === typeof injectedHook.setStrictMode) try {
 				injectedHook.setStrictMode(rendererID, newIsStrictMode);
 			} catch (err) {}
 		}
-		var clz32 = Math.clz32 ? Math.clz32 : clz32Fallback;
-		var log = Math.log;
-		var LN2 = Math.LN2;
+		var clz32 = Math.clz32 ? Math.clz32 : clz32Fallback, log = Math.log, LN2 = Math.LN2;
 		function clz32Fallback(x) {
 			x >>>= 0;
 			return 0 === x ? 32 : 31 - (log(x) / LN2 | 0) | 0;
 		}
-		var nextTransitionUpdateLane = 256;
-		var nextTransitionDeferredLane = 262144;
-		var nextRetryLane = 4194304;
+		var nextTransitionUpdateLane = 256, nextTransitionDeferredLane = 262144, nextRetryLane = 4194304;
 		function getHighestPriorityLanes(lanes) {
 			var pendingSyncLanes = lanes & 42;
 			if (0 !== pendingSyncLanes) return pendingSyncLanes;
@@ -4700,16 +4391,7 @@
 				ReactDOMSharedInternals.p = previousPriority;
 			}
 		}
-		var randomKey = Math.random().toString(36).slice(2);
-		var internalInstanceKey = "__reactFiber$" + randomKey;
-		var internalPropsKey = "__reactProps$" + randomKey;
-		var internalContainerInstanceKey = "__reactContainer$" + randomKey;
-		var internalEventHandlersKey = "__reactEvents$" + randomKey;
-		var internalEventHandlerListenersKey = "__reactListeners$" + randomKey;
-		var internalEventHandlesSetKey = "__reactHandles$" + randomKey;
-		var internalRootNodeResourcesKey = "__reactResources$" + randomKey;
-		var internalHoistableMarker = "__reactMarker$" + randomKey;
-		var internalLoadPendingKey = "__reactLoad$" + randomKey;
+		var randomKey = Math.random().toString(36).slice(2), internalInstanceKey = "__reactFiber$" + randomKey, internalPropsKey = "__reactProps$" + randomKey, internalContainerInstanceKey = "__reactContainer$" + randomKey, internalEventHandlersKey = "__reactEvents$" + randomKey, internalEventHandlerListenersKey = "__reactListeners$" + randomKey, internalEventHandlesSetKey = "__reactHandles$" + randomKey, internalRootNodeResourcesKey = "__reactResources$" + randomKey, internalHoistableMarker = "__reactMarker$" + randomKey, internalLoadPendingKey = "__reactLoad$" + randomKey;
 		function detachDeletedInstance(node) {
 			delete node[internalInstanceKey];
 			delete node[internalPropsKey];
@@ -4759,8 +4441,7 @@
 		function clearPendingLoadOnNode(node) {
 			node[internalLoadPendingKey] = void 0;
 		}
-		var allNativeEvents = /* @__PURE__ */ new Set();
-		var registrationNameDependencies = {};
+		var allNativeEvents = /* @__PURE__ */ new Set(), registrationNameDependencies = {};
 		function registerTwoPhaseEvent(registrationName, dependencies) {
 			registerDirectEvent(registrationName, dependencies);
 			registerDirectEvent(registrationName + "Capture", dependencies);
@@ -4769,9 +4450,7 @@
 			registrationNameDependencies[registrationName] = dependencies;
 			for (registrationName = 0; registrationName < dependencies.length; registrationName++) allNativeEvents.add(dependencies[registrationName]);
 		}
-		var VALID_ATTRIBUTE_NAME_REGEX = RegExp("^[:A-Z_a-z\\u00C0-\\u00D6\\u00D8-\\u00F6\\u00F8-\\u02FF\\u0370-\\u037D\\u037F-\\u1FFF\\u200C-\\u200D\\u2070-\\u218F\\u2C00-\\u2FEF\\u3001-\\uD7FF\\uF900-\\uFDCF\\uFDF0-\\uFFFD][:A-Z_a-z\\u00C0-\\u00D6\\u00D8-\\u00F6\\u00F8-\\u02FF\\u0370-\\u037D\\u037F-\\u1FFF\\u200C-\\u200D\\u2070-\\u218F\\u2C00-\\u2FEF\\u3001-\\uD7FF\\uF900-\\uFDCF\\uFDF0-\\uFFFD\\-.0-9\\u00B7\\u0300-\\u036F\\u203F-\\u2040]*$");
-		var illegalAttributeNameCache = {};
-		var validatedAttributeNameCache = {};
+		var VALID_ATTRIBUTE_NAME_REGEX = RegExp("^[:A-Z_a-z\\u00C0-\\u00D6\\u00D8-\\u00F6\\u00F8-\\u02FF\\u0370-\\u037D\\u037F-\\u1FFF\\u200C-\\u200D\\u2070-\\u218F\\u2C00-\\u2FEF\\u3001-\\uD7FF\\uF900-\\uFDCF\\uFDF0-\\uFFFD][:A-Z_a-z\\u00C0-\\u00D6\\u00D8-\\u00F6\\u00F8-\\u02FF\\u0370-\\u037D\\u037F-\\u1FFF\\u200C-\\u200D\\u2070-\\u218F\\u2C00-\\u2FEF\\u3001-\\uD7FF\\uF900-\\uFDCF\\uFDF0-\\uFFFD\\-.0-9\\u00B7\\u0300-\\u036F\\u203F-\\u2040]*$"), illegalAttributeNameCache = {}, validatedAttributeNameCache = {};
 		function isAttributeNameSafe(attributeName) {
 			if (hasOwnProperty.call(validatedAttributeNameCache, attributeName)) return !0;
 			if (hasOwnProperty.call(illegalAttributeNameCache, attributeName)) return !1;
@@ -5095,8 +4774,7 @@
 			["writingMode", "writing-mode"],
 			["xmlnsXlink", "xmlns:xlink"],
 			["xHeight", "x-height"]
-		]);
-		var isJavaScriptProtocol = /^[\u0000-\u001F ]*j[\r\n\t]*a[\r\n\t]*v[\r\n\t]*a[\r\n\t]*s[\r\n\t]*c[\r\n\t]*r[\r\n\t]*i[\r\n\t]*p[\r\n\t]*t[\r\n\t]*:/i;
+		]), isJavaScriptProtocol = /^[\u0000-\u001F ]*j[\r\n\t]*a[\r\n\t]*v[\r\n\t]*a[\r\n\t]*s[\r\n\t]*c[\r\n\t]*r[\r\n\t]*i[\r\n\t]*p[\r\n\t]*t[\r\n\t]*:/i;
 		function sanitizeURL(url) {
 			return isJavaScriptProtocol.test("" + url) ? "javascript:throw new Error('React has blocked a javascript: URL as a security precaution.')" : url;
 		}
@@ -5107,8 +4785,7 @@
 			nativeEvent.correspondingUseElement && (nativeEvent = nativeEvent.correspondingUseElement);
 			return 3 === nativeEvent.nodeType ? nativeEvent.parentNode : nativeEvent;
 		}
-		var restoreTarget = null;
-		var restoreQueue = null;
+		var restoreTarget = null, restoreQueue = null;
 		function restoreStateOfTarget(target) {
 			var internalInstance = getInstanceFromNode(target);
 			if (internalInstance && (target = internalInstance.stateNode)) {
@@ -5177,8 +4854,7 @@
 			if (stateNode && "function" !== typeof stateNode) throw Error(formatProdErrorMessage(231, registrationName, typeof stateNode));
 			return stateNode;
 		}
-		var canUseDOM = !("undefined" === typeof window || "undefined" === typeof window.document || "undefined" === typeof window.document.createElement);
-		var passiveBrowserEventsSupported = !1;
+		var canUseDOM = !("undefined" === typeof window || "undefined" === typeof window.document || "undefined" === typeof window.document.createElement), passiveBrowserEventsSupported = !1;
 		if (canUseDOM) try {
 			var options = {};
 			Object.defineProperty(options, "passive", { get: function() {
@@ -5189,9 +4865,7 @@
 		} catch (e) {
 			passiveBrowserEventsSupported = !1;
 		}
-		var root = null;
-		var startText = null;
-		var fallbackText = null;
+		var root = null, startText = null, fallbackText = null;
 		function getData() {
 			if (fallbackText) return fallbackText;
 			var start, startValue = startText, startLength = startValue.length, end, endValue = "value" in root ? root.value : root.textContent, endLength = endValue.length;
@@ -5249,17 +4923,10 @@
 			},
 			defaultPrevented: 0,
 			isTrusted: 0
-		};
-		var SyntheticEvent = createSyntheticEvent(EventInterface);
-		var UIEventInterface = assign({}, EventInterface, {
+		}, SyntheticEvent = createSyntheticEvent(EventInterface), UIEventInterface = assign({}, EventInterface, {
 			view: 0,
 			detail: 0
-		});
-		var SyntheticUIEvent = createSyntheticEvent(UIEventInterface);
-		var lastMovementX;
-		var lastMovementY;
-		var lastMouseEvent;
-		var MouseEventInterface = assign({}, UIEventInterface, {
+		}), SyntheticUIEvent = createSyntheticEvent(UIEventInterface), lastMovementX, lastMovementY, lastMouseEvent, MouseEventInterface = assign({}, UIEventInterface, {
 			screenX: 0,
 			screenY: 0,
 			clientX: 0,
@@ -5284,20 +4951,13 @@
 			movementY: function(event) {
 				return "movementY" in event ? event.movementY : lastMovementY;
 			}
-		});
-		var SyntheticMouseEvent = createSyntheticEvent(MouseEventInterface);
-		var SyntheticDragEvent = createSyntheticEvent(assign({}, MouseEventInterface, { dataTransfer: 0 }));
-		var SyntheticFocusEvent = createSyntheticEvent(assign({}, UIEventInterface, { relatedTarget: 0 }));
-		var SyntheticAnimationEvent = createSyntheticEvent(assign({}, EventInterface, {
+		}), SyntheticMouseEvent = createSyntheticEvent(MouseEventInterface), SyntheticDragEvent = createSyntheticEvent(assign({}, MouseEventInterface, { dataTransfer: 0 })), SyntheticFocusEvent = createSyntheticEvent(assign({}, UIEventInterface, { relatedTarget: 0 })), SyntheticAnimationEvent = createSyntheticEvent(assign({}, EventInterface, {
 			animationName: 0,
 			elapsedTime: 0,
 			pseudoElement: 0
-		}));
-		var SyntheticClipboardEvent = createSyntheticEvent(assign({}, EventInterface, { clipboardData: function(event) {
+		})), SyntheticClipboardEvent = createSyntheticEvent(assign({}, EventInterface, { clipboardData: function(event) {
 			return "clipboardData" in event ? event.clipboardData : window.clipboardData;
-		} }));
-		var SyntheticCompositionEvent = createSyntheticEvent(assign({}, EventInterface, { data: 0 }));
-		var normalizeKey = {
+		} })), SyntheticCompositionEvent = createSyntheticEvent(assign({}, EventInterface, { data: 0 })), normalizeKey = {
 			Esc: "Escape",
 			Spacebar: " ",
 			Left: "ArrowLeft",
@@ -5310,8 +4970,7 @@
 			Apps: "ContextMenu",
 			Scroll: "ScrollLock",
 			MozPrintableKey: "Unidentified"
-		};
-		var translateToKey = {
+		}, translateToKey = {
 			8: "Backspace",
 			9: "Tab",
 			12: "Clear",
@@ -5348,8 +5007,7 @@
 			144: "NumLock",
 			145: "ScrollLock",
 			224: "Meta"
-		};
-		var modifierKeyToProp = {
+		}, modifierKeyToProp = {
 			Alt: "altKey",
 			Control: "ctrlKey",
 			Meta: "metaKey",
@@ -5388,8 +5046,7 @@
 			which: function(event) {
 				return "keypress" === event.type ? getEventCharCode(event) : "keydown" === event.type || "keyup" === event.type ? event.keyCode : 0;
 			}
-		}));
-		var SyntheticPointerEvent = createSyntheticEvent(assign({}, MouseEventInterface, {
+		})), SyntheticPointerEvent = createSyntheticEvent(assign({}, MouseEventInterface, {
 			pointerId: 0,
 			width: 0,
 			height: 0,
@@ -5400,9 +5057,7 @@
 			twist: 0,
 			pointerType: 0,
 			isPrimary: 0
-		}));
-		var SyntheticSubmitEvent = createSyntheticEvent(assign({}, EventInterface, { submitter: 0 }));
-		var SyntheticTouchEvent = createSyntheticEvent(assign({}, UIEventInterface, {
+		})), SyntheticSubmitEvent = createSyntheticEvent(assign({}, EventInterface, { submitter: 0 })), SyntheticTouchEvent = createSyntheticEvent(assign({}, UIEventInterface, {
 			touches: 0,
 			targetTouches: 0,
 			changedTouches: 0,
@@ -5411,13 +5066,11 @@
 			ctrlKey: 0,
 			shiftKey: 0,
 			getModifierState: getEventModifierState
-		}));
-		var SyntheticTransitionEvent = createSyntheticEvent(assign({}, EventInterface, {
+		})), SyntheticTransitionEvent = createSyntheticEvent(assign({}, EventInterface, {
 			propertyName: 0,
 			elapsedTime: 0,
 			pseudoElement: 0
-		}));
-		var SyntheticWheelEvent = createSyntheticEvent(assign({}, MouseEventInterface, {
+		})), SyntheticWheelEvent = createSyntheticEvent(assign({}, MouseEventInterface, {
 			deltaX: function(event) {
 				return "deltaX" in event ? event.deltaX : "wheelDeltaX" in event ? -event.wheelDeltaX : 0;
 			},
@@ -5426,25 +5079,18 @@
 			},
 			deltaZ: 0,
 			deltaMode: 0
-		}));
-		var SyntheticToggleEvent = createSyntheticEvent(assign({}, EventInterface, {
+		})), SyntheticToggleEvent = createSyntheticEvent(assign({}, EventInterface, {
 			newState: 0,
 			oldState: 0,
 			source: 0
-		}));
-		var END_KEYCODES = [
+		})), END_KEYCODES = [
 			9,
 			13,
 			27,
 			32
-		];
-		var canUseCompositionEvent = canUseDOM && "CompositionEvent" in window;
-		var documentMode = null;
+		], canUseCompositionEvent = canUseDOM && "CompositionEvent" in window, documentMode = null;
 		canUseDOM && "documentMode" in document && (documentMode = document.documentMode);
-		var canUseTextInputEvent = canUseDOM && "TextEvent" in window && !documentMode;
-		var useFallbackCompositionData = canUseDOM && (!canUseCompositionEvent || documentMode && 8 < documentMode && 11 >= documentMode);
-		var SPACEBAR_CHAR = String.fromCharCode(32);
-		var hasSpaceKeypress = !1;
+		var canUseTextInputEvent = canUseDOM && "TextEvent" in window && !documentMode, useFallbackCompositionData = canUseDOM && (!canUseCompositionEvent || documentMode && 8 < documentMode && 11 >= documentMode), SPACEBAR_CHAR = String.fromCharCode(32), hasSpaceKeypress = !1;
 		function isFallbackCompositionEnd(domEventName, nativeEvent) {
 			switch (domEventName) {
 				case "keyup": return -1 !== END_KEYCODES.indexOf(nativeEvent.keyCode);
@@ -5514,8 +5160,7 @@
 				listeners: inst
 			}));
 		}
-		var activeElement$1 = null;
-		var activeElementInst$1 = null;
+		var activeElement$1 = null, activeElementInst$1 = null;
 		function runEventInBatch(dispatchQueue) {
 			processDispatchQueue(dispatchQueue, 0);
 		}
@@ -5635,11 +5280,7 @@
 			var nodeName = elem && elem.nodeName && elem.nodeName.toLowerCase();
 			return nodeName && ("input" === nodeName && ("text" === elem.type || "search" === elem.type || "tel" === elem.type || "url" === elem.type || "password" === elem.type) || "textarea" === nodeName || "true" === elem.contentEditable);
 		}
-		var skipSelectionChangeEvent = canUseDOM && "documentMode" in document && 11 >= document.documentMode;
-		var activeElement = null;
-		var activeElementInst = null;
-		var lastSelection = null;
-		var mouseDown = !1;
+		var skipSelectionChangeEvent = canUseDOM && "documentMode" in document && 11 >= document.documentMode, activeElement = null, activeElementInst = null, lastSelection = null, mouseDown = !1;
 		function constructSelectEvent(dispatchQueue, nativeEvent, nativeEventTarget) {
 			var doc = nativeEventTarget.window === nativeEventTarget ? nativeEventTarget.document : 9 === nativeEventTarget.nodeType ? nativeEventTarget : nativeEventTarget.ownerDocument;
 			mouseDown || null == activeElement || activeElement !== getActiveElement(doc) || (doc = activeElement, "selectionStart" in doc && hasSelectionCapabilities(doc) ? doc = {
@@ -5670,9 +5311,7 @@
 			transitionstart: makePrefixMap("Transition", "TransitionStart"),
 			transitioncancel: makePrefixMap("Transition", "TransitionCancel"),
 			transitionend: makePrefixMap("Transition", "TransitionEnd")
-		};
-		var prefixedEventNames = {};
-		var style = {};
+		}, prefixedEventNames = {}, style = {};
 		canUseDOM && (style = document.createElement("div").style, "AnimationEvent" in window || (delete vendorPrefixes.animationend.animation, delete vendorPrefixes.animationiteration.animation, delete vendorPrefixes.animationstart.animation), "TransitionEvent" in window || delete vendorPrefixes.transitionend.transition);
 		function getVendorPrefixedEventName(eventName) {
 			if (prefixedEventNames[eventName]) return prefixedEventNames[eventName];
@@ -5681,15 +5320,7 @@
 			for (styleProp in prefixMap) if (prefixMap.hasOwnProperty(styleProp) && styleProp in style) return prefixedEventNames[eventName] = prefixMap[styleProp];
 			return eventName;
 		}
-		var ANIMATION_END = getVendorPrefixedEventName("animationend");
-		var ANIMATION_ITERATION = getVendorPrefixedEventName("animationiteration");
-		var ANIMATION_START = getVendorPrefixedEventName("animationstart");
-		var TRANSITION_RUN = getVendorPrefixedEventName("transitionrun");
-		var TRANSITION_START = getVendorPrefixedEventName("transitionstart");
-		var TRANSITION_CANCEL = getVendorPrefixedEventName("transitioncancel");
-		var TRANSITION_END = getVendorPrefixedEventName("transitionend");
-		var topLevelEventsToReactNames = /* @__PURE__ */ new Map();
-		var simpleEventPluginEvents = "abort auxClick beforeToggle cancel canPlay canPlayThrough click close contextMenu copy cut drag dragEnd dragEnter dragExit dragLeave dragOver dragStart drop durationChange emptied encrypted ended error fullscreenChange fullscreenError gotPointerCapture input invalid keyDown keyPress keyUp load loadedData loadedMetadata loadStart lostPointerCapture mouseDown mouseMove mouseOut mouseOver mouseUp paste pause play playing pointerCancel pointerDown pointerMove pointerOut pointerOver pointerUp progress rateChange reset resize seeked seeking stalled submit suspend timeUpdate touchCancel touchEnd touchStart volumeChange scroll toggle touchMove waiting wheel".split(" ");
+		var ANIMATION_END = getVendorPrefixedEventName("animationend"), ANIMATION_ITERATION = getVendorPrefixedEventName("animationiteration"), ANIMATION_START = getVendorPrefixedEventName("animationstart"), TRANSITION_RUN = getVendorPrefixedEventName("transitionrun"), TRANSITION_START = getVendorPrefixedEventName("transitionstart"), TRANSITION_CANCEL = getVendorPrefixedEventName("transitioncancel"), TRANSITION_END = getVendorPrefixedEventName("transitionend"), topLevelEventsToReactNames = /* @__PURE__ */ new Map(), simpleEventPluginEvents = "abort auxClick beforeToggle cancel canPlay canPlayThrough click close contextMenu copy cut drag dragEnd dragEnter dragExit dragLeave dragOver dragStart drop durationChange emptied encrypted ended error fullscreenChange fullscreenError gotPointerCapture input invalid keyDown keyPress keyUp load loadedData loadedMetadata loadStart lostPointerCapture mouseDown mouseMove mouseOut mouseOver mouseUp paste pause play playing pointerCancel pointerDown pointerMove pointerOut pointerOver pointerUp progress rateChange reset resize seeked seeking stalled submit suspend timeUpdate touchCancel touchEnd touchStart volumeChange scroll toggle touchMove waiting wheel".split(" ");
 		simpleEventPluginEvents.push("scrollEnd");
 		function registerSimpleEvent(domEventName, reactName) {
 			topLevelEventsToReactNames.set(domEventName, reactName);
@@ -5735,10 +5366,7 @@
 				return;
 			}
 			console.error(error);
-		};
-		var concurrentQueues = [];
-		var concurrentQueuesIndex = 0;
-		var concurrentlyUpdatedLanes = 0;
+		}, concurrentQueues = [], concurrentQueuesIndex = 0, concurrentlyUpdatedLanes = 0;
 		function finishQueueingConcurrentUpdates() {
 			for (var endIndex = concurrentQueuesIndex, i = concurrentlyUpdatedLanes = concurrentQueuesIndex = 0; i < endIndex;) {
 				var fiber = concurrentQueues[i];
@@ -5934,15 +5562,7 @@
 				stack: getStackByFiberInDevAndProd(source)
 			};
 		}
-		var forkStack = [];
-		var forkStackIndex = 0;
-		var treeForkProvider = null;
-		var treeForkCount = 0;
-		var idStack = [];
-		var idStackIndex = 0;
-		var treeContextProvider = null;
-		var treeContextId = 1;
-		var treeContextOverflow = "";
+		var forkStack = [], forkStackIndex = 0, treeForkProvider = null, treeForkCount = 0, idStack = [], idStackIndex = 0, treeContextProvider = null, treeContextId = 1, treeContextOverflow = "";
 		function pushTreeFork(workInProgress, totalChildren) {
 			forkStack[forkStackIndex++] = treeForkCount;
 			forkStack[forkStackIndex++] = treeForkProvider;
@@ -5984,12 +5604,7 @@
 			treeContextOverflow = suspendedContext.overflow;
 			treeContextProvider = workInProgress;
 		}
-		var hydrationParentFiber = null;
-		var nextHydratableInstance = null;
-		var isHydrating = !1;
-		var hydrationErrors = null;
-		var rootOrSingletonContext = !1;
-		var HydrationMismatchException = Error(formatProdErrorMessage(519));
+		var hydrationParentFiber = null, nextHydratableInstance = null, isHydrating = !1, hydrationErrors = null, rootOrSingletonContext = !1, HydrationMismatchException = Error(formatProdErrorMessage(519));
 		function throwOnHydrationMismatch(fiber) {
 			queueHydrationError(createCapturedValueAtFiber(Error(formatProdErrorMessage(418, 1 < arguments.length && void 0 !== arguments[1] && arguments[1] ? "text" : "HTML", "")), fiber));
 			throw HydrationMismatchException;
@@ -6086,9 +5701,7 @@
 		function queueHydrationError(error) {
 			null === hydrationErrors ? hydrationErrors = [error] : hydrationErrors.push(error);
 		}
-		var valueCursor = createCursor(null);
-		var currentlyRenderingFiber$1 = null;
-		var lastContextDependency = null;
+		var valueCursor = createCursor(null), currentlyRenderingFiber$1 = null, lastContextDependency = null;
 		function pushProvider(providerFiber, context, nextValue) {
 			push(valueCursor, context._currentValue);
 			context._currentValue = nextValue;
@@ -6229,10 +5842,7 @@
 					return listener();
 				});
 			};
-		};
-		var scheduleCallback$2 = Scheduler.unstable_scheduleCallback;
-		var NormalPriority = Scheduler.unstable_NormalPriority;
-		var CacheContext = {
+		}, scheduleCallback$2 = Scheduler.unstable_scheduleCallback, NormalPriority = Scheduler.unstable_NormalPriority, CacheContext = {
 			$$typeof: REACT_CONTEXT_TYPE,
 			Consumer: null,
 			Provider: null,
@@ -6269,10 +5879,7 @@
 			root.transitionTypes = null;
 			return claimed;
 		}
-		var currentEntangledListeners = null;
-		var currentEntangledPendingCount = 0;
-		var currentEntangledLane = 0;
-		var currentEntangledActionThenable = null;
+		var currentEntangledListeners = null, currentEntangledPendingCount = 0, currentEntangledLane = 0, currentEntangledActionThenable = null;
 		function entangleAsyncAction(transition, thenable) {
 			if (null === currentEntangledListeners) {
 				var entangledListeners = currentEntangledListeners = [];
@@ -6354,10 +5961,7 @@
 				pool: cacheFromPool
 			};
 		}
-		var SuspenseException = Error(formatProdErrorMessage(460));
-		var SuspenseyCommitException = Error(formatProdErrorMessage(474));
-		var SuspenseActionException = Error(formatProdErrorMessage(542));
-		var noopSuspenseyCommitThenable = { then: function() {} };
+		var SuspenseException = Error(formatProdErrorMessage(460)), SuspenseyCommitException = Error(formatProdErrorMessage(474)), SuspenseActionException = Error(formatProdErrorMessage(542)), noopSuspenseyCommitThenable = { then: function() {} };
 		function isThenableResolved(thenable) {
 			thenable = thenable.status;
 			return "fulfilled" === thenable || "rejected" === thenable;
@@ -6419,8 +6023,7 @@
 		function checkIfUseWrappedInAsyncCatch(rejectedReason) {
 			if (rejectedReason === SuspenseException || rejectedReason === SuspenseActionException) throw Error(formatProdErrorMessage(483));
 		}
-		var thenableState$1 = null;
-		var thenableIndexCounter$1 = 0;
+		var thenableState$1 = null, thenableIndexCounter$1 = 0;
 		function unwrapThenable(thenable) {
 			var index = thenableIndexCounter$1;
 			thenableIndexCounter$1 += 1;
@@ -6683,9 +6286,7 @@
 				}
 			};
 		}
-		var reconcileChildFibers = createChildReconciler(!0);
-		var mountChildFibers = createChildReconciler(!1);
-		var hasForceUpdate = !1;
+		var reconcileChildFibers = createChildReconciler(!0), mountChildFibers = createChildReconciler(!1), hasForceUpdate = !1;
 		function initializeUpdateQueue(fiber) {
 			fiber.updateQueue = {
 				baseState: fiber.memoizedState,
@@ -6867,8 +6468,7 @@
 			var callbacks = updateQueue.callbacks;
 			if (null !== callbacks) for (updateQueue.callbacks = null, updateQueue = 0; updateQueue < callbacks.length; updateQueue++) callCallback(callbacks[updateQueue], context);
 		}
-		var currentTreeHiddenStackCursor = createCursor(null);
-		var prevEntangledRenderLanesCursor = createCursor(0);
+		var currentTreeHiddenStackCursor = createCursor(null), prevEntangledRenderLanesCursor = createCursor(0);
 		function pushHiddenContext(fiber, context) {
 			fiber = entangledRenderLanes;
 			push(prevEntangledRenderLanesCursor, fiber);
@@ -6884,8 +6484,7 @@
 			pop(currentTreeHiddenStackCursor);
 			pop(prevEntangledRenderLanesCursor);
 		}
-		var suspenseHandlerStackCursor = createCursor(null);
-		var shellBoundary = null;
+		var suspenseHandlerStackCursor = createCursor(null), shellBoundary = null;
 		function pushPrimaryTreeSuspenseHandler(handler) {
 			var current = handler.alternate;
 			push(suspenseStackCursor, suspenseStackCursor.current & 1);
@@ -6941,17 +6540,7 @@
 			}
 			return null;
 		}
-		var renderLanes = 0;
-		var currentlyRenderingFiber = null;
-		var currentHook = null;
-		var workInProgressHook = null;
-		var didScheduleRenderPhaseUpdate = !1;
-		var didScheduleRenderPhaseUpdateDuringThisPass = !1;
-		var shouldDoubleInvokeUserFnsInHooksDEV = !1;
-		var localIdCounter = 0;
-		var thenableIndexCounter = 0;
-		var thenableState = null;
-		var globalClientIdCounter = 0;
+		var renderLanes = 0, currentlyRenderingFiber = null, currentHook = null, workInProgressHook = null, didScheduleRenderPhaseUpdate = !1, didScheduleRenderPhaseUpdateDuringThisPass = !1, shouldDoubleInvokeUserFnsInHooksDEV = !1, localIdCounter = 0, thenableIndexCounter = 0, thenableState = null, globalClientIdCounter = 0;
 		function throwInvalidHookError() {
 			throw Error(formatProdErrorMessage(321));
 		}
@@ -7791,8 +7380,7 @@
 			useMemoCache: throwInvalidHookError,
 			useCacheRefresh: throwInvalidHookError,
 			useEffectEvent: throwInvalidHookError
-		};
-		var HooksDispatcherOnMount = {
+		}, HooksDispatcherOnMount = {
 			readContext,
 			use,
 			useCallback: function(callback, deps) {
@@ -7936,8 +7524,7 @@
 					return ref.impl.apply(void 0, arguments);
 				};
 			}
-		};
-		var HooksDispatcherOnUpdate = {
+		}, HooksDispatcherOnUpdate = {
 			readContext,
 			use,
 			useCallback: updateCallback,
@@ -7971,8 +7558,7 @@
 			useMemoCache,
 			useCacheRefresh: updateRefresh,
 			useEffectEvent: updateEvent
-		};
-		var HooksDispatcherOnRerender = {
+		}, HooksDispatcherOnRerender = {
 			readContext,
 			use,
 			useCallback: updateCallback,
@@ -8175,8 +7761,7 @@
 			} while (null !== sourceFiber);
 			return !1;
 		}
-		var SelectiveHydrationException = Error(formatProdErrorMessage(461));
-		var didReceiveUpdate = !1;
+		var SelectiveHydrationException = Error(formatProdErrorMessage(461)), didReceiveUpdate = !1;
 		function reconcileChildren(current, workInProgress, nextChildren, renderLanes) {
 			workInProgress.child = null === current ? mountChildFibers(workInProgress, null, nextChildren, renderLanes) : reconcileChildFibers(workInProgress, current.child, nextChildren, renderLanes);
 		}
@@ -9507,8 +9092,7 @@
 				captureCommitPhaseError(finishedWork, finishedWork.return, error);
 			}
 		}
-		var shouldStartViewTransition = !1;
-		var appearingViewTransitions = null;
+		var shouldStartViewTransition = !1, appearingViewTransitions = null;
 		function trackEnterViewTransitions(placement) {
 			if (30 === placement.tag || 0 !== (placement.subtreeFlags & 33554432)) shouldStartViewTransition = !0;
 		}
@@ -9673,16 +9257,7 @@
 				changedParent = changedParent.sibling;
 			}
 		}
-		var offscreenSubtreeIsHidden = !1;
-		var offscreenSubtreeWasHidden = !1;
-		var offscreenDirectParentIsHidden = !1;
-		var needsFormReset = !1;
-		var PossiblyWeakSet = "function" === typeof WeakSet ? WeakSet : Set;
-		var nextEffect = null;
-		var viewTransitionContextChanged = !1;
-		var inUpdateViewTransition = !1;
-		var rootViewTransitionAffected = !1;
-		var rootViewTransitionNameCanceled = !1;
+		var offscreenSubtreeIsHidden = !1, offscreenSubtreeWasHidden = !1, offscreenDirectParentIsHidden = !1, needsFormReset = !1, PossiblyWeakSet = "function" === typeof WeakSet ? WeakSet : Set, nextEffect = null, viewTransitionContextChanged = !1, inUpdateViewTransition = !1, rootViewTransitionAffected = !1, rootViewTransitionNameCanceled = !1;
 		function commitBeforeMutationEffects(root, firstChild, committedLanes) {
 			root = root.containerInfo;
 			eventsEnabled = _enabled;
@@ -9981,8 +9556,7 @@
 			fiber.stateNode = null;
 			fiber.updateQueue = null;
 		}
-		var hostParent = null;
-		var hostParentIsContainer = !1;
+		var hostParent = null, hostParentIsContainer = !1;
 		function recursivelyTraverseDeletionEffects(finishedRoot, nearestMountedAncestor, parent) {
 			for (parent = parent.child; null !== parent;) commitDeletionEffectsOnFiber(finishedRoot, nearestMountedAncestor, parent), parent = parent.sibling;
 		}
@@ -10655,7 +10229,7 @@
 				case 22:
 					_finishedWork$memoize2 = finishedWork.stateNode;
 					id = finishedWork.alternate;
-					null !== finishedWork.memoizedState ? (isViewTransitionEligible && null !== id && null === id.memoizedState && restoreEnterOrExitViewTransitions(id), _finishedWork$memoize2._visibility & 2 ? recursivelyTraversePassiveMountEffects(finishedRoot, finishedWork, committedLanes, committedTransitions) : recursivelyTraverseAtomicPassiveEffects(finishedRoot, finishedWork)) : (isViewTransitionEligible && null !== id && null !== id.memoizedState && restoreEnterOrExitViewTransitions(finishedWork), _finishedWork$memoize2._visibility & 2 ? recursivelyTraversePassiveMountEffects(finishedRoot, finishedWork, committedLanes, committedTransitions) : (_finishedWork$memoize2._visibility |= 2, recursivelyTraverseReconnectPassiveEffects(finishedRoot, finishedWork, committedLanes, committedTransitions, 0 !== (finishedWork.subtreeFlags & 10256) || !1)));
+					null !== finishedWork.memoizedState ? (isViewTransitionEligible && null !== id && null === id.memoizedState && restoreEnterOrExitViewTransitions(id), _finishedWork$memoize2._visibility & 2 ? recursivelyTraversePassiveMountEffects(finishedRoot, finishedWork, committedLanes, committedTransitions) : recursivelyTraverseAtomicPassiveEffects(finishedRoot, finishedWork)) : (isViewTransitionEligible && null !== id && null !== id.memoizedState && restoreEnterOrExitViewTransitions(finishedWork), _finishedWork$memoize2._visibility & 2 ? recursivelyTraversePassiveMountEffects(finishedRoot, finishedWork, committedLanes, committedTransitions) : (_finishedWork$memoize2._visibility |= 2, recursivelyTraverseReconnectPassiveEffects(finishedRoot, finishedWork, committedLanes, committedTransitions, 0 !== (finishedWork.subtreeFlags & 10256))));
 					flags & 2048 && commitOffscreenPassiveMountEffects(id, finishedWork);
 					break;
 				case 24:
@@ -10670,7 +10244,7 @@
 			}
 		}
 		function recursivelyTraverseReconnectPassiveEffects(finishedRoot$jscomp$0, parentFiber, committedLanes$jscomp$0, committedTransitions$jscomp$0, includeWorkInProgressEffects) {
-			includeWorkInProgressEffects = includeWorkInProgressEffects && (0 !== (parentFiber.subtreeFlags & 10256) || !1);
+			includeWorkInProgressEffects = includeWorkInProgressEffects && 0 !== (parentFiber.subtreeFlags & 10256);
 			for (parentFiber = parentFiber.child; null !== parentFiber;) {
 				var finishedRoot = finishedRoot$jscomp$0, finishedWork = parentFiber, committedLanes = committedLanes$jscomp$0, committedTransitions = committedTransitions$jscomp$0, flags = finishedWork.flags;
 				switch (finishedWork.tag) {
@@ -10864,44 +10438,7 @@
 			cacheSignal: function() {
 				return readContext(CacheContext).controller.signal;
 			}
-		};
-		var PossiblyWeakMap = "function" === typeof WeakMap ? WeakMap : Map;
-		var executionContext = 0;
-		var workInProgressRoot = null;
-		var workInProgress = null;
-		var workInProgressRootRenderLanes = 0;
-		var workInProgressSuspendedReason = 0;
-		var workInProgressThrownValue = null;
-		var workInProgressRootDidSkipSuspendedSiblings = !1;
-		var workInProgressRootIsPrerendering = !1;
-		var workInProgressRootDidAttachPingListener = !1;
-		var entangledRenderLanes = 0;
-		var workInProgressRootExitStatus = 0;
-		var workInProgressRootSkippedLanes = 0;
-		var workInProgressRootInterleavedUpdatedLanes = 0;
-		var workInProgressRootPingedLanes = 0;
-		var workInProgressDeferredLane = 0;
-		var workInProgressSuspendedRetryLanes = 0;
-		var workInProgressRootConcurrentErrors = null;
-		var workInProgressRootRecoverableErrors = null;
-		var workInProgressRootDidIncludeRecursiveRenderUpdate = !1;
-		var globalMostRecentFallbackTime = 0;
-		var globalMostRecentTransitionTime = 0;
-		var workInProgressRootRenderTargetTime = 1e400;
-		var workInProgressTransitions = null;
-		var legacyErrorBoundariesThatAlreadyFailed = null;
-		var pendingEffectsStatus = 0;
-		var pendingEffectsRoot = null;
-		var pendingFinishedWork = null;
-		var pendingEffectsLanes = 0;
-		var pendingEffectsRemainingLanes = 0;
-		var pendingPassiveTransitions = null;
-		var pendingRecoverableErrors = null;
-		var pendingViewTransition = null;
-		var pendingViewTransitionEvents = null;
-		var pendingTransitionTypes = null;
-		var nestedUpdateCount = 0;
-		var rootWithNestedUpdates = null;
+		}, PossiblyWeakMap = "function" === typeof WeakMap ? WeakMap : Map, executionContext = 0, workInProgressRoot = null, workInProgress = null, workInProgressRootRenderLanes = 0, workInProgressSuspendedReason = 0, workInProgressThrownValue = null, workInProgressRootDidSkipSuspendedSiblings = !1, workInProgressRootIsPrerendering = !1, workInProgressRootDidAttachPingListener = !1, entangledRenderLanes = 0, workInProgressRootExitStatus = 0, workInProgressRootSkippedLanes = 0, workInProgressRootInterleavedUpdatedLanes = 0, workInProgressRootPingedLanes = 0, workInProgressDeferredLane = 0, workInProgressSuspendedRetryLanes = 0, workInProgressRootConcurrentErrors = null, workInProgressRootRecoverableErrors = null, workInProgressRootDidIncludeRecursiveRenderUpdate = !1, globalMostRecentFallbackTime = 0, globalMostRecentTransitionTime = 0, workInProgressRootRenderTargetTime = 1e400, workInProgressTransitions = null, legacyErrorBoundariesThatAlreadyFailed = null, pendingEffectsStatus = 0, pendingEffectsRoot = null, pendingFinishedWork = null, pendingEffectsLanes = 0, pendingEffectsRemainingLanes = 0, pendingPassiveTransitions = null, pendingRecoverableErrors = null, pendingViewTransition = null, pendingViewTransitionEvents = null, pendingTransitionTypes = null, nestedUpdateCount = 0, rootWithNestedUpdates = null;
 		function requestUpdateLane() {
 			return 0 !== (executionContext & 2) && 0 !== workInProgressRootRenderLanes ? workInProgressRootRenderLanes & -workInProgressRootRenderLanes : null !== ReactSharedInternals.T ? requestTransitionLane() : resolveUpdatePriority();
 		}
@@ -11653,12 +11190,7 @@
 		function scheduleCallback$1(priorityLevel, callback) {
 			return scheduleCallback$3(priorityLevel, callback);
 		}
-		var firstScheduledRoot = null;
-		var lastScheduledRoot = null;
-		var didScheduleMicrotask = !1;
-		var mightHavePendingSyncWork = !1;
-		var isFlushingWork = !1;
-		var currentEventTransitionLane = 0;
+		var firstScheduledRoot = null, lastScheduledRoot = null, didScheduleMicrotask = !1, mightHavePendingSyncWork = !1, isFlushingWork = !1, currentEventTransitionLane = 0;
 		function ensureRootIsScheduled(root) {
 			root !== lastScheduledRoot && null === root.next && (null === lastScheduledRoot ? firstScheduledRoot = lastScheduledRoot = root : lastScheduledRoot = lastScheduledRoot.next = root);
 			mightHavePendingSyncWork = !0;
@@ -11836,8 +11368,7 @@
 		registerTwoPhaseEvent("onCompositionEnd", "compositionend focusout keydown keypress keyup mousedown".split(" "));
 		registerTwoPhaseEvent("onCompositionStart", "compositionstart focusout keydown keypress keyup mousedown".split(" "));
 		registerTwoPhaseEvent("onCompositionUpdate", "compositionupdate focusout keydown keypress keyup mousedown".split(" "));
-		var mediaEventTypes = "abort canplay canplaythrough durationchange emptied encrypted ended error loadeddata loadedmetadata loadstart pause play playing progress ratechange resize seeked seeking stalled suspend timeupdate volumechange waiting".split(" ");
-		var nonDelegatedEvents = new Set("beforetoggle cancel close invalid load scroll scrollend toggle".split(" ").concat(mediaEventTypes));
+		var mediaEventTypes = "abort canplay canplaythrough durationchange emptied encrypted ended error loadeddata loadedmetadata loadstart pause play playing progress ratechange resize seeked seeking stalled suspend timeupdate volumechange waiting".split(" "), nonDelegatedEvents = new Set("beforetoggle cancel close invalid load scroll scrollend toggle".split(" ").concat(mediaEventTypes));
 		function processDispatchQueue(dispatchQueue, eventSystemFlags) {
 			eventSystemFlags = 0 !== (eventSystemFlags & 4);
 			for (var i = 0; i < dispatchQueue.length; i++) {
@@ -12180,8 +11711,7 @@
 				listeners
 			});
 		}
-		var NORMALIZE_NEWLINES_REGEX = /\r\n?/g;
-		var NORMALIZE_NULL_AND_REPLACEMENT_REGEX = /\u0000|\uFFFD/g;
+		var NORMALIZE_NEWLINES_REGEX = /\r\n?/g, NORMALIZE_NULL_AND_REPLACEMENT_REGEX = /\u0000|\uFFFD/g;
 		function normalizeMarkupForTextOrAttribute(markup) {
 			return ("string" === typeof markup ? markup : "" + markup).replace(NORMALIZE_NEWLINES_REGEX, "\n").replace(NORMALIZE_NULL_AND_REPLACEMENT_REGEX, "");
 		}
@@ -12771,8 +12301,7 @@
 			}
 			return navigator.connection && (count = navigator.connection.downlink, "number" === typeof count) ? count : 5;
 		}
-		var eventsEnabled = null;
-		var selectionInformation = null;
+		var eventsEnabled = null, selectionInformation = null;
 		function getOwnerDocumentFromRootContainer(rootContainerElement) {
 			return 9 === rootContainerElement.nodeType ? rootContainerElement : rootContainerElement.ownerDocument;
 		}
@@ -12813,11 +12342,7 @@
 			currentPopstateTransitionEvent = null;
 			return !1;
 		}
-		var scheduleTimeout = "function" === typeof setTimeout ? setTimeout : void 0;
-		var cancelTimeout = "function" === typeof clearTimeout ? clearTimeout : void 0;
-		var localPromise = "function" === typeof Promise ? Promise : void 0;
-		var localRequestAnimationFrame = "function" === typeof requestAnimationFrame ? requestAnimationFrame : scheduleTimeout;
-		var scheduleMicrotask = "function" === typeof queueMicrotask ? queueMicrotask : "undefined" !== typeof localPromise ? function(callback) {
+		var scheduleTimeout = "function" === typeof setTimeout ? setTimeout : void 0, cancelTimeout = "function" === typeof clearTimeout ? clearTimeout : void 0, localPromise = "function" === typeof Promise ? Promise : void 0, localRequestAnimationFrame = "function" === typeof requestAnimationFrame ? requestAnimationFrame : scheduleTimeout, scheduleMicrotask = "function" === typeof queueMicrotask ? queueMicrotask : "undefined" !== typeof localPromise ? function(callback) {
 			return localPromise.resolve(null).then(callback).catch(handleErrorInNextTick);
 		} : scheduleTimeout;
 		function handleErrorInNextTick(error) {
@@ -13168,8 +12693,7 @@
 			observer.unobserve(child);
 			return !1;
 		}
-		var pendingIntersectionUnobserves = [];
-		var intersectionUnobserveScheduled = !1;
+		var pendingIntersectionUnobserves = [], intersectionUnobserveScheduled = !1;
 		function schedulePendingIntersectionUnobserve(fragmentInstance, observer, instance) {
 			pendingIntersectionUnobserves.push({
 				fragmentInstance,
@@ -13524,8 +13048,7 @@
 			for (var attributes = instance.attributes; attributes.length;) instance.removeAttributeNode(attributes[0]);
 			detachDeletedInstance(instance);
 		}
-		var preloadPropsMap = /* @__PURE__ */ new Map();
-		var preconnectsSet = /* @__PURE__ */ new Set();
+		var preloadPropsMap = /* @__PURE__ */ new Map(), preconnectsSet = /* @__PURE__ */ new Set();
 		function getHoistableRoot(container) {
 			if ("function" === typeof container.getRootNode) {
 				var rootNode = container.getRootNode();
@@ -14301,14 +13824,7 @@
 				default: return 32;
 			}
 		}
-		var hasScheduledReplayAttempt = !1;
-		var queuedFocus = null;
-		var queuedDrag = null;
-		var queuedMouse = null;
-		var queuedPointers = /* @__PURE__ */ new Map();
-		var queuedPointerCaptures = /* @__PURE__ */ new Map();
-		var queuedExplicitHydrationTargets = [];
-		var discreteReplayableEvents = "mousedown mouseup touchcancel touchend touchstart auxclick dblclick pointercancel pointerdown pointerup dragend dragstart drop compositionend compositionstart keydown keypress keyup input textInput copy cut paste click change contextmenu reset".split(" ");
+		var hasScheduledReplayAttempt = !1, queuedFocus = null, queuedDrag = null, queuedMouse = null, queuedPointers = /* @__PURE__ */ new Map(), queuedPointerCaptures = /* @__PURE__ */ new Map(), queuedExplicitHydrationTargets = [], discreteReplayableEvents = "mousedown mouseup touchcancel touchend touchstart auxclick dblclick pointercancel pointerdown pointerup dragend dragstart drop compositionend compositionstart keydown keypress keyup input textInput copy cut paste click change contextmenu reset".split(" ");
 		function clearIfContinuousEvent(domEventName, nativeEvent) {
 			switch (domEventName) {
 				case "focusin":
@@ -14625,13 +14141,13 @@
 		strokeLinejoin: "round"
 	};
 	// node_modules/lucide-react/dist/esm/Icon.js
-	var import_react = require_react();
 	/**
 	* @license lucide-react v0.546.0 - ISC
 	*
 	* This source code is licensed under the ISC license.
 	* See the LICENSE file in the root directory of this source tree.
 	*/
+	var import_react = require_react();
 	var Icon = import_react.forwardRef(({ color = "currentColor", size = 24, strokeWidth = 2, absoluteStrokeWidth, className = "", children, iconNode, ...rest }, ref) => import_react.createElement("svg", {
 		ref,
 		...defaultAttributes,
@@ -14754,26 +14270,6 @@
 	* This source code is licensed under the ISC license.
 	* See the LICENSE file in the root directory of this source tree.
 	*/
-	var ExternalLink = createLucideIcon("external-link", [
-		["path", {
-			d: "M15 3h6v6",
-			key: "1q9fwt"
-		}],
-		["path", {
-			d: "M10 14 21 3",
-			key: "gplh6r"
-		}],
-		["path", {
-			d: "M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6",
-			key: "a6xqqp"
-		}]
-	]);
-	/**
-	* @license lucide-react v0.546.0 - ISC
-	*
-	* This source code is licensed under the ISC license.
-	* See the LICENSE file in the root directory of this source tree.
-	*/
 	var FileText = createLucideIcon("file-text", [
 		["path", {
 			d: "M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z",
@@ -14794,28 +14290,6 @@
 		["path", {
 			d: "M16 17H8",
 			key: "z1uh3a"
-		}]
-	]);
-	/**
-	* @license lucide-react v0.546.0 - ISC
-	*
-	* This source code is licensed under the ISC license.
-	* See the LICENSE file in the root directory of this source tree.
-	*/
-	var Globe = createLucideIcon("globe", [
-		["circle", {
-			cx: "12",
-			cy: "12",
-			r: "10",
-			key: "1mglay"
-		}],
-		["path", {
-			d: "M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20",
-			key: "13o1zl"
-		}],
-		["path", {
-			d: "M2 12h20",
-			key: "9i4pu4"
 		}]
 	]);
 	/**
@@ -14856,28 +14330,6 @@
 		["path", {
 			d: "m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21",
 			key: "1xmnt7"
-		}]
-	]);
-	/**
-	* @license lucide-react v0.546.0 - ISC
-	*
-	* This source code is licensed under the ISC license.
-	* See the LICENSE file in the root directory of this source tree.
-	*/
-	var Info = createLucideIcon("info", [
-		["circle", {
-			cx: "12",
-			cy: "12",
-			r: "10",
-			key: "1mglay"
-		}],
-		["path", {
-			d: "M12 16v-4",
-			key: "1dtifu"
-		}],
-		["path", {
-			d: "M12 8h.01",
-			key: "e9boi3"
 		}]
 	]);
 	/**
@@ -14970,50 +14422,6 @@
 	* This source code is licensed under the ISC license.
 	* See the LICENSE file in the root directory of this source tree.
 	*/
-	var Menu = createLucideIcon("menu", [
-		["path", {
-			d: "M4 5h16",
-			key: "1tepv9"
-		}],
-		["path", {
-			d: "M4 12h16",
-			key: "1lakjw"
-		}],
-		["path", {
-			d: "M4 19h16",
-			key: "1djgab"
-		}]
-	]);
-	/**
-	* @license lucide-react v0.546.0 - ISC
-	*
-	* This source code is licensed under the ISC license.
-	* See the LICENSE file in the root directory of this source tree.
-	*/
-	var Minimize2 = createLucideIcon("minimize-2", [
-		["path", {
-			d: "m14 10 7-7",
-			key: "oa77jy"
-		}],
-		["path", {
-			d: "M20 10h-6V4",
-			key: "mjg0md"
-		}],
-		["path", {
-			d: "m3 21 7-7",
-			key: "tjx5ai"
-		}],
-		["path", {
-			d: "M4 14h6v6",
-			key: "rmj7iw"
-		}]
-	]);
-	/**
-	* @license lucide-react v0.546.0 - ISC
-	*
-	* This source code is licensed under the ISC license.
-	* See the LICENSE file in the root directory of this source tree.
-	*/
 	var Printer = createLucideIcon("printer", [
 		["path", {
 			d: "M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2",
@@ -15038,61 +14446,12 @@
 	* This source code is licensed under the ISC license.
 	* See the LICENSE file in the root directory of this source tree.
 	*/
-	var RotateCcw = createLucideIcon("rotate-ccw", [["path", {
-		d: "M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8",
-		key: "1357e3"
-	}], ["path", {
-		d: "M3 3v5h5",
-		key: "1xhq8a"
-	}]]);
-	/**
-	* @license lucide-react v0.546.0 - ISC
-	*
-	* This source code is licensed under the ISC license.
-	* See the LICENSE file in the root directory of this source tree.
-	*/
 	var RotateCw = createLucideIcon("rotate-cw", [["path", {
 		d: "M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8",
 		key: "1p45f6"
 	}], ["path", {
 		d: "M21 3v5h-5",
 		key: "1q7to0"
-	}]]);
-	/**
-	* @license lucide-react v0.546.0 - ISC
-	*
-	* This source code is licensed under the ISC license.
-	* See the LICENSE file in the root directory of this source tree.
-	*/
-	var Sparkles = createLucideIcon("sparkles", [
-		["path", {
-			d: "M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z",
-			key: "1s2grr"
-		}],
-		["path", {
-			d: "M20 2v4",
-			key: "1rf3ol"
-		}],
-		["path", {
-			d: "M22 4h-4",
-			key: "gwowj6"
-		}],
-		["circle", {
-			cx: "4",
-			cy: "20",
-			r: "2",
-			key: "6kqj1y"
-		}]
-	]);
-	/**
-	* @license lucide-react v0.546.0 - ISC
-	*
-	* This source code is licensed under the ISC license.
-	* See the LICENSE file in the root directory of this source tree.
-	*/
-	var Star = createLucideIcon("star", [["path", {
-		d: "M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z",
-		key: "r04s7s"
 	}]]);
 	/**
 	* @license lucide-react v0.546.0 - ISC
@@ -17527,7 +16886,7 @@
 					className: "pointer-events-none absolute inset-0 z-10 flex flex-col items-center justify-between py-4 sm:py-6 px-4 gap-2",
 					children: [
 						/* @__PURE__ */ import_jsx_runtime.jsx("div", {
-							className: "shrink-0 mt-14 lg:mt-0 bg-black text-white font-bold text-2xl sm:text-4xl px-6 py-2 rounded-2xl shadow-xl",
+							className: "shrink-0 mt-1 bg-black text-white font-bold text-2xl sm:text-4xl px-6 py-2 rounded-2xl shadow-xl",
 							children: /* @__PURE__ */ import_jsx_runtime.jsx("span", {
 								style: { fontFamily: "\"Noto Sans TC\", \"PingFang TC\", \"Microsoft JhengHei\", \"Trebuchet MS\", sans-serif" },
 								children: activePack.name
@@ -17602,17 +16961,6 @@
 						})
 					]
 				}),
-				(screen === "TITLE" || screen === "PACK_SELECT") && /* @__PURE__ */ import_jsx_runtime.jsx("button", {
-					type: "button",
-					onClick: () => {
-						activateAudio();
-						soundEngine.playSwosh();
-						setShowHelpPanel((v) => !v);
-					},
-					className: "absolute bottom-4 right-4 z-20 bg-black text-white font-bold text-2xl sm:text-3xl px-5 py-2 rounded-xl hover:bg-neutral-800 transition cursor-pointer shadow-lg focus-visible:outline-2 focus-visible:outline-amber-400",
-					style: { fontFamily: "Georgia, \"Times New Roman\", serif" },
-					children: "Help"
-				}),
 				(screen === "TITLE" || screen === "PACK_SELECT") && showHelpPanel && /* @__PURE__ */ import_jsx_runtime.jsx("div", {
 					role: "dialog",
 					"aria-modal": "true",
@@ -17667,7 +17015,7 @@
 					})
 				}),
 				(screen === "PLAYING" || screen === "FINISH") && /* @__PURE__ */ import_jsx_runtime.jsxs(import_jsx_runtime.Fragment, { children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-					className: "pointer-events-none absolute top-2.5 lg:top-4 left-2.5 sm:left-4 lg:left-5 z-10 flex flex-row flex-wrap lg:flex-col items-center lg:items-start gap-1.5 sm:gap-2 lg:gap-2.5 max-w-[54vw] sm:max-w-[60vw] lg:max-w-none",
+					className: "pointer-events-none absolute top-2.5 lg:top-4 left-2.5 sm:left-4 lg:left-5 z-10 flex flex-row flex-wrap lg:flex-col items-center lg:items-start gap-1.5 sm:gap-2 lg:gap-2.5",
 					children: [
 						/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 							"data-testid": "level-label",
@@ -18906,149 +18254,18 @@
 			})
 		});
 	}
-	function AboutModal({ lang, onGoHome, onGoLevelList, onClose }) {
-		return /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-			className: "fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-4",
-			role: "dialog",
-			"aria-modal": "true",
-			"aria-labelledby": "about-modal-title",
-			onClick: (e) => {
-				if (e.target === e.currentTarget) onClose();
-			},
-			children: /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-				className: "relative bg-neutral-900 border border-white/20 rounded-2xl max-w-md w-full p-6 shadow-2xl text-left flex flex-col gap-4 max-h-[90vh] overflow-y-auto",
-				children: [
-					/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-						className: "flex items-center justify-between border-b border-white/10 pb-3",
-						children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-							className: "flex items-center gap-2",
-							children: [/* @__PURE__ */ import_jsx_runtime.jsx(Info, { className: "w-5 h-5 text-amber-400" }), /* @__PURE__ */ import_jsx_runtime.jsx("h2", {
-								id: "about-modal-title",
-								className: "text-lg font-bold text-white",
-								children: lang === "zh" ? "關於 Connection 與作者" : "About Connection"
-							})]
-						}), /* @__PURE__ */ import_jsx_runtime.jsx("button", {
-							type: "button",
-							onClick: onClose,
-							"aria-label": lang === "zh" ? "關閉關於視窗" : "Close about dialog",
-							className: "text-white/60 hover:text-white p-1 rounded-lg hover:bg-white/10 transition cursor-pointer",
-							children: /* @__PURE__ */ import_jsx_runtime.jsx(X, { className: "w-5 h-5" })
-						})]
-					}),
-					/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-						className: "text-xs text-white/80 space-y-3 leading-relaxed",
-						children: [
-							/* @__PURE__ */ import_jsx_runtime.jsx("p", { children: lang === "zh" ? "《Connection》是著名的網路工程師兼創作者 Ivan Kuckir（ivan@kuckir.com）於 2013 年開發的原創經典益智遊戲。" : "Connection is an original logic puzzle game developed by the legendary programmer Ivan Kuckir in 2013." }),
-							/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-								className: "p-3 bg-white/5 rounded-xl border border-white/10 space-y-1.5",
-								children: [/* @__PURE__ */ import_jsx_runtime.jsx("div", {
-									className: "font-semibold text-white",
-									children: lang === "zh" ? "關於 Ivan Kuckir：" : "About Ivan Kuckir:"
-								}), /* @__PURE__ */ import_jsx_runtime.jsx("p", {
-									className: "text-[11px] text-white/70",
-									children: lang === "zh" ? "Ivan Kuckir 也是全球知名免費線上圖片編輯器 Photopea (photopea.com) 以及 IvanK.js 高效能 WebGL 2D 圖形引擎的獨立開發者。" : "Ivan Kuckir is also the sole creator behind Photopea (photopea.com), the renowned browser-based image editor used by millions, and the IvanK.js WebGL graphics library."
-								})]
-							}),
-							/* @__PURE__ */ import_jsx_runtime.jsx("p", {
-								className: "text-[11px] text-white/60",
-								children: lang === "zh" ? "本專案完整還原 connection.ivank.net 的遊戲體驗、視覺動畫、眼球追蹤、關卡資料與音效。" : "This replica faithfully recreates the original connection.ivank.net experience with full level data, eye-tracking animations, sound effects, and responsive canvas rendering."
-							})
-						]
-					}),
-					/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-						className: "pt-2 border-t border-white/10 flex flex-wrap items-center justify-between gap-2",
-						children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-							className: "flex items-center gap-2",
-							children: [
-								/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
-									type: "button",
-									onClick: onGoLevelList,
-									className: "px-3 py-1.5 bg-amber-500/20 hover:bg-amber-500/30 text-amber-200 border border-amber-400/35 font-semibold rounded-xl text-xs transition cursor-pointer flex items-center gap-1 whitespace-nowrap",
-									children: [/* @__PURE__ */ import_jsx_runtime.jsx(LayoutGrid, { className: "w-3.5 h-3.5" }), lang === "zh" ? "題號單" : "Level List"]
-								}),
-								/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
-									type: "button",
-									onClick: onGoHome,
-									className: "px-3 py-1.5 bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-200 border border-cyan-400/35 font-semibold rounded-xl text-xs transition cursor-pointer flex items-center gap-1 whitespace-nowrap",
-									children: [/* @__PURE__ */ import_jsx_runtime.jsx(House, { className: "w-3.5 h-3.5" }), lang === "zh" ? "主選單" : "Main Menu"]
-								}),
-								/* @__PURE__ */ import_jsx_runtime.jsxs("a", {
-									href: "https://connection.ivank.net",
-									target: "_blank",
-									rel: "noreferrer",
-									className: "text-[11px] text-cyan-400 hover:underline flex items-center gap-1",
-									children: [/* @__PURE__ */ import_jsx_runtime.jsx(ExternalLink, { className: "w-3 h-3" }), "ivank.net"]
-								})
-							]
-						}), /* @__PURE__ */ import_jsx_runtime.jsx("button", {
-							type: "button",
-							onClick: onClose,
-							className: "px-4 py-1.5 bg-white/15 hover:bg-white/25 text-white font-medium rounded-xl text-xs transition cursor-pointer",
-							children: lang === "zh" ? "關閉" : "Close"
-						})]
-					})
-				]
-			})
-		});
-	}
-	// src/game/singleFileHtml.ts
-	/**
-	* Strips inline `<script>...<\/script>` and `<style>...</style>` bodies so HTML
-	* structural checks inspect only the outer document markup.
-	*/
-	function stripInlineScriptAndStyleBodies(html) {
-		let out = html;
-		out = out.replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, "<style></style>");
-		out = out.replace(/<script\b(?![^>]*\bsrc=)[^>]*>[\s\S]*?<\/script>/gi, "<script><\/script>");
-		return out;
-	}
-	/**
-	* Validates that an HTML string is a clean, self-contained single-file bundle
-	* ready for offline `file://` playback.
-	*/
-	function isValidStandaloneHtml(html) {
-		if (!html || html.length < 1e5) return false;
-		if (!/<!doctype\s+html>/i.test(html.slice(0, 200))) return false;
-		const shell = stripInlineScriptAndStyleBodies(html);
-		if (/<script\b[^>]*\bsrc\s*=/i.test(shell)) return false;
-		if (/<link\b[^>]*\brel\s*=\s*["']stylesheet["']/i.test(shell)) return false;
-		if (!/<div\s+id=["']root["']\s*><\/div>/i.test(shell)) return false;
-		if (!/<style><\/style>/i.test(shell)) return false;
-		if (!/<script><\/script>/i.test(shell)) return false;
-		if (!html.includes("$$typeof")) return false;
-		return true;
-	}
-	/**
-	* Fallback serializer ONLY when the current page itself is already a standalone
-	* single-file HTML document (e.g. `dist/index.html`). Clones the DOM, empties
-	* `#root` so React boots cleanly from scratch, and validates the output.
-	*/
-	function buildCleanStandaloneFromDocument(doc) {
-		try {
-			const clone = doc.documentElement.cloneNode(true);
-			const root = clone.querySelector("#root");
-			if (root) root.innerHTML = "";
-			const candidate = `<!doctype html>\n${clone.outerHTML}`;
-			return isValidStandaloneHtml(candidate) ? candidate : null;
-		} catch {
-			return null;
-		}
-	}
 	// src/App.tsx
 	function App() {
 		const [isFullscreen, setIsFullscreen] = import_react.useState(false);
 		const [showRules, setShowRules] = import_react.useState(false);
 		const [showPacks, setShowPacks] = import_react.useState(false);
-		const [showAbout, setShowAbout] = import_react.useState(false);
 		const [barCollapsed, setBarCollapsed] = import_react.useState(false);
-		const [mobileMenuOpen, setMobileMenuOpen] = import_react.useState(false);
-		const [lang, setLang] = import_react.useState("zh");
+		const [lang] = import_react.useState("zh");
 		const [gameKey, setGameKey] = import_react.useState(0);
 		const [progress, setProgress] = import_react.useState(() => loadUserProgress());
 		const [externalNavRequest, setExternalNavRequest] = import_react.useState(null);
 		const [audioUnlocked, setAudioUnlocked] = import_react.useState(false);
 		const [musicOn, setMusicOn] = import_react.useState(() => soundEngine.isMusicEnabled());
-		const [downloadState, setDownloadState] = import_react.useState("idle");
 		const rootRef = import_react.useRef(null);
 		import_react.useEffect(() => {
 			return soundEngine.subscribe(() => {
@@ -19096,7 +18313,6 @@
 				else if (e.key === "Escape") {
 					setShowRules(false);
 					setShowPacks(false);
-					setShowAbout(false);
 				}
 			};
 			window.addEventListener("keydown", onKeyDown);
@@ -19122,8 +18338,6 @@
 		const handleGoHome = import_react.useCallback(() => {
 			setShowRules(false);
 			setShowPacks(false);
-			setShowAbout(false);
-			setMobileMenuOpen(false);
 			setExternalNavRequest({
 				target: "TITLE",
 				nonce: Date.now() + Math.random()
@@ -19132,8 +18346,6 @@
 		const handleGoLevelList = import_react.useCallback((packIndex) => {
 			setShowRules(false);
 			setShowPacks(false);
-			setShowAbout(false);
-			setMobileMenuOpen(false);
 			setExternalNavRequest({
 				target: "PACK_SELECT",
 				packIndex,
@@ -19143,38 +18355,6 @@
 		const handleSelectPackFromModal = import_react.useCallback((packIndex) => {
 			handleGoLevelList(packIndex);
 		}, [handleGoLevelList]);
-		const isLocalFile = typeof window !== "undefined" && window.location.protocol === "file:";
-		const handleDownloadSingleHtml = import_react.useCallback(async () => {
-			setDownloadState("loading");
-			for (const url of [
-				"./connection.html",
-				"/connection.html",
-				"./index.html",
-				"/"
-			]) try {
-				const res = await fetch(url, {
-					cache: "no-store",
-					credentials: "same-origin"
-				});
-				if (!res.ok) continue;
-				const html = await res.text();
-				if (isValidStandaloneHtml(html)) {
-					triggerBlobDownload("connection.html", html, "text/html;charset=utf-8");
-					setDownloadState("done");
-					window.setTimeout(() => setDownloadState("idle"), 2400);
-					return;
-				}
-			} catch {}
-			const cleanCurrent = buildCleanStandaloneFromDocument(document);
-			if (cleanCurrent) {
-				triggerBlobDownload("connection.html", cleanCurrent, "text/html;charset=utf-8");
-				setDownloadState("done");
-				window.setTimeout(() => setDownloadState("idle"), 2400);
-				return;
-			}
-			setDownloadState("error");
-			window.setTimeout(() => setDownloadState("idle"), 3e3);
-		}, []);
 		return /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 			ref: rootRef,
 			className: "relative w-screen h-full min-h-0 bg-black text-white overflow-hidden select-none flex flex-col font-sans",
@@ -19182,183 +18362,37 @@
 			children: [
 				/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 					className: "relative w-full flex-1 min-h-0",
-					children: [
-						/* @__PURE__ */ import_jsx_runtime.jsx(ConnectionGame, {
-							lang,
-							progress,
-							externalNavRequest,
-							onLevelComplete: handleLevelComplete,
-							onAudioActivated: () => setAudioUnlocked(true)
-						}, gameKey),
-						/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-							className: "absolute top-2.5 lg:top-3 right-2.5 lg:right-3 z-30 flex flex-col items-end gap-1.5 pointer-events-auto",
-							children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-								className: "lg:hidden bg-black/85 border border-white/20 rounded-xl px-2 py-1.5 shadow-2xl flex items-center gap-1.5",
-								children: [
-									/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
-										type: "button",
-										onClick: () => handleGoLevelList(),
-										className: "px-2 py-1 bg-amber-500/20 hover:bg-amber-500/35 text-amber-200 border border-amber-400/35 rounded-lg text-[11px] font-semibold transition cursor-pointer flex items-center gap-1 whitespace-nowrap",
-										children: [/* @__PURE__ */ import_jsx_runtime.jsx(LayoutGrid, { className: "w-3 h-3 shrink-0" }), lang === "zh" ? "題號單" : "Levels"]
-									}),
-									/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
-										type: "button",
-										onClick: handleGoHome,
-										className: "px-2 py-1 bg-cyan-500/20 hover:bg-cyan-500/35 text-cyan-200 border border-cyan-400/35 rounded-lg text-[11px] font-semibold transition cursor-pointer flex items-center gap-1 whitespace-nowrap",
-										children: [/* @__PURE__ */ import_jsx_runtime.jsx(House, { className: "w-3 h-3 shrink-0" }), lang === "zh" ? "主選單" : "Home"]
-									}),
-									/* @__PURE__ */ import_jsx_runtime.jsx("button", {
-										type: "button",
-										onClick: () => setMobileMenuOpen((v) => !v),
-										"aria-expanded": mobileMenuOpen,
-										"aria-label": lang === "zh" ? "展開或收合工具選單" : "Toggle tools menu",
-										className: "p-1.5 bg-white/10 hover:bg-white/20 text-white rounded-lg transition cursor-pointer",
-										children: mobileMenuOpen ? /* @__PURE__ */ import_jsx_runtime.jsx(X, { className: "w-3.5 h-3.5" }) : /* @__PURE__ */ import_jsx_runtime.jsx(Menu, { className: "w-3.5 h-3.5" })
-									})
-								]
-							}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-								className: `${mobileMenuOpen ? "flex" : "hidden lg:flex"} bg-black/85 lg:bg-black/80 border border-white/20 rounded-xl px-3 py-2 text-right shadow-2xl flex-col gap-1.5 min-w-[190px]`,
-								children: [
-									/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-										className: "flex items-center justify-between pb-1.5 border-b border-white/15",
-										children: [/* @__PURE__ */ import_jsx_runtime.jsxs("span", {
-											className: "text-xs font-bold tracking-wider text-amber-300 uppercase flex items-center gap-1 whitespace-nowrap",
-											children: [/* @__PURE__ */ import_jsx_runtime.jsx(Sparkles, { className: "w-3.5 h-3.5 text-amber-400" }), "Connection"]
-										}), /* @__PURE__ */ import_jsx_runtime.jsx("span", {
-											className: "text-[10px] bg-white/10 px-1.5 py-0.5 rounded text-white/70 whitespace-nowrap",
-											children: "HTML5"
-										})]
-									}),
-									/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-										className: "flex items-center justify-end gap-1.5 pt-0.5",
-										children: [
-											/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
-												type: "button",
-												onClick: () => setLang((prev) => prev === "zh" ? "en" : "zh"),
-												title: lang === "zh" ? "切換英文 / Switch to English" : "切換中文 / Switch to Chinese",
-												className: "p-1.5 hover:bg-white/20 rounded-lg text-white/80 hover:text-white transition cursor-pointer flex items-center gap-1 text-xs",
-												children: [/* @__PURE__ */ import_jsx_runtime.jsx(Globe, { className: "w-3.5 h-3.5 text-cyan-400" }), /* @__PURE__ */ import_jsx_runtime.jsx("span", {
-													className: "text-[11px] font-semibold",
-													children: lang === "zh" ? "EN" : "中"
-												})]
-											}),
-											/* @__PURE__ */ import_jsx_runtime.jsx("button", {
-												type: "button",
-												onClick: () => {
-													setMobileMenuOpen(false);
-													setShowRules(true);
-												},
-												title: lang === "zh" ? "遊戲玩法說明 (H)" : "How to Play (H)",
-												"aria-label": lang === "zh" ? "遊戲玩法說明 (H)" : "How to Play (H)",
-												className: "p-1.5 hover:bg-white/20 rounded-lg text-white/80 hover:text-white transition cursor-pointer",
-												children: /* @__PURE__ */ import_jsx_runtime.jsx(CircleQuestionMark, { className: "w-4 h-4 text-emerald-400" })
-											}),
-											/* @__PURE__ */ import_jsx_runtime.jsx("button", {
-												type: "button",
-												onClick: () => {
-													setMobileMenuOpen(false);
-													setShowPacks(true);
-												},
-												title: lang === "zh" ? "關卡包列表" : "Level Packs",
-												"aria-label": lang === "zh" ? "關卡包列表" : "Level Packs",
-												className: "p-1.5 hover:bg-white/20 rounded-lg text-white/80 hover:text-white transition cursor-pointer",
-												children: /* @__PURE__ */ import_jsx_runtime.jsx(Layers, { className: "w-4 h-4 text-indigo-400" })
-											}),
-											/* @__PURE__ */ import_jsx_runtime.jsx("button", {
-												type: "button",
-												onClick: () => {
-													setMobileMenuOpen(false);
-													reloadGame();
-												},
-												title: lang === "zh" ? "重新加載遊戲 (R)" : "Restart Game (R)",
-												"aria-label": lang === "zh" ? "重新加載遊戲 (R)" : "Restart Game (R)",
-												className: "p-1.5 hover:bg-white/20 rounded-lg text-white/80 hover:text-white transition cursor-pointer",
-												children: /* @__PURE__ */ import_jsx_runtime.jsx(RotateCcw, { className: "w-4 h-4 text-orange-400" })
-											}),
-											/* @__PURE__ */ import_jsx_runtime.jsx("button", {
-												type: "button",
-												onClick: () => {
-													setMobileMenuOpen(false);
-													toggleFullscreen();
-												},
-												title: lang === "zh" ? "切換全螢幕 (F)" : "Toggle Fullscreen (F)",
-												"aria-label": lang === "zh" ? "切換全螢幕 (F)" : "Toggle Fullscreen (F)",
-												className: "p-1.5 hover:bg-white/20 rounded-lg text-white/80 hover:text-white transition cursor-pointer",
-												children: isFullscreen ? /* @__PURE__ */ import_jsx_runtime.jsx(Minimize2, { className: "w-4 h-4 text-rose-400" }) : /* @__PURE__ */ import_jsx_runtime.jsx(Maximize2, { className: "w-4 h-4 text-cyan-400" })
-											})
-										]
-									}),
-									/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-										className: "grid grid-cols-2 gap-1.5 pt-1 border-t border-white/10",
-										children: [/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
-											type: "button",
-											"data-testid": "global-levels-btn",
-											onClick: () => handleGoLevelList(),
-											className: "px-2 py-1 bg-amber-500/20 hover:bg-amber-500/35 text-amber-200 border border-amber-400/35 rounded-lg text-[11px] font-semibold transition cursor-pointer flex items-center justify-center gap-1 whitespace-nowrap",
-											children: [/* @__PURE__ */ import_jsx_runtime.jsx(LayoutGrid, { className: "w-3 h-3 shrink-0" }), lang === "zh" ? "題號單" : "Levels"]
-										}), /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
-											type: "button",
-											"data-testid": "global-home-btn",
-											onClick: handleGoHome,
-											className: "px-2 py-1 bg-cyan-500/20 hover:bg-cyan-500/35 text-cyan-200 border border-cyan-400/35 rounded-lg text-[11px] font-semibold transition cursor-pointer flex items-center justify-center gap-1 whitespace-nowrap",
-											children: [/* @__PURE__ */ import_jsx_runtime.jsx(House, { className: "w-3 h-3 shrink-0" }), lang === "zh" ? "主選單" : "Home"]
-										})]
-									}),
-									/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-										className: "flex flex-col gap-1 text-[11px] text-white/70 pt-1 border-t border-white/10",
-										children: [
-											!isLocalFile && /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
-												type: "button",
-												"data-testid": "download-single-html-btn",
-												onClick: handleDownloadSingleHtml,
-												disabled: downloadState === "loading",
-												className: "hover:text-cyan-300 text-cyan-200/90 text-left transition flex items-center gap-1 font-semibold cursor-pointer disabled:opacity-60 whitespace-nowrap",
-												children: [/* @__PURE__ */ import_jsx_runtime.jsx(Download, { className: "w-3 h-3 text-cyan-400 shrink-0" }), downloadState === "loading" ? lang === "zh" ? "準備下載中…" : "Preparing…" : downloadState === "done" ? lang === "zh" ? "已下載 connection.html" : "Downloaded HTML" : downloadState === "error" ? lang === "zh" ? "下載失敗，請重試" : "Download failed" : lang === "zh" ? "下載單一 HTML 檔" : "Download Single HTML"]
-											}),
-											/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
-												type: "button",
-												onClick: () => setShowAbout(true),
-												className: "hover:text-white text-left transition flex items-center gap-1 cursor-pointer whitespace-nowrap",
-												children: [/* @__PURE__ */ import_jsx_runtime.jsx(Info, { className: "w-3 h-3 text-white/50 shrink-0" }), lang === "zh" ? "關於本遊戲 & Ivan Kuckir" : "About & Ivan Kuckir"]
-											}),
-											/* @__PURE__ */ import_jsx_runtime.jsxs("a", {
-												href: "https://ivank.net",
-												target: "_blank",
-												rel: "noreferrer",
-												className: "hover:text-amber-300 text-left transition flex items-center gap-1 font-semibold whitespace-nowrap",
-												children: [/* @__PURE__ */ import_jsx_runtime.jsx(ExternalLink, { className: "w-3 h-3 text-amber-400 shrink-0" }), "ivank.net (Author)"]
-											})
-										]
-									})
-								]
-							})]
-						}),
-						/* @__PURE__ */ import_jsx_runtime.jsx("div", {
-							className: "absolute bottom-3 left-3 z-20 pointer-events-auto",
-							children: /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
-								type: "button",
-								"data-testid": "audio-status-badge",
-								onClick: () => {
-									if (!soundEngine.isUnlocked()) {
-										soundEngine.unlock();
-										setAudioUnlocked(true);
-									} else soundEngine.toggleMusic();
-								},
-								"aria-label": !audioUnlocked ? lang === "zh" ? "點擊啟用音效（音樂預設關閉）" : "Click to enable SFX (music off by default)" : musicOn ? lang === "zh" ? "點擊關閉音樂" : "Click to mute music" : lang === "zh" ? "點擊開啟音樂" : "Click to unmute music",
-								className: "bg-black/70 hover:bg-black/85 border border-white/15 rounded-lg px-2.5 py-1 text-[11px] text-white/80 flex items-center gap-1.5 transition cursor-pointer",
-								children: [musicOn ? /* @__PURE__ */ import_jsx_runtime.jsx(Volume2, { className: "w-3.5 h-3.5 text-emerald-400 shrink-0" }) : /* @__PURE__ */ import_jsx_runtime.jsx(VolumeX, { className: "w-3.5 h-3.5 text-amber-400 shrink-0" }), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: !audioUnlocked ? /* @__PURE__ */ import_jsx_runtime.jsxs(import_jsx_runtime.Fragment, { children: [lang === "zh" ? "音效：開 · 音樂：關" : "SFX: ON · Music: OFF", /* @__PURE__ */ import_jsx_runtime.jsx("span", {
-									className: "hidden sm:inline",
-									children: lang === "zh" ? "（點擊啟用）" : " (click to enable)"
-								})] }) : musicOn ? /* @__PURE__ */ import_jsx_runtime.jsxs(import_jsx_runtime.Fragment, { children: [lang === "zh" ? "音效：開 · 音樂：開" : "SFX: ON · Music: ON", /* @__PURE__ */ import_jsx_runtime.jsx("span", {
-									className: "hidden sm:inline",
-									children: lang === "zh" ? "（點擊關音樂）" : " (click to mute)"
-								})] }) : /* @__PURE__ */ import_jsx_runtime.jsxs(import_jsx_runtime.Fragment, { children: [lang === "zh" ? "音效：開 · 音樂：關" : "SFX: ON · Music: OFF", /* @__PURE__ */ import_jsx_runtime.jsx("span", {
-									className: "hidden sm:inline",
-									children: lang === "zh" ? "（點擊開音樂）" : " (click to enable music)"
-								})] }) })]
-							})
+					children: [/* @__PURE__ */ import_jsx_runtime.jsx(ConnectionGame, {
+						lang,
+						progress,
+						externalNavRequest,
+						onLevelComplete: handleLevelComplete,
+						onAudioActivated: () => setAudioUnlocked(true)
+					}, gameKey), /* @__PURE__ */ import_jsx_runtime.jsx("div", {
+						className: "absolute bottom-3 left-3 z-20 pointer-events-auto",
+						children: /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+							type: "button",
+							"data-testid": "audio-status-badge",
+							onClick: () => {
+								if (!soundEngine.isUnlocked()) {
+									soundEngine.unlock();
+									setAudioUnlocked(true);
+								} else soundEngine.toggleMusic();
+							},
+							"aria-label": !audioUnlocked ? lang === "zh" ? "點擊啟用音效（音樂預設關閉）" : "Click to enable SFX (music off by default)" : musicOn ? lang === "zh" ? "點擊關閉音樂" : "Click to mute music" : lang === "zh" ? "點擊開啟音樂" : "Click to unmute music",
+							className: "bg-black/70 hover:bg-black/85 border border-white/15 rounded-lg px-2.5 py-1 text-[11px] text-white/80 flex items-center gap-1.5 transition cursor-pointer",
+							children: [musicOn ? /* @__PURE__ */ import_jsx_runtime.jsx(Volume2, { className: "w-3.5 h-3.5 text-emerald-400 shrink-0" }) : /* @__PURE__ */ import_jsx_runtime.jsx(VolumeX, { className: "w-3.5 h-3.5 text-amber-400 shrink-0" }), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: !audioUnlocked ? /* @__PURE__ */ import_jsx_runtime.jsxs(import_jsx_runtime.Fragment, { children: [lang === "zh" ? "音效：開 · 音樂：關" : "SFX: ON · Music: OFF", /* @__PURE__ */ import_jsx_runtime.jsx("span", {
+								className: "hidden sm:inline",
+								children: lang === "zh" ? "（點擊啟用）" : " (click to enable)"
+							})] }) : musicOn ? /* @__PURE__ */ import_jsx_runtime.jsxs(import_jsx_runtime.Fragment, { children: [lang === "zh" ? "音效：開 · 音樂：開" : "SFX: ON · Music: ON", /* @__PURE__ */ import_jsx_runtime.jsx("span", {
+								className: "hidden sm:inline",
+								children: lang === "zh" ? "（點擊關音樂）" : " (click to mute)"
+							})] }) : /* @__PURE__ */ import_jsx_runtime.jsxs(import_jsx_runtime.Fragment, { children: [lang === "zh" ? "音效：開 · 音樂：關" : "SFX: ON · Music: OFF", /* @__PURE__ */ import_jsx_runtime.jsx("span", {
+								className: "hidden sm:inline",
+								children: lang === "zh" ? "（點擊開音樂）" : " (click to enable music)"
+							})] }) })]
 						})
-					]
+					})]
 				}),
 				!isFullscreen && /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 					className: `relative z-20 w-full bg-neutral-950/95 border-t border-white/15 px-4 transition-all duration-300 flex flex-col justify-center ${barCollapsed ? "h-6 py-0" : "h-[84px] py-2"}`,
@@ -19368,69 +18402,36 @@
 						className: "absolute -top-6 right-3 sm:right-auto sm:left-1/2 sm:-translate-x-1/2 bg-neutral-900 border-t border-x border-white/20 text-white/70 hover:text-white px-3 py-0.5 rounded-t-md text-[10px] flex items-center gap-1 cursor-pointer transition shadow-lg whitespace-nowrap",
 						children: barCollapsed ? /* @__PURE__ */ import_jsx_runtime.jsxs(import_jsx_runtime.Fragment, { children: [/* @__PURE__ */ import_jsx_runtime.jsx(ChevronUp, { className: "w-3 h-3" }), lang === "zh" ? "展開資訊欄" : "Show Bar"] }) : /* @__PURE__ */ import_jsx_runtime.jsxs(import_jsx_runtime.Fragment, { children: [/* @__PURE__ */ import_jsx_runtime.jsx(ChevronDown, { className: "w-3 h-3" }), lang === "zh" ? "收起資訊欄" : "Hide Bar"] })
 					}), !barCollapsed && /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-						className: "max-w-6xl mx-auto w-full flex items-center justify-between gap-4 text-xs",
-						children: [
-							/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-								className: "flex flex-col gap-0.5 max-w-lg min-w-0",
-								children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-									className: "flex items-center gap-2",
-									children: [
-										/* @__PURE__ */ import_jsx_runtime.jsx("h1", {
-											className: "font-bold text-sm text-white tracking-wide whitespace-nowrap",
-											children: "Connection"
-										}),
-										/* @__PURE__ */ import_jsx_runtime.jsx("span", {
-											className: "text-[11px] text-white/50",
-											children: "|"
-										}),
-										/* @__PURE__ */ import_jsx_runtime.jsx("span", {
-											className: "text-[11px] text-amber-300 font-medium truncate",
-											children: lang === "zh" ? "經典同色怪獸連線益智遊戲" : "Classic Monster Flow Logic Puzzle"
-										})
-									]
-								}), /* @__PURE__ */ import_jsx_runtime.jsx("p", {
-									className: "text-white/70 text-[11px] leading-tight truncate sm:whitespace-normal",
-									children: lang === "zh" ? "將相同顏色的小怪物連成一線，線條不能交叉，填滿所有格子以獲得 3 顆星通關！" : "Connect same-colored monsters without crossing lines. Cover 100% of the grid to earn 3 stars!"
-								})]
-							}),
-							/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-								className: "hidden md:flex items-center gap-4 bg-white/5 px-3 py-1.5 rounded-lg border border-white/10 text-[11px] shrink-0",
-								children: [
-									/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-										className: "flex items-center gap-1.5 text-white/80 whitespace-nowrap",
-										children: [/* @__PURE__ */ import_jsx_runtime.jsx(Star, { className: "w-3.5 h-3.5 text-amber-400 fill-amber-400" }), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: lang === "zh" ? "4 大卡包 · 8,000 關卡" : "4 Packs · 8,000 Levels" })]
-									}),
-									/* @__PURE__ */ import_jsx_runtime.jsx("div", { className: "w-px h-3 bg-white/20" }),
-									/* @__PURE__ */ import_jsx_runtime.jsx("div", {
-										className: "text-white/60 whitespace-nowrap",
-										children: lang === "zh" ? "操作：點擊並拖曳連線" : "Controls: Click & Drag to connect"
-									})
-								]
-							}),
-							/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-								className: "flex items-center gap-2 shrink-0",
-								children: [
-									/* @__PURE__ */ import_jsx_runtime.jsx("button", {
-										type: "button",
-										onClick: () => setShowRules(true),
-										className: "px-2.5 py-1 bg-white/10 hover:bg-white/20 text-white rounded text-[11px] font-medium transition cursor-pointer whitespace-nowrap",
-										children: lang === "zh" ? "規則指南" : "Rules"
-									}),
-									/* @__PURE__ */ import_jsx_runtime.jsx("button", {
-										type: "button",
-										onClick: () => setShowPacks(true),
-										className: "px-2.5 py-1 bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 border border-amber-500/30 rounded text-[11px] font-medium transition cursor-pointer whitespace-nowrap",
-										children: lang === "zh" ? "關卡情報" : "Packs"
-									}),
-									/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
-										type: "button",
-										onClick: toggleFullscreen,
-										className: "px-2.5 py-1 bg-cyan-600/30 hover:bg-cyan-600/40 text-cyan-200 border border-cyan-500/30 rounded text-[11px] font-medium transition cursor-pointer flex items-center gap-1 whitespace-nowrap",
-										children: [/* @__PURE__ */ import_jsx_runtime.jsx(Maximize2, { className: "w-3 h-3" }), lang === "zh" ? "全螢幕" : "Full"]
-									})
-								]
+						className: "max-w-6xl mx-auto w-full flex items-center justify-between gap-4",
+						children: [/* @__PURE__ */ import_jsx_runtime.jsx("div", {
+							className: "flex-1 flex flex-col gap-0.5 min-w-0",
+							children: /* @__PURE__ */ import_jsx_runtime.jsx("p", {
+								className: "text-white/80 text-[14px] leading-tight whitespace-nowrap truncate",
+								children: lang === "zh" ? "將相同顏色的小怪物連成一線，線條不能交叉，填滿所有格子以獲得 3 顆星通關！" : "Connect same-colored monsters without crossing lines. Cover 100% of the grid to earn 3 stars!"
 							})
-						]
+						}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+							className: "flex items-center gap-2 shrink-0",
+							children: [
+								/* @__PURE__ */ import_jsx_runtime.jsx("button", {
+									type: "button",
+									onClick: () => setShowRules(true),
+									className: "px-3 py-1.5 bg-white/10 hover:bg-white/20 text-white rounded text-[14px] leading-none font-medium transition cursor-pointer whitespace-nowrap",
+									children: lang === "zh" ? "規則指南" : "Rules"
+								}),
+								/* @__PURE__ */ import_jsx_runtime.jsx("button", {
+									type: "button",
+									onClick: () => setShowPacks(true),
+									className: "px-3 py-1.5 bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 border border-amber-500/30 rounded text-[14px] leading-none font-medium transition cursor-pointer whitespace-nowrap",
+									children: lang === "zh" ? "關卡情報" : "Packs"
+								}),
+								/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+									type: "button",
+									onClick: toggleFullscreen,
+									className: "px-3 py-1.5 bg-cyan-600/30 hover:bg-cyan-600/40 text-cyan-200 border border-cyan-500/30 rounded text-[14px] leading-none font-medium transition cursor-pointer flex items-center gap-1.5 whitespace-nowrap",
+									children: [/* @__PURE__ */ import_jsx_runtime.jsx(Maximize2, { className: "w-4 h-4 shrink-0" }), lang === "zh" ? "全螢幕" : "Full"]
+								})
+							]
+						})]
 					})]
 				}),
 				showRules && /* @__PURE__ */ import_jsx_runtime.jsx(RulesModal, {
@@ -19447,12 +18448,6 @@
 					onGoLevelList: () => handleGoLevelList(),
 					onResetProgress: handleResetProgress,
 					onClose: () => setShowPacks(false)
-				}),
-				showAbout && /* @__PURE__ */ import_jsx_runtime.jsx(AboutModal, {
-					lang,
-					onGoHome: handleGoHome,
-					onGoLevelList: () => handleGoLevelList(),
-					onClose: () => setShowAbout(false)
 				})
 			]
 		});
