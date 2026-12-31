@@ -14,6 +14,9 @@
 @layer properties {
   @supports (((-webkit-hyphens: none)) and (not (margin-trim: block))) or ((-moz-orient: inline) and (not (color: rgb(from red r g b)))) {
     *, :before, :after, ::backdrop {
+      --tw-translate-x: 0;
+      --tw-translate-y: 0;
+      --tw-translate-z: 0;
       --tw-rotate-x: initial;
       --tw-rotate-y: initial;
       --tw-rotate-z: initial;
@@ -70,9 +73,6 @@
       --tw-scale-x: 1;
       --tw-scale-y: 1;
       --tw-scale-z: 1;
-      --tw-translate-x: 0;
-      --tw-translate-y: 0;
-      --tw-translate-z: 0;
     }
   }
 }
@@ -409,6 +409,7 @@
     color: #fff;
     -webkit-user-select: none;
     user-select: none;
+    -webkit-touch-callout: none;
     -webkit-tap-highlight-color: transparent;
     touch-action: manipulation;
     background-color: #000;
@@ -456,12 +457,28 @@
     inset: 0;
   }
 
+  .inset-x-2 {
+    inset-inline: calc(var(--spacing) * 2);
+  }
+
+  .inset-x-2\.5 {
+    inset-inline: calc(var(--spacing) * 2.5);
+  }
+
   .inset-x-3 {
     inset-inline: calc(var(--spacing) * 3);
   }
 
   .-top-6 {
     top: calc(var(--spacing) * -6);
+  }
+
+  .top-1 {
+    top: var(--spacing);
+  }
+
+  .top-1\/2 {
+    top: 50%;
   }
 
   .top-2 {
@@ -476,12 +493,40 @@
     top: calc(var(--spacing) * 3);
   }
 
+  .top-4 {
+    top: calc(var(--spacing) * 4);
+  }
+
+  .right-2 {
+    right: calc(var(--spacing) * 2);
+  }
+
+  .right-2\.5 {
+    right: calc(var(--spacing) * 2.5);
+  }
+
   .right-3 {
     right: calc(var(--spacing) * 3);
   }
 
+  .right-5 {
+    right: calc(var(--spacing) * 5);
+  }
+
+  .bottom-2 {
+    bottom: calc(var(--spacing) * 2);
+  }
+
+  .bottom-2\.5 {
+    bottom: calc(var(--spacing) * 2.5);
+  }
+
   .bottom-3 {
     bottom: calc(var(--spacing) * 3);
+  }
+
+  .bottom-8 {
+    bottom: calc(var(--spacing) * 8);
   }
 
   .bottom-11 {
@@ -490,6 +535,14 @@
 
   .bottom-12 {
     bottom: calc(var(--spacing) * 12);
+  }
+
+  .left-1 {
+    left: var(--spacing);
+  }
+
+  .left-1\/2 {
+    left: 50%;
   }
 
   .left-2 {
@@ -506,6 +559,10 @@
 
   .left-4 {
     left: calc(var(--spacing) * 4);
+  }
+
+  .left-5 {
+    left: calc(var(--spacing) * 5);
   }
 
   .z-10 {
@@ -562,6 +619,10 @@
     margin-inline: auto;
   }
 
+  .my-auto {
+    margin-block: auto;
+  }
+
   .mt-0 {
     margin-top: 0;
   }
@@ -576,6 +637,10 @@
 
   .mt-2 {
     margin-top: calc(var(--spacing) * 2);
+  }
+
+  .mt-6 {
+    margin-top: calc(var(--spacing) * 6);
   }
 
   .mt-8 {
@@ -598,8 +663,16 @@
     margin-bottom: calc(var(--spacing) * 3);
   }
 
+  .mb-4 {
+    margin-bottom: calc(var(--spacing) * 4);
+  }
+
   .mb-6 {
     margin-bottom: calc(var(--spacing) * 6);
+  }
+
+  .ml-3 {
+    margin-left: calc(var(--spacing) * 3);
   }
 
   .ml-4 {
@@ -658,24 +731,56 @@
     height: calc(var(--spacing) * 7);
   }
 
+  .h-8 {
+    height: calc(var(--spacing) * 8);
+  }
+
+  .h-9 {
+    height: calc(var(--spacing) * 9);
+  }
+
+  .h-10 {
+    height: calc(var(--spacing) * 10);
+  }
+
+  .h-11 {
+    height: calc(var(--spacing) * 11);
+  }
+
   .h-12 {
     height: calc(var(--spacing) * 12);
+  }
+
+  .h-14 {
+    height: calc(var(--spacing) * 14);
+  }
+
+  .h-\[18px\] {
+    height: 18px;
   }
 
   .h-\[24px\] {
     height: 24px;
   }
 
+  .h-\[34px\] {
+    height: 34px;
+  }
+
+  .h-\[46px\] {
+    height: 46px;
+  }
+
+  .h-\[50px\] {
+    height: 50px;
+  }
+
   .h-\[52px\] {
     height: 52px;
   }
 
-  .h-\[54px\] {
-    height: 54px;
-  }
-
-  .h-\[78px\] {
-    height: 78px;
+  .h-\[74px\] {
+    height: 74px;
   }
 
   .h-\[84px\] {
@@ -690,8 +795,12 @@
     height: 100%;
   }
 
-  .max-h-\[90vh\] {
-    max-height: 90vh;
+  .max-h-\[90\%\] {
+    max-height: 90%;
+  }
+
+  .max-h-\[92dvh\] {
+    max-height: 92dvh;
   }
 
   .min-h-0 {
@@ -722,12 +831,40 @@
     width: calc(var(--spacing) * 7);
   }
 
+  .w-9 {
+    width: calc(var(--spacing) * 9);
+  }
+
+  .w-10 {
+    width: calc(var(--spacing) * 10);
+  }
+
+  .w-11 {
+    width: calc(var(--spacing) * 11);
+  }
+
   .w-12 {
     width: calc(var(--spacing) * 12);
   }
 
-  .w-\[60px\] {
-    width: 60px;
+  .w-14 {
+    width: calc(var(--spacing) * 14);
+  }
+
+  .w-\[56px\] {
+    width: 56px;
+  }
+
+  .w-\[58px\] {
+    width: 58px;
+  }
+
+  .w-\[202px\] {
+    width: 202px;
+  }
+
+  .w-\[276px\] {
+    width: 276px;
   }
 
   .w-full {
@@ -740,6 +877,10 @@
 
   .max-w-6xl {
     max-width: var(--container-6xl);
+  }
+
+  .max-w-\[116px\] {
+    max-width: 116px;
   }
 
   .max-w-\[180px\] {
@@ -782,8 +923,36 @@
     flex: 1;
   }
 
+  .flex-shrink {
+    flex-shrink: 1;
+  }
+
   .shrink-0 {
     flex-shrink: 0;
+  }
+
+  .border-collapse {
+    border-collapse: collapse;
+  }
+
+  .-translate-x-1 {
+    --tw-translate-x: calc(var(--spacing) * -1);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+
+  .-translate-x-1\/2 {
+    --tw-translate-x: calc(calc(1 / 2 * 100%) * -1);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+
+  .-translate-y-1 {
+    --tw-translate-y: calc(var(--spacing) * -1);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+
+  .-translate-y-1\/2 {
+    --tw-translate-y: calc(calc(1 / 2 * 100%) * -1);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
   }
 
   .transform {
@@ -882,10 +1051,6 @@
     gap: calc(var(--spacing) * 3);
   }
 
-  .gap-3\.5 {
-    gap: calc(var(--spacing) * 3.5);
-  }
-
   .gap-4 {
     gap: calc(var(--spacing) * 4);
   }
@@ -922,8 +1087,12 @@
     column-gap: calc(var(--spacing) * 2);
   }
 
-  .gap-x-2\.5 {
-    column-gap: calc(var(--spacing) * 2.5);
+  .gap-y-1 {
+    row-gap: var(--spacing);
+  }
+
+  .gap-y-1\.5 {
+    row-gap: calc(var(--spacing) * 1.5);
   }
 
   .gap-y-2 {
@@ -944,6 +1113,10 @@
     overflow: hidden;
   }
 
+  .overflow-x-auto {
+    overflow-x: auto;
+  }
+
   .overflow-y-auto {
     overflow-y: auto;
   }
@@ -956,12 +1129,12 @@
     border-radius: var(--radius-2xl);
   }
 
-  .rounded-\[20px\] {
-    border-radius: 20px;
+  .rounded-\[18px\] {
+    border-radius: 18px;
   }
 
-  .rounded-\[44px\] {
-    border-radius: 44px;
+  .rounded-\[36px\] {
+    border-radius: 36px;
   }
 
   .rounded-full {
@@ -970,6 +1143,10 @@
 
   .rounded-lg {
     border-radius: var(--radius-lg);
+  }
+
+  .rounded-md {
+    border-radius: var(--radius-md);
   }
 
   .rounded-sm {
@@ -1447,6 +1624,16 @@
     }
   }
 
+  .bg-white\/8 {
+    background-color: #ffffff14;
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .bg-white\/8 {
+      background-color: color-mix(in oklab, var(--color-white) 8%, transparent);
+    }
+  }
+
   .bg-white\/10 {
     background-color: #ffffff1a;
   }
@@ -1661,6 +1848,10 @@
     padding: calc(var(--spacing) * 2);
   }
 
+  .p-2\.5 {
+    padding: calc(var(--spacing) * 2.5);
+  }
+
   .p-3 {
     padding: calc(var(--spacing) * 3);
   }
@@ -1737,12 +1928,24 @@
     padding-block: calc(var(--spacing) * 2);
   }
 
+  .py-2\.5 {
+    padding-block: calc(var(--spacing) * 2.5);
+  }
+
   .py-3 {
     padding-block: calc(var(--spacing) * 3);
   }
 
   .py-4 {
     padding-block: calc(var(--spacing) * 4);
+  }
+
+  .py-5 {
+    padding-block: calc(var(--spacing) * 5);
+  }
+
+  .py-7 {
+    padding-block: calc(var(--spacing) * 7);
   }
 
   .py-10 {
@@ -1757,8 +1960,24 @@
     padding-top: calc(var(--spacing) * .5);
   }
 
+  .pt-1 {
+    padding-top: var(--spacing);
+  }
+
+  .pt-1\.5 {
+    padding-top: calc(var(--spacing) * 1.5);
+  }
+
   .pt-2 {
     padding-top: calc(var(--spacing) * 2);
+  }
+
+  .pb-0 {
+    padding-bottom: 0;
+  }
+
+  .pb-0\.5 {
+    padding-bottom: calc(var(--spacing) * .5);
   }
 
   .pb-2 {
@@ -1769,12 +1988,24 @@
     padding-bottom: calc(var(--spacing) * 3);
   }
 
+  .pb-4 {
+    padding-bottom: calc(var(--spacing) * 4);
+  }
+
+  .pb-6 {
+    padding-bottom: calc(var(--spacing) * 6);
+  }
+
   .pb-16 {
     padding-bottom: calc(var(--spacing) * 16);
   }
 
   .pb-\[10vh\] {
     padding-bottom: 10vh;
+  }
+
+  .pb-\[env\(safe-area-inset-bottom\)\] {
+    padding-bottom: env(safe-area-inset-bottom);
   }
 
   .text-center {
@@ -1836,8 +2067,16 @@
     font-size: 11px;
   }
 
+  .text-\[13px\] {
+    font-size: 13px;
+  }
+
   .text-\[14px\] {
     font-size: 14px;
+  }
+
+  .text-\[28px\] {
+    font-size: 28px;
   }
 
   .leading-none {
@@ -2039,6 +2278,10 @@
     font-variant-numeric: var(--tw-ordinal, ) var(--tw-slashed-zero, ) var(--tw-numeric-figure, ) var(--tw-numeric-spacing, ) var(--tw-numeric-fraction, );
   }
 
+  .underline {
+    text-decoration-line: underline;
+  }
+
   .accent-cyan-400 {
     accent-color: var(--color-cyan-400);
   }
@@ -2083,10 +2326,6 @@
 
   .filter {
     filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
-  }
-
-  .filter\! {
-    filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, ) !important;
   }
 
   .transition {
@@ -2212,6 +2451,16 @@
       }
     }
 
+    .hover\:bg-white\/15:hover {
+      background-color: #ffffff26;
+    }
+
+    @supports (color: color-mix(in lab, red, red)) {
+      .hover\:bg-white\/15:hover {
+        background-color: color-mix(in oklab, var(--color-white) 15%, transparent);
+      }
+    }
+
     .hover\:bg-white\/20:hover {
       background-color: #fff3;
     }
@@ -2296,12 +2545,16 @@
   }
 
   @media (min-width: 40rem) {
+    .sm\:inset-x-5 {
+      inset-inline: calc(var(--spacing) * 5);
+    }
+
     .sm\:inset-x-auto {
       inset-inline: auto;
     }
 
-    .sm\:right-auto {
-      right: auto;
+    .sm\:top-3 {
+      top: calc(var(--spacing) * 3);
     }
 
     .sm\:left-1\/2 {
@@ -2312,8 +2565,16 @@
       left: calc(var(--spacing) * 4);
     }
 
-    .sm\:left-5 {
-      left: calc(var(--spacing) * 5);
+    .sm\:mt-8 {
+      margin-top: calc(var(--spacing) * 8);
+    }
+
+    .sm\:mb-6 {
+      margin-bottom: calc(var(--spacing) * 6);
+    }
+
+    .sm\:ml-4 {
+      margin-left: calc(var(--spacing) * 4);
     }
 
     .sm\:inline {
@@ -2322,6 +2583,18 @@
 
     .sm\:h-4 {
       height: calc(var(--spacing) * 4);
+    }
+
+    .sm\:h-5 {
+      height: calc(var(--spacing) * 5);
+    }
+
+    .sm\:h-6 {
+      height: calc(var(--spacing) * 6);
+    }
+
+    .sm\:h-12 {
+      height: calc(var(--spacing) * 12);
     }
 
     .sm\:h-\[30px\] {
@@ -2344,12 +2617,32 @@
       width: calc(var(--spacing) * 4);
     }
 
+    .sm\:w-5 {
+      width: calc(var(--spacing) * 5);
+    }
+
+    .sm\:w-6 {
+      width: calc(var(--spacing) * 6);
+    }
+
+    .sm\:w-12 {
+      width: calc(var(--spacing) * 12);
+    }
+
     .sm\:w-\[86px\] {
       width: 86px;
     }
 
+    .sm\:w-\[224px\] {
+      width: 224px;
+    }
+
     .sm\:w-\[360px\] {
       width: 360px;
+    }
+
+    .sm\:max-w-\[134px\] {
+      max-width: 134px;
     }
 
     .sm\:-translate-x-1\/2 {
@@ -2369,8 +2662,20 @@
       gap: calc(var(--spacing) * 2);
     }
 
+    .sm\:gap-3 {
+      gap: calc(var(--spacing) * 3);
+    }
+
+    .sm\:gap-3\.5 {
+      gap: calc(var(--spacing) * 3.5);
+    }
+
     .sm\:gap-4 {
       gap: calc(var(--spacing) * 4);
+    }
+
+    .sm\:gap-5 {
+      gap: calc(var(--spacing) * 5);
     }
 
     .sm\:gap-x-5 {
@@ -2381,8 +2686,24 @@
       row-gap: calc(var(--spacing) * 4);
     }
 
+    .sm\:rounded-\[20px\] {
+      border-radius: 20px;
+    }
+
+    .sm\:p-4 {
+      padding: calc(var(--spacing) * 4);
+    }
+
+    .sm\:p-6 {
+      padding: calc(var(--spacing) * 6);
+    }
+
     .sm\:px-3\.5 {
       padding-inline: calc(var(--spacing) * 3.5);
+    }
+
+    .sm\:px-4 {
+      padding-inline: calc(var(--spacing) * 4);
     }
 
     .sm\:px-5 {
@@ -2401,8 +2722,8 @@
       padding-block: calc(var(--spacing) * 2);
     }
 
-    .sm\:py-2\.5 {
-      padding-block: calc(var(--spacing) * 2.5);
+    .sm\:py-3 {
+      padding-block: calc(var(--spacing) * 3);
     }
 
     .sm\:py-6 {
@@ -2411,6 +2732,10 @@
 
     .sm\:py-12 {
       padding-block: calc(var(--spacing) * 12);
+    }
+
+    .sm\:pt-2 {
+      padding-top: calc(var(--spacing) * 2);
     }
 
     .sm\:pb-4 {
@@ -2441,6 +2766,11 @@
       line-height: var(--tw-leading, var(--text-base--line-height));
     }
 
+    .sm\:text-lg {
+      font-size: var(--text-lg);
+      line-height: var(--tw-leading, var(--text-lg--line-height));
+    }
+
     .sm\:text-sm {
       font-size: var(--text-sm);
       line-height: var(--tw-leading, var(--text-sm--line-height));
@@ -2451,61 +2781,23 @@
       line-height: var(--tw-leading, var(--text-xl--line-height));
     }
 
+    .sm\:text-xs {
+      font-size: var(--text-xs);
+      line-height: var(--tw-leading, var(--text-xs--line-height));
+    }
+
+    .sm\:text-\[14px\] {
+      font-size: 14px;
+    }
+
     .sm\:text-\[32px\] {
       font-size: 32px;
     }
   }
 
-  @media (min-width: 48rem) {
-    .md\:h-7 {
-      height: calc(var(--spacing) * 7);
-    }
-
-    .md\:h-14 {
-      height: calc(var(--spacing) * 14);
-    }
-
-    .md\:w-7 {
-      width: calc(var(--spacing) * 7);
-    }
-
-    .md\:w-14 {
-      width: calc(var(--spacing) * 14);
-    }
-
-    .md\:gap-4 {
-      gap: calc(var(--spacing) * 4);
-    }
-
-    .md\:text-3xl {
-      font-size: var(--text-3xl);
-      line-height: var(--tw-leading, var(--text-3xl--line-height));
-    }
-  }
-
   @media (min-width: 64rem) {
-    .lg\:top-4 {
-      top: calc(var(--spacing) * 4);
-    }
-
-    .lg\:right-5 {
-      right: calc(var(--spacing) * 5);
-    }
-
-    .lg\:bottom-8 {
-      bottom: calc(var(--spacing) * 8);
-    }
-
-    .lg\:left-5 {
-      left: calc(var(--spacing) * 5);
-    }
-
-    .lg\:left-auto {
-      left: auto;
-    }
-
-    .lg\:flex {
-      display: flex;
+    .lg\:h-14 {
+      height: calc(var(--spacing) * 14);
     }
 
     .lg\:h-\[32px\] {
@@ -2520,59 +2812,17 @@
       height: 112px;
     }
 
+    .lg\:w-14 {
+      width: calc(var(--spacing) * 14);
+    }
+
     .lg\:w-\[92px\] {
       width: 92px;
-    }
-
-    .lg\:w-\[276px\] {
-      width: 276px;
-    }
-
-    .lg\:translate-x-0 {
-      --tw-translate-x: 0px;
-      translate: var(--tw-translate-x) var(--tw-translate-y);
-    }
-
-    .lg\:flex-col {
-      flex-direction: column;
-    }
-
-    .lg\:items-start {
-      align-items: flex-start;
-    }
-
-    .lg\:gap-2\.5 {
-      gap: calc(var(--spacing) * 2.5);
-    }
-
-    .lg\:gap-4 {
-      gap: calc(var(--spacing) * 4);
-    }
-
-    .lg\:px-4 {
-      padding-inline: calc(var(--spacing) * 4);
-    }
-
-    .lg\:px-5 {
-      padding-inline: calc(var(--spacing) * 5);
-    }
-
-    .lg\:py-5 {
-      padding-block: calc(var(--spacing) * 5);
     }
 
     .lg\:text-4xl {
       font-size: var(--text-4xl);
       line-height: var(--tw-leading, var(--text-4xl--line-height));
-    }
-
-    .lg\:text-base {
-      font-size: var(--text-base);
-      line-height: var(--tw-leading, var(--text-base--line-height));
-    }
-
-    .lg\:text-\[28px\] {
-      font-size: 28px;
     }
   }
 }
@@ -2639,6 +2889,24 @@
   .animate-pack-in, .animate-star-pop, .animate-finish-in {
     animation: none;
   }
+}
+
+@property --tw-translate-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-translate-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --tw-translate-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
 }
 
 @property --tw-rotate-x {
@@ -2941,24 +3209,6 @@
   syntax: "*";
   inherits: false;
   initial-value: 1;
-}
-
-@property --tw-translate-x {
-  syntax: "*";
-  inherits: false;
-  initial-value: 0;
-}
-
-@property --tw-translate-y {
-  syntax: "*";
-  inherits: false;
-  initial-value: 0;
-}
-
-@property --tw-translate-z {
-  syntax: "*";
-  inherits: false;
-  initial-value: 0;
 }
 /*$vite$:1*/</style>
   </head>
@@ -15170,64 +15420,116 @@
 	}
 	// src/game/layout.ts
 	/**
-	* Computes a clean, centered puzzle board rectangle that never collides with
-	* the top HUD, top-right control card, bottom navigation bar, or victory card
-	* across Desktop (>=1024px), Portrait/Landscape Tablet, and Mobile viewports.
+	* Classifies the game container into one of three deterministic layout modes so
+	* both the Canvas2D board geometry and DOM HUD/victory cards share identical
+	* safe zones across Desktop, Tablet (portrait & landscape), and Mobile (portrait & landscape).
+	*/
+	function getGameViewportLayout(width, height, mode = "PLAYING") {
+		const safeW = Math.max(240, width);
+		const safeH = Math.max(240, height);
+		const isSmallPhone = Math.min(safeW, safeH) < 480;
+		const isShortViewport = safeH < 560;
+		if (safeW >= 1024 && safeH >= 560) {
+			if (mode === "FINISH") return {
+				kind: "desktop",
+				isSmallPhone: false,
+				isShortViewport: false,
+				topReserve: Math.max(18, Math.round(safeH * .04)),
+				bottomReserve: Math.max(18, Math.round(safeH * .04)),
+				leftReserve: 176,
+				rightReserve: 308
+			};
+			return {
+				kind: "desktop",
+				isSmallPhone: false,
+				isShortViewport: false,
+				topReserve: Math.max(18, Math.round(safeH * .04)),
+				bottomReserve: Math.max(18, Math.round(safeH * .04)),
+				leftReserve: 184,
+				rightReserve: 24
+			};
+		}
+		if (safeW >= 520 && safeW > safeH * 1.15) {
+			const vertPad = safeH < 420 ? 10 : 14;
+			if (mode === "FINISH") return {
+				kind: "landscape-compact",
+				isSmallPhone,
+				isShortViewport,
+				topReserve: vertPad,
+				bottomReserve: vertPad,
+				leftReserve: safeW < 700 ? 118 : 138,
+				rightReserve: safeW < 700 ? 214 : 238
+			};
+			return {
+				kind: "landscape-compact",
+				isSmallPhone,
+				isShortViewport,
+				topReserve: vertPad,
+				bottomReserve: vertPad,
+				leftReserve: safeW < 700 ? 124 : 148,
+				rightReserve: safeW < 700 ? 14 : 20
+			};
+		}
+		const isPhoneWidth = safeW < 640;
+		const sidePad = isPhoneWidth ? 10 : 20;
+		const topReserve = isPhoneWidth ? 54 : 62;
+		if (mode === "FINISH") return {
+			kind: "portrait-compact",
+			isSmallPhone,
+			isShortViewport,
+			topReserve,
+			bottomReserve: isPhoneWidth ? safeH < 640 ? 196 : 212 : 230,
+			leftReserve: sidePad,
+			rightReserve: sidePad
+		};
+		return {
+			kind: "portrait-compact",
+			isSmallPhone,
+			isShortViewport,
+			topReserve,
+			bottomReserve: isPhoneWidth ? 54 : 62,
+			leftReserve: sidePad,
+			rightReserve: sidePad
+		};
+	}
+	/**
+	* Computes a clean, maximized square puzzle board rectangle that never collides with
+	* the top/left HUD, bottom navigation bar, or victory card across Desktop,
+	* Portrait/Landscape Tablet, and Portrait/Landscape Mobile viewports.
 	*/
 	function computeResponsiveBoardRect(width, height, mode) {
 		const safeW = Math.max(240, width);
 		const safeH = Math.max(240, height);
-		const isWideDesktop = safeW >= 1024;
-		const isMobile = safeW < 640;
-		if (mode === "FINISH") {
-			if (isWideDesktop) {
-				const leftReserve = 164;
-				const rightReserve = 308;
-				const vertMargin = Math.max(20, safeH * .045);
-				const maxBoardW = Math.max(220, safeW - leftReserve - rightReserve);
-				const maxBoardH = Math.max(220, safeH - vertMargin * 2);
-				const sizePx = Math.floor(Math.min(maxBoardW, maxBoardH));
-				const centeredX = Math.floor((safeW - sizePx) / 2);
-				const minX = Math.max(16, leftReserve);
-				const maxX = Math.max(minX, safeW - rightReserve - sizePx);
-				return {
-					x: Math.min(Math.max(centeredX, minX), maxX),
-					y: Math.floor((safeH - sizePx) / 2),
-					sizePx
-				};
-			}
-			const topClearance = isMobile ? 104 : 96;
-			const bottomReserve = isMobile ? 256 : 264;
-			const maxBoardW = Math.max(180, safeW - (isMobile ? 12 : 24) * 2);
-			const maxBoardH = Math.max(180, safeH - topClearance - bottomReserve);
-			const sizePx = Math.floor(Math.min(maxBoardW, maxBoardH));
-			return {
-				x: Math.floor((safeW - sizePx) / 2),
-				y: Math.floor(topClearance + Math.max(0, (safeH - topClearance - bottomReserve - sizePx) / 2)),
-				sizePx
-			};
-		}
-		if (isWideDesktop) {
-			const sideClearance = safeW < 1180 ? 196 : 210;
-			const vertMargin = Math.max(20, safeH * .045);
-			const maxBoardW = Math.max(240, safeW - sideClearance * 2);
-			const maxBoardH = Math.max(240, safeH - vertMargin * 2);
-			const sizePx = Math.floor(Math.min(maxBoardW, maxBoardH));
-			return {
-				x: Math.floor((safeW - sizePx) / 2),
-				y: Math.floor((safeH - sizePx) / 2),
-				sizePx
-			};
-		}
-		const topClearance = isMobile ? 108 : 104;
-		const bottomClearance = isMobile ? 108 : 112;
-		const maxBoardW = Math.max(200, safeW - (isMobile ? 12 : 24) * 2);
-		const maxBoardH = Math.max(200, safeH - topClearance - bottomClearance);
-		const sizePx = Math.floor(Math.min(maxBoardW, maxBoardH));
+		const vp = getGameViewportLayout(safeW, safeH, mode);
+		const availW = Math.max(150, safeW - vp.leftReserve - vp.rightReserve);
+		const availH = Math.max(150, safeH - vp.topReserve - vp.bottomReserve);
+		const sizePx = Math.floor(Math.min(availW, availH));
+		const idealX = Math.floor((safeW - sizePx) / 2);
+		const minX = vp.leftReserve;
+		const maxX = Math.max(minX, safeW - vp.rightReserve - sizePx);
 		return {
-			x: Math.floor((safeW - sizePx) / 2),
-			y: Math.floor(topClearance + Math.max(0, (safeH - topClearance - bottomClearance - sizePx) / 2)),
+			x: Math.min(Math.max(idealX, minX), maxX),
+			y: Math.floor(vp.topReserve + Math.max(0, (availH - sizePx) / 2)),
 			sizePx
+		};
+	}
+	/**
+	* Maps local canvas coordinates to a board cell.
+	* - On pointer down (`allowEdgeClamp = false`), allows a tiny touch forgiveness margin
+	*   around the board border (6px) so tapping outer monsters is effortless.
+	* - While actively dragging (`allowEdgeClamp = true`), clamps coordinates within a
+	*   generous border halo (`0.85 * tile`) so fast finger drags hugging the outer edge
+	*   never stutter or drop out of the grid.
+	*/
+	function pointToBoardCell(x, y, boardRect, gridSize, allowEdgeClamp) {
+		const { x: bx, y: by, sizePx } = boardRect;
+		if (sizePx <= 0 || gridSize <= 0) return null;
+		const tile = sizePx / gridSize;
+		const margin = allowEdgeClamp ? tile * .85 : Math.min(8, tile * .14);
+		if (x < bx - margin || x > bx + sizePx + margin || y < by - margin || y > by + sizePx + margin) return null;
+		return {
+			col: Math.max(0, Math.min(gridSize - 1, Math.floor((x - bx) / tile))),
+			row: Math.max(0, Math.min(gridSize - 1, Math.floor((y - by) / tile)))
 		};
 	}
 	/**
@@ -16343,13 +16645,11 @@
 			})]
 		});
 	}
-	function SpeakerGlyph({ muted }) {
+	function SpeakerGlyph({ muted, className = "w-11 h-11 sm:w-12 sm:h-12 lg:w-14 lg:h-14" }) {
 		return /* @__PURE__ */ import_jsx_runtime.jsxs("svg", {
-			width: "56",
-			height: "56",
 			viewBox: "0 0 64 64",
 			"aria-hidden": "true",
-			className: `transition-opacity duration-200 ${muted ? "opacity-30" : "opacity-95"}`,
+			className: `${className} transition-opacity duration-200 ${muted ? "opacity-30" : "opacity-95"}`,
 			children: [/* @__PURE__ */ import_jsx_runtime.jsx("path", {
 				d: "M10 24h11l14-12v40L21 40H10z",
 				fill: "#060606",
@@ -16396,7 +16696,7 @@
 		}
 		return list;
 	}
-	function ConnectionGame({ lang, progress, externalNavRequest, onLevelComplete, onAudioActivated }) {
+	function ConnectionGame({ lang, progress, externalNavRequest, onLevelComplete, onAudioActivated, onScreenChange }) {
 		const containerRef = import_react.useRef(null);
 		const canvasRef = import_react.useRef(null);
 		const [screen, setScreen] = import_react.useState("TITLE");
@@ -16406,6 +16706,16 @@
 		const [showHelpPanel, setShowHelpPanel] = import_react.useState(false);
 		const [musicOn, setMusicOn] = import_react.useState(() => soundEngine.isMusicEnabled());
 		const [elapsedSec, setElapsedSec] = import_react.useState(0);
+		const [viewportInfo, setViewportInfo] = import_react.useState(() => {
+			const w = typeof window !== "undefined" ? window.innerWidth : 1440;
+			const h = typeof window !== "undefined" ? window.innerHeight : 816;
+			return {
+				kind: getGameViewportLayout(w, h, "PLAYING").kind,
+				isShortLandscape: h < 540 && w > h,
+				isCompactHeight: h < 660,
+				isPhoneWidth: w < 640
+			};
+		});
 		const [finishSnapshot, setFinishSnapshot] = import_react.useState(null);
 		const screenRef = import_react.useRef("TITLE");
 		const modelRef = import_react.useRef(null);
@@ -16428,14 +16738,20 @@
 		const finishTimersRef = import_react.useRef([]);
 		const callbacksRef = import_react.useRef({
 			onLevelComplete,
-			onAudioActivated
+			onAudioActivated,
+			onScreenChange
 		});
 		import_react.useEffect(() => {
 			callbacksRef.current = {
 				onLevelComplete,
-				onAudioActivated
+				onAudioActivated,
+				onScreenChange
 			};
-		}, [onLevelComplete, onAudioActivated]);
+		}, [
+			onLevelComplete,
+			onAudioActivated,
+			onScreenChange
+		]);
 		import_react.useEffect(() => {
 			return soundEngine.subscribe(() => {
 				setMusicOn(soundEngine.isMusicEnabled());
@@ -16445,6 +16761,7 @@
 			screenRef.current = screen;
 			const bodyState = screen === "TITLE" || screen === "PACK_SELECT" ? "title" : screen === "PLAYING" ? "playing" : "gameover";
 			document.body.dataset.state = bodyState;
+			callbacksRef.current.onScreenChange?.(screen);
 		}, [screen]);
 		const clearFinishTimers = import_react.useCallback(() => {
 			finishTimersRef.current.forEach((id) => window.clearTimeout(id));
@@ -16572,6 +16889,16 @@
 					canvas.width = targetW;
 					canvas.height = targetH;
 				}
+				const vp = getGameViewportLayout(width, height, "PLAYING");
+				const nextShortLandscape = height < 540 && width > height;
+				const nextCompactHeight = height < 660;
+				const nextPhoneWidth = width < 640;
+				setViewportInfo((prev) => prev.kind === vp.kind && prev.isShortLandscape === nextShortLandscape && prev.isCompactHeight === nextCompactHeight && prev.isPhoneWidth === nextPhoneWidth ? prev : {
+					kind: vp.kind,
+					isShortLandscape: nextShortLandscape,
+					isCompactHeight: nextCompactHeight,
+					isPhoneWidth: nextPhoneWidth
+				});
 			};
 			syncCanvasSize();
 			let resizeRafId = null;
@@ -16594,9 +16921,10 @@
 			const frame = (ts) => {
 				rafId = window.requestAnimationFrame(frame);
 				const currentScreen = screenRef.current;
+				const isActivelyDrawing = currentScreen === "PLAYING" && Boolean(modelRef.current?.drawing);
 				const hasFireworks = currentScreen === "FINISH" && fireworksRef.current.active && (fireworksRef.current.elapsed < 7.8 || fireworksRef.current.sparks.length > 0 || fireworksRef.current.rockets.length > 0);
-				const minIntervalMs = currentScreen === "FINISH" ? hasFireworks ? 48 : 120 : 28;
-				if (ts - lastDrawTs < minIntervalMs) return;
+				const minIntervalMs = isActivelyDrawing ? 0 : currentScreen === "PLAYING" ? 28 : currentScreen === "FINISH" ? hasFireworks ? 36 : 120 : 30;
+				if (minIntervalMs > 0 && ts - lastDrawTs < minIntervalMs) return;
 				lastDrawTs = ts;
 				const dt = Math.min((ts - lastTs) / 1e3, .05);
 				lastTs = ts;
@@ -16608,17 +16936,18 @@
 					if (currentScreen === "TITLE") {
 						logoPhase += dt * 3.6;
 						logoIntroTime = Math.min(1.6, logoIntroTime + dt);
+						const isShortLand = height < 540 && width > height;
 						const unit = Math.min(width, height) / 1024;
-						const logoScale = Math.max(.45, unit * .94);
+						const logoScale = isShortLand ? Math.max(.38, Math.min(unit * 1.15, .56)) : Math.max(.42, Math.min(unit * .94, width / 920));
 						let scaleXMod = .96 + .04 * Math.sin(-logoPhase);
 						if (logoIntroTime < 1.1) {
 							const p = logoIntroTime / 1.1;
 							const elastic = 1 - Math.exp(-5.5 * p) * Math.cos(p * Math.PI * 2.2);
 							scaleXMod *= Math.max(.05, elastic);
 						}
-						const bobY = Math.sin(logoPhase) * 14 * unit;
+						const bobY = Math.sin(logoPhase) * (isShortLand ? 6 : 12 * unit);
 						const logoCenterX = width * .5;
-						const logoCenterY = Math.max(height * .21, 130 * unit) + bobY;
+						const logoCenterY = isShortLand ? Math.max(height * .26, 62) + bobY : Math.max(height * .21, 92) + bobY;
 						drawConnectionLogo(ctx, logoCenterX, logoCenterY, logoScale, scaleXMod, pointerPosRef.current.x - logoCenterX, pointerPosRef.current.y - logoCenterY);
 					}
 				} else {
@@ -16700,23 +17029,12 @@
 				ro.disconnect();
 			};
 		}, []);
-		const clientToCell = import_react.useCallback((clientX, clientY) => {
+		const clientToCell = import_react.useCallback((clientX, clientY, allowEdgeClamp = false) => {
 			const canvas = canvasRef.current;
 			const model = modelRef.current;
 			if (!canvas || !model) return null;
 			const rect = canvas.getBoundingClientRect();
-			const x = clientX - rect.left;
-			const y = clientY - rect.top;
-			const { x: bx, y: by, sizePx } = boardRectRef.current;
-			if (sizePx <= 0) return null;
-			const tile = sizePx / model.size;
-			const col = Math.floor((x - bx) / tile);
-			const row = Math.floor((y - by) / tile);
-			if (col < 0 || row < 0 || col >= model.size || row >= model.size) return null;
-			return {
-				col,
-				row
-			};
+			return pointToBoardCell(clientX - rect.left, clientY - rect.top, boardRectRef.current, model.size, allowEdgeClamp);
 		}, []);
 		const checkModelFeedback = import_react.useCallback(() => {
 			const model = modelRef.current;
@@ -16768,7 +17086,7 @@
 			if (screenRef.current !== "PLAYING") return;
 			const model = modelRef.current;
 			if (!model) return;
-			const cell = clientToCell(e.clientX, e.clientY);
+			const cell = clientToCell(e.clientX, e.clientY, false);
 			if (!cell) return;
 			activePointerIdRef.current = e.pointerId;
 			try {
@@ -16794,7 +17112,7 @@
 			if (screenRef.current !== "PLAYING") return;
 			const model = modelRef.current;
 			if (!model || !model.drawing) return;
-			const cell = clientToCell(e.clientX, e.clientY);
+			const cell = clientToCell(e.clientX, e.clientY, true);
 			if (!cell) return;
 			stepModelTowardsCell(model, cell.col, cell.row, checkModelFeedback);
 		}, [clientToCell, checkModelFeedback]);
@@ -16841,13 +17159,16 @@
 					"aria-pressed": musicOn,
 					"aria-label": musicOn ? "Mute background music" : "Unmute background music",
 					title: musicOn ? "關閉音樂 / Mute Music (M)" : "開啟音樂 / Unmute Music (M)",
-					className: "absolute top-3 left-4 z-10 p-1 rounded-xl hover:scale-105 active:scale-95 transition-transform cursor-pointer focus-visible:outline-2 focus-visible:outline-amber-400",
-					children: /* @__PURE__ */ import_jsx_runtime.jsx(SpeakerGlyph, { muted: !musicOn })
+					className: "absolute top-2.5 left-2.5 sm:top-3 sm:left-4 z-10 p-1 rounded-xl hover:scale-105 active:scale-95 transition-transform cursor-pointer focus-visible:outline-2 focus-visible:outline-amber-400",
+					children: /* @__PURE__ */ import_jsx_runtime.jsx(SpeakerGlyph, {
+						muted: !musicOn,
+						className: viewportInfo.isShortLandscape ? "w-9 h-9" : "w-9 h-9 sm:w-12 sm:h-12 lg:w-14 lg:h-14"
+					})
 				}),
 				screen === "TITLE" && /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-					className: "pointer-events-none absolute inset-0 z-10 flex flex-col items-center justify-end pb-[10vh] sm:pb-[12vh] px-4",
+					className: `pointer-events-none absolute inset-0 z-10 flex flex-col items-center justify-end px-4 ${viewportInfo.isShortLandscape ? "pb-4" : viewportInfo.isCompactHeight ? "pb-6" : "pb-[10vh] sm:pb-[12vh]"}`,
 					children: /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-						className: "pointer-events-auto w-full max-w-[560px] flex flex-col gap-3",
+						className: `pointer-events-auto w-full ${viewportInfo.isShortLandscape ? "max-w-[660px] grid grid-cols-2 gap-2.5" : "max-w-[560px] flex flex-col gap-2.5 sm:gap-3"}`,
 						children: PACK_DEFINITIONS.map((pack, idx) => {
 							const solved = Math.min(pack.totalLevels, progress.scores[idx]?.length ?? 0);
 							return /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
@@ -16858,7 +17179,7 @@
 									backgroundColor: pack.barColor,
 									animationDelay: `${.08 + idx * .08}s`
 								},
-								className: "animate-pack-in w-full h-[54px] sm:h-[62px] rounded-[20px] px-5 sm:px-6 flex items-center justify-between text-white font-bold text-2xl sm:text-[32px] leading-none shadow-lg hover:brightness-110 hover:scale-[1.015] active:scale-[0.99] transition-all cursor-pointer focus-visible:outline-2 focus-visible:outline-white",
+								className: `animate-pack-in w-full rounded-[18px] sm:rounded-[20px] flex items-center justify-between text-white font-bold leading-none shadow-lg hover:brightness-110 hover:scale-[1.015] active:scale-[0.99] transition-all cursor-pointer focus-visible:outline-2 focus-visible:outline-white ${viewportInfo.isShortLandscape ? "h-[46px] px-4 text-lg" : "h-[50px] sm:h-[62px] px-4 sm:px-6 text-xl sm:text-[32px]"}`,
 								children: [/* @__PURE__ */ import_jsx_runtime.jsx("span", {
 									className: "whitespace-nowrap truncate tracking-wide",
 									style: {
@@ -16867,7 +17188,7 @@
 									},
 									children: pack.name
 								}), /* @__PURE__ */ import_jsx_runtime.jsxs("span", {
-									className: "tabular-nums whitespace-nowrap shrink-0 ml-4",
+									className: "tabular-nums whitespace-nowrap shrink-0 ml-3 sm:ml-4",
 									style: {
 										fontFamily: "Georgia, \"Times New Roman\", \"Trebuchet MS\", serif",
 										textShadow: pack.id === 3 ? "0 1px 4px rgba(0,0,0,0.6)" : "0 1px 2px rgba(0,0,0,0.3)"
@@ -16883,44 +17204,44 @@
 					})
 				}),
 				screen === "PACK_SELECT" && /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-					className: "pointer-events-none absolute inset-0 z-10 flex flex-col items-center justify-between py-4 sm:py-6 px-4 gap-2",
+					className: `pointer-events-none absolute inset-0 z-10 flex flex-col items-center justify-between px-3 sm:px-4 ${viewportInfo.isShortLandscape ? "py-2 gap-1.5" : "py-3 sm:py-6 gap-2"}`,
 					children: [
 						/* @__PURE__ */ import_jsx_runtime.jsx("div", {
-							className: "shrink-0 mt-1 bg-black text-white font-bold text-2xl sm:text-4xl px-6 py-2 rounded-2xl shadow-xl",
+							className: `shrink-0 bg-black text-white font-bold rounded-2xl shadow-xl ${viewportInfo.isShortLandscape ? "text-lg px-4 py-1" : "mt-0.5 text-lg sm:text-3xl lg:text-4xl px-4 sm:px-6 py-1.5 sm:py-2"}`,
 							children: /* @__PURE__ */ import_jsx_runtime.jsx("span", {
 								style: { fontFamily: "\"Noto Sans TC\", \"PingFang TC\", \"Microsoft JhengHei\", \"Trebuchet MS\", sans-serif" },
 								children: activePack.name
 							})
 						}),
 						/* @__PURE__ */ import_jsx_runtime.jsx("div", {
-							className: "pointer-events-auto w-full max-w-[740px] flex-1 min-h-0 flex items-center justify-center overflow-y-auto py-1",
+							className: "pointer-events-auto w-full max-w-[740px] flex-1 min-h-0 flex flex-col overflow-y-auto py-1",
 							children: /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-								className: "w-full grid grid-cols-5 gap-x-2.5 sm:gap-x-5 gap-y-2.5 sm:gap-y-4 justify-items-center",
+								className: `my-auto w-full grid grid-cols-5 justify-items-center ${viewportInfo.isShortLandscape ? "gap-x-2 gap-y-1.5" : "gap-x-2 sm:gap-x-5 gap-y-2.5 sm:gap-y-4"}`,
 								children: Array.from({ length: 20 }, (_, slot) => {
 									const lvIdx = effectivePageOffset + slot;
-									if (!(lvIdx <= maxVisibleLevelIndex)) return /* @__PURE__ */ import_jsx_runtime.jsx("div", { className: "w-[60px] h-[78px] sm:w-[86px] sm:h-[104px] lg:w-[92px] lg:h-[112px]" }, slot);
+									if (!(lvIdx <= maxVisibleLevelIndex)) return /* @__PURE__ */ import_jsx_runtime.jsx("div", { className: viewportInfo.isShortLandscape ? "w-[56px] h-[52px]" : "w-[58px] h-[74px] sm:w-[86px] sm:h-[104px] lg:w-[92px] lg:h-[112px]" }, slot);
 									const bestSec = packScores[lvIdx];
 									const stars = typeof bestSec === "number" ? getStars(bestSec, activePack.size, activePack.colors) : 0;
 									return /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
 										type: "button",
 										onClick: () => startLevel(packIndex, lvIdx),
 										"aria-label": `Level ${lvIdx + 1}, ${stars} stars`,
-										className: "group w-[60px] sm:w-[86px] lg:w-[92px] flex flex-col rounded-sm overflow-hidden shadow-xl hover:scale-105 active:scale-95 transition-transform duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-amber-400",
+										className: `group flex flex-col rounded-sm overflow-hidden shadow-xl hover:scale-105 active:scale-95 transition-transform duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-amber-400 ${viewportInfo.isShortLandscape ? "w-[56px]" : "w-[58px] sm:w-[86px] lg:w-[92px]"}`,
 										children: [/* @__PURE__ */ import_jsx_runtime.jsx("div", {
-											className: "w-full h-[52px] sm:h-[72px] lg:h-[78px] bg-white text-black flex items-center justify-center font-bold text-2xl sm:text-3xl lg:text-4xl tabular-nums",
+											className: `w-full bg-white text-black flex items-center justify-center font-bold tabular-nums ${viewportInfo.isShortLandscape ? "h-[34px] text-lg" : "h-[50px] sm:h-[72px] lg:h-[78px] text-2xl sm:text-3xl lg:text-4xl"}`,
 											children: /* @__PURE__ */ import_jsx_runtime.jsx("span", {
 												style: { fontFamily: "Georgia, \"Times New Roman\", serif" },
 												children: lvIdx + 1
 											})
 										}), /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-											className: "w-full h-[24px] sm:h-[30px] lg:h-[32px] bg-black flex items-center justify-center gap-0.5 px-1",
+											className: `w-full bg-black flex items-center justify-center gap-0.5 px-1 ${viewportInfo.isShortLandscape ? "h-[18px]" : "h-[24px] sm:h-[30px] lg:h-[32px]"}`,
 											children: [
 												0,
 												1,
 												2
 											].map((s) => /* @__PURE__ */ import_jsx_runtime.jsx(StarIcon, {
 												filled: s < stars,
-												size: 18
+												size: viewportInfo.isShortLandscape ? 12 : 16
 											}, s))
 										})]
 									}, lvIdx);
@@ -16928,14 +17249,14 @@
 							})
 						}),
 						/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-							className: "pointer-events-auto shrink-0 flex items-center gap-3 sm:gap-4 pb-16 sm:pb-4",
+							className: `pointer-events-auto shrink-0 flex items-center gap-3 sm:gap-4 ${viewportInfo.isShortLandscape ? "pb-0.5" : "pb-2 sm:pb-4"}`,
 							children: [
 								/* @__PURE__ */ import_jsx_runtime.jsx("button", {
 									type: "button",
 									onClick: () => setPageOffset((prev) => Math.max(0, Math.min(prev, maxPageOffset) - 20)),
 									disabled: effectivePageOffset === 0,
 									"aria-label": "Previous page of levels",
-									className: "bg-black text-white font-bold text-2xl sm:text-3xl px-4 sm:px-5 py-1.5 sm:py-2 rounded-xl hover:bg-neutral-800 disabled:opacity-45 transition cursor-pointer disabled:cursor-default shadow-lg",
+									className: `bg-black text-white font-bold rounded-xl hover:bg-neutral-800 disabled:opacity-45 transition cursor-pointer disabled:cursor-default shadow-lg ${viewportInfo.isShortLandscape ? "text-lg px-3.5 py-1" : "text-xl sm:text-3xl px-4 sm:px-5 py-1.5 sm:py-2"}`,
 									style: { fontFamily: "Georgia, \"Times New Roman\", serif" },
 									children: "<"
 								}),
@@ -16944,16 +17265,16 @@
 									"data-testid": "packselect-home-bottom-btn",
 									onClick: returnToTitle,
 									"aria-label": lang === "zh" ? "回到主選單" : "Back to Main Menu",
-									className: "bg-black text-white font-bold text-xl sm:text-2xl px-6 py-1.5 sm:py-2 rounded-xl hover:bg-neutral-800 border border-white/20 transition cursor-pointer flex items-center gap-2 whitespace-nowrap shadow-lg",
+									className: `bg-black text-white font-bold rounded-xl hover:bg-neutral-800 border border-white/20 transition cursor-pointer flex items-center gap-2 whitespace-nowrap shadow-lg ${viewportInfo.isShortLandscape ? "text-sm px-4 py-1.5" : "text-base sm:text-2xl px-5 sm:px-6 py-1.5 sm:py-2"}`,
 									style: { fontFamily: lang === "zh" ? "\"Noto Sans TC\", \"PingFang TC\", \"Microsoft JhengHei\", sans-serif" : "Georgia, \"Times New Roman\", serif" },
-									children: [/* @__PURE__ */ import_jsx_runtime.jsx(House, { className: "w-5 h-5 text-amber-400 shrink-0" }), lang === "zh" ? "回主選單" : "Main Menu"]
+									children: [/* @__PURE__ */ import_jsx_runtime.jsx(House, { className: viewportInfo.isShortLandscape ? "w-4 h-4 text-amber-400 shrink-0" : "w-4 h-4 sm:w-5 sm:h-5 text-amber-400 shrink-0" }), lang === "zh" ? "回主選單" : "Main Menu"]
 								}),
 								/* @__PURE__ */ import_jsx_runtime.jsx("button", {
 									type: "button",
 									onClick: () => setPageOffset((prev) => Math.min(maxPageOffset, Math.min(prev, maxPageOffset) + 20)),
 									disabled: effectivePageOffset >= maxPageOffset,
 									"aria-label": "Next page of levels",
-									className: "bg-black text-white font-bold text-2xl sm:text-3xl px-4 sm:px-5 py-1.5 sm:py-2 rounded-xl hover:bg-neutral-800 disabled:opacity-45 transition cursor-pointer disabled:cursor-default shadow-lg",
+									className: `bg-black text-white font-bold rounded-xl hover:bg-neutral-800 disabled:opacity-45 transition cursor-pointer disabled:cursor-default shadow-lg ${viewportInfo.isShortLandscape ? "text-lg px-3.5 py-1" : "text-xl sm:text-3xl px-4 sm:px-5 py-1.5 sm:py-2"}`,
 									style: { fontFamily: "Georgia, \"Times New Roman\", serif" },
 									children: ">"
 								})
@@ -16970,20 +17291,20 @@
 						if (e.target === e.currentTarget) setShowHelpPanel(false);
 					},
 					children: /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-						className: "animate-finish-in bg-black border border-white/15 rounded-[44px] max-w-[660px] w-full px-8 sm:px-12 py-10 sm:py-12 text-white shadow-2xl",
+						className: "animate-finish-in bg-black border border-white/15 rounded-[36px] max-w-[660px] w-full px-6 sm:px-12 py-7 sm:py-12 text-white shadow-2xl max-h-[90%] overflow-y-auto",
 						children: [
 							/* @__PURE__ */ import_jsx_runtime.jsx("h2", {
-								className: "text-3xl sm:text-4xl font-bold text-center mb-6",
+								className: "text-2xl sm:text-4xl font-bold text-center mb-4 sm:mb-6",
 								style: { fontFamily: "Georgia, \"Times New Roman\", serif" },
 								children: "How to solve Connection"
 							}),
 							/* @__PURE__ */ import_jsx_runtime.jsx("p", {
-								className: "text-xl sm:text-2xl leading-relaxed text-white/95 text-justify",
+								className: "text-base sm:text-2xl leading-relaxed text-white/95 text-justify",
 								style: { fontFamily: "Georgia, \"Times New Roman\", serif" },
 								children: "There is a magic square grid and tiny monsters are all over it. Your job is to connect each two monsters having the same color with a line. Connection lines should not cross each other."
 							}),
 							/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-								className: "mt-8 flex flex-wrap items-center justify-center gap-3",
+								className: "mt-6 sm:mt-8 flex flex-wrap items-center justify-center gap-3",
 								children: [
 									/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
 										type: "button",
@@ -16991,7 +17312,7 @@
 											setShowHelpPanel(false);
 											returnToPackSelect();
 										},
-										className: "px-5 py-2 bg-amber-500/20 hover:bg-amber-500/30 border border-amber-400/40 rounded-xl text-sm font-semibold text-amber-200 transition cursor-pointer flex items-center gap-1.5",
+										className: "px-4 py-2 bg-amber-500/20 hover:bg-amber-500/30 border border-amber-400/40 rounded-xl text-sm font-semibold text-amber-200 transition cursor-pointer flex items-center gap-1.5",
 										children: [/* @__PURE__ */ import_jsx_runtime.jsx(LayoutGrid, { className: "w-4 h-4" }), lang === "zh" ? "回到題號單" : "Level List"]
 									}),
 									/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
@@ -17000,13 +17321,13 @@
 											setShowHelpPanel(false);
 											returnToTitle();
 										},
-										className: "px-5 py-2 bg-cyan-500/20 hover:bg-cyan-500/30 border border-cyan-400/40 rounded-xl text-sm font-semibold text-cyan-200 transition cursor-pointer flex items-center gap-1.5",
+										className: "px-4 py-2 bg-cyan-500/20 hover:bg-cyan-500/30 border border-cyan-400/40 rounded-xl text-sm font-semibold text-cyan-200 transition cursor-pointer flex items-center gap-1.5",
 										children: [/* @__PURE__ */ import_jsx_runtime.jsx(House, { className: "w-4 h-4" }), lang === "zh" ? "回到主選單" : "Main Menu"]
 									}),
 									/* @__PURE__ */ import_jsx_runtime.jsx("button", {
 										type: "button",
 										onClick: () => setShowHelpPanel(false),
-										className: "px-6 py-2 bg-white/15 hover:bg-white/25 rounded-xl text-sm font-semibold text-white transition cursor-pointer",
+										className: "px-5 py-2 bg-white/15 hover:bg-white/25 rounded-xl text-sm font-semibold text-white transition cursor-pointer",
 										children: lang === "zh" ? "關閉" : "Close"
 									})
 								]
@@ -17014,18 +17335,18 @@
 						]
 					})
 				}),
-				(screen === "PLAYING" || screen === "FINISH") && /* @__PURE__ */ import_jsx_runtime.jsxs(import_jsx_runtime.Fragment, { children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-					className: "pointer-events-none absolute top-2.5 lg:top-4 left-2.5 sm:left-4 lg:left-5 z-10 flex flex-row flex-wrap lg:flex-col items-center lg:items-start gap-1.5 sm:gap-2 lg:gap-2.5",
+				(screen === "PLAYING" || screen === "FINISH") && /* @__PURE__ */ import_jsx_runtime.jsx(import_jsx_runtime.Fragment, { children: viewportInfo.kind === "desktop" ? /* @__PURE__ */ import_jsx_runtime.jsxs(import_jsx_runtime.Fragment, { children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+					className: "pointer-events-none absolute top-4 left-5 z-10 flex flex-col items-start gap-2.5",
 					children: [
 						/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 							"data-testid": "level-label",
-							className: "bg-black text-white font-bold text-base sm:text-xl lg:text-[28px] leading-none px-2.5 py-1.5 sm:px-3.5 sm:py-2 lg:px-4 rounded-xl shadow-lg whitespace-nowrap",
+							className: "bg-black text-white font-bold text-[28px] leading-none px-4 py-2 rounded-xl shadow-lg whitespace-nowrap",
 							style: { fontFamily: "Georgia, \"Times New Roman\", serif" },
 							children: ["Level ", levelIndex + 1]
 						}),
 						/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 							"data-testid": "timer-label",
-							className: "bg-black text-white font-bold text-base sm:text-xl lg:text-[28px] leading-none px-2.5 py-1.5 sm:px-3.5 sm:py-2 lg:px-4 rounded-xl shadow-lg tabular-nums whitespace-nowrap",
+							className: "bg-black text-white font-bold text-[28px] leading-none px-4 py-2 rounded-xl shadow-lg tabular-nums whitespace-nowrap",
 							style: { fontFamily: "Georgia, \"Times New Roman\", serif" },
 							children: [elapsedSec, " sec"]
 						}),
@@ -17040,81 +17361,172 @@
 							"aria-pressed": musicOn,
 							"aria-label": musicOn ? lang === "zh" ? "關閉遊戲音樂" : "Mute game music" : lang === "zh" ? "開啟遊戲音樂" : "Unmute game music",
 							title: musicOn ? lang === "zh" ? "關閉音樂 (M)" : "Mute Music (M)" : lang === "zh" ? "開啟音樂 (M)" : "Unmute Music (M)",
-							className: "pointer-events-auto bg-black hover:bg-neutral-800 text-white font-bold text-xs sm:text-sm lg:text-base leading-none px-2.5 py-1.5 sm:px-3.5 sm:py-2 rounded-xl shadow-lg flex items-center gap-1.5 sm:gap-2 transition cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-amber-400",
-							children: [musicOn ? /* @__PURE__ */ import_jsx_runtime.jsx(Volume2, { className: "w-3.5 h-3.5 sm:w-4 sm:h-4 text-emerald-400 shrink-0" }) : /* @__PURE__ */ import_jsx_runtime.jsx(VolumeX, { className: "w-3.5 h-3.5 sm:w-4 sm:h-4 text-rose-400 shrink-0" }), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: musicOn ? lang === "zh" ? "音樂：開" : "Music: ON" : lang === "zh" ? "音樂：關" : "Music: OFF" })]
+							className: "pointer-events-auto bg-black hover:bg-neutral-800 text-white font-bold text-base leading-none px-3.5 py-2 rounded-xl shadow-lg flex items-center gap-2 transition cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-amber-400",
+							children: [musicOn ? /* @__PURE__ */ import_jsx_runtime.jsx(Volume2, { className: "w-4 h-4 text-emerald-400 shrink-0" }) : /* @__PURE__ */ import_jsx_runtime.jsx(VolumeX, { className: "w-4 h-4 text-rose-400 shrink-0" }), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: musicOn ? lang === "zh" ? "音樂：開" : "Music: ON" : lang === "zh" ? "音樂：關" : "Music: OFF" })]
 						})
 					]
 				}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-					className: `absolute bottom-12 left-3 sm:left-5 z-20 flex-wrap items-center gap-2 pointer-events-auto ${screen === "FINISH" ? "hidden lg:flex" : "flex"}`,
+					className: "absolute bottom-12 left-5 z-20 flex flex-col items-start gap-2 pointer-events-auto",
 					children: [/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
 						type: "button",
 						"data-testid": "hud-levels-btn",
 						onClick: returnToPackSelect,
-						className: "bg-black/90 hover:bg-neutral-800 border border-white/15 text-white font-bold text-xs sm:text-base leading-none px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-xl transition shadow-lg cursor-pointer flex items-center gap-1.5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-amber-400",
+						className: "bg-black/90 hover:bg-neutral-800 border border-white/15 text-white font-bold text-sm leading-none px-3.5 py-2 rounded-xl transition shadow-lg cursor-pointer flex items-center gap-1.5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-amber-400",
+						children: [/* @__PURE__ */ import_jsx_runtime.jsx(LayoutGrid, { className: "w-4 h-4 text-amber-400 shrink-0" }), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: lang === "zh" ? "題號單" : "Levels" })]
+					}), /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+						type: "button",
+						"data-testid": "hud-home-btn",
+						onClick: returnToTitle,
+						className: "bg-black/90 hover:bg-neutral-800 border border-white/15 text-white font-bold text-sm leading-none px-3.5 py-2 rounded-xl transition shadow-lg cursor-pointer flex items-center gap-1.5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-amber-400",
+						children: [/* @__PURE__ */ import_jsx_runtime.jsx(House, { className: "w-4 h-4 text-cyan-400 shrink-0" }), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: lang === "zh" ? "主選單" : "Main Menu" })]
+					})]
+				})] }) : viewportInfo.kind === "landscape-compact" ? /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+					className: "pointer-events-none absolute top-2.5 bottom-2.5 left-2.5 z-10 flex flex-col justify-between items-start max-w-[116px] sm:max-w-[134px]",
+					children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+						className: "flex flex-col items-start gap-1.5",
+						children: [
+							/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+								"data-testid": "level-label",
+								className: "bg-black/90 text-white font-bold text-sm sm:text-base leading-none px-2.5 py-1.5 rounded-lg shadow-lg whitespace-nowrap",
+								style: { fontFamily: "Georgia, \"Times New Roman\", serif" },
+								children: ["Level ", levelIndex + 1]
+							}),
+							/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+								"data-testid": "timer-label",
+								className: "bg-black/90 text-white font-bold text-sm sm:text-base leading-none px-2.5 py-1.5 rounded-lg shadow-lg tabular-nums whitespace-nowrap",
+								style: { fontFamily: "Georgia, \"Times New Roman\", serif" },
+								children: [elapsedSec, " sec"]
+							}),
+							/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+								type: "button",
+								"data-testid": "ingame-music-toggle",
+								onClick: (e) => {
+									e.stopPropagation();
+									handleToggleMusic();
+									e.currentTarget.blur();
+								},
+								"aria-pressed": musicOn,
+								"aria-label": musicOn ? "關閉遊戲音樂" : "開啟遊戲音樂",
+								className: "pointer-events-auto bg-black/90 hover:bg-neutral-800 text-white font-bold text-xs leading-none px-2.5 py-1.5 rounded-lg shadow-lg flex items-center gap-1.5 transition cursor-pointer whitespace-nowrap",
+								children: [musicOn ? /* @__PURE__ */ import_jsx_runtime.jsx(Volume2, { className: "w-3.5 h-3.5 text-emerald-400 shrink-0" }) : /* @__PURE__ */ import_jsx_runtime.jsx(VolumeX, { className: "w-3.5 h-3.5 text-rose-400 shrink-0" }), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: musicOn ? "音樂：開" : "音樂：關" })]
+							})
+						]
+					}), screen === "PLAYING" && /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+						className: "pointer-events-auto flex flex-col items-start gap-1.5",
+						children: [/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+							type: "button",
+							"data-testid": "hud-levels-btn",
+							onClick: returnToPackSelect,
+							className: "bg-black/90 hover:bg-neutral-800 border border-white/15 text-white font-bold text-xs leading-none px-2.5 py-2 rounded-lg transition shadow-lg cursor-pointer flex items-center gap-1.5 whitespace-nowrap",
+							children: [/* @__PURE__ */ import_jsx_runtime.jsx(LayoutGrid, { className: "w-3.5 h-3.5 text-amber-400 shrink-0" }), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: lang === "zh" ? "題號單" : "Levels" })]
+						}), /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+							type: "button",
+							"data-testid": "hud-home-btn",
+							onClick: returnToTitle,
+							className: "bg-black/90 hover:bg-neutral-800 border border-white/15 text-white font-bold text-xs leading-none px-2.5 py-2 rounded-lg transition shadow-lg cursor-pointer flex items-center gap-1.5 whitespace-nowrap",
+							children: [/* @__PURE__ */ import_jsx_runtime.jsx(House, { className: "w-3.5 h-3.5 text-cyan-400 shrink-0" }), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: lang === "zh" ? "主選單" : "Main Menu" })]
+						})]
+					})]
+				}) : /* @__PURE__ */ import_jsx_runtime.jsxs(import_jsx_runtime.Fragment, { children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+					className: "pointer-events-none absolute top-2 inset-x-2.5 sm:inset-x-5 z-10 flex items-center justify-between gap-2",
+					children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+						className: "flex items-center gap-1.5 sm:gap-2 min-w-0",
+						children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+							"data-testid": "level-label",
+							className: "bg-black/90 text-white font-bold text-sm sm:text-lg leading-none px-2.5 py-2 sm:px-3.5 sm:py-2 rounded-xl shadow-lg whitespace-nowrap",
+							style: { fontFamily: "Georgia, \"Times New Roman\", serif" },
+							children: ["Level ", levelIndex + 1]
+						}), /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+							"data-testid": "timer-label",
+							className: "bg-black/90 text-white font-bold text-sm sm:text-lg leading-none px-2.5 py-2 sm:px-3.5 sm:py-2 rounded-xl shadow-lg tabular-nums whitespace-nowrap",
+							style: { fontFamily: "Georgia, \"Times New Roman\", serif" },
+							children: [elapsedSec, " sec"]
+						})]
+					}), /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+						type: "button",
+						"data-testid": "ingame-music-toggle",
+						onClick: (e) => {
+							e.stopPropagation();
+							handleToggleMusic();
+							e.currentTarget.blur();
+						},
+						"aria-pressed": musicOn,
+						"aria-label": musicOn ? "關閉遊戲音樂" : "開啟遊戲音樂",
+						className: "pointer-events-auto bg-black/90 hover:bg-neutral-800 text-white font-bold text-xs sm:text-sm leading-none px-2.5 py-2 sm:px-3.5 sm:py-2 rounded-xl shadow-lg flex items-center gap-1.5 transition cursor-pointer whitespace-nowrap shrink-0",
+						children: [musicOn ? /* @__PURE__ */ import_jsx_runtime.jsx(Volume2, { className: "w-3.5 h-3.5 sm:w-4 sm:h-4 text-emerald-400 shrink-0" }) : /* @__PURE__ */ import_jsx_runtime.jsx(VolumeX, { className: "w-3.5 h-3.5 sm:w-4 sm:h-4 text-rose-400 shrink-0" }), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: musicOn ? "音樂：開" : "音樂：關" })]
+					})]
+				}), screen === "PLAYING" && /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+					className: "pointer-events-none absolute bottom-2 inset-x-2.5 sm:inset-x-5 z-20 flex items-center justify-center gap-2.5",
+					children: [/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+						type: "button",
+						"data-testid": "hud-levels-btn",
+						onClick: returnToPackSelect,
+						className: "pointer-events-auto bg-black/90 hover:bg-neutral-800 border border-white/15 text-white font-bold text-xs sm:text-sm leading-none px-3.5 py-2.5 sm:px-4 rounded-xl transition shadow-lg cursor-pointer flex items-center gap-1.5 whitespace-nowrap",
 						children: [/* @__PURE__ */ import_jsx_runtime.jsx(LayoutGrid, { className: "w-3.5 h-3.5 sm:w-4 sm:h-4 text-amber-400 shrink-0" }), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: lang === "zh" ? "題號單" : "Levels" })]
 					}), /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
 						type: "button",
 						"data-testid": "hud-home-btn",
 						onClick: returnToTitle,
-						className: "bg-black/90 hover:bg-neutral-800 border border-white/15 text-white font-bold text-xs sm:text-base leading-none px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-xl transition shadow-lg cursor-pointer flex items-center gap-1.5 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-amber-400",
+						className: "pointer-events-auto bg-black/90 hover:bg-neutral-800 border border-white/15 text-white font-bold text-xs sm:text-sm leading-none px-3.5 py-2.5 sm:px-4 rounded-xl transition shadow-lg cursor-pointer flex items-center gap-1.5 whitespace-nowrap",
 						children: [/* @__PURE__ */ import_jsx_runtime.jsx(House, { className: "w-3.5 h-3.5 sm:w-4 sm:h-4 text-cyan-400 shrink-0" }), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: lang === "zh" ? "主選單" : "Main Menu" })]
 					})]
-				})] }),
+				})] }) }),
 				screen === "FINISH" && finishSnapshot && /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 					"data-testid": "finish-panel",
 					role: "region",
 					"aria-label": lang === "zh" ? "關卡完成" : "Level Complete",
-					className: "animate-finish-in pointer-events-auto absolute z-20 bottom-11 inset-x-3 sm:inset-x-auto sm:left-1/2 sm:-translate-x-1/2 sm:w-[360px] lg:left-auto lg:translate-x-0 lg:right-5 lg:bottom-8 lg:w-[276px] bg-black/92 border border-white/20 rounded-2xl px-4 py-3 lg:px-5 lg:py-5 shadow-2xl flex flex-col items-center gap-2 lg:gap-4",
+					className: `animate-finish-in pointer-events-auto absolute z-20 bg-black/92 border border-white/20 rounded-2xl shadow-2xl flex flex-col items-center ${viewportInfo.kind === "desktop" ? "right-5 bottom-8 w-[276px] px-5 py-5 gap-4" : viewportInfo.kind === "landscape-compact" ? "right-2.5 top-1/2 -translate-y-1/2 w-[202px] sm:w-[224px] px-3 py-3 gap-2" : "bottom-2 inset-x-2.5 sm:inset-x-auto sm:left-1/2 sm:-translate-x-1/2 sm:w-[360px] px-3.5 py-2.5 sm:px-4 sm:py-3 gap-1.5 sm:gap-2"}`,
 					children: [
 						/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 							className: "text-center",
 							children: [/* @__PURE__ */ import_jsx_runtime.jsx("div", {
-								className: "text-white font-bold text-2xl md:text-3xl leading-tight",
+								className: `text-white font-bold leading-tight ${viewportInfo.kind === "desktop" ? "text-3xl" : viewportInfo.kind === "landscape-compact" ? "text-lg sm:text-xl" : "text-xl sm:text-2xl"}`,
 								style: { fontFamily: lang === "zh" ? "\"Noto Sans TC\", \"PingFang TC\", \"Microsoft JhengHei\", sans-serif" : "Georgia, \"Times New Roman\", serif" },
 								children: lang === "zh" ? "過關成功！" : "Well done!"
 							}), /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-								className: "text-xs text-white/70 mt-0.5 tabular-nums",
+								className: "text-[11px] sm:text-xs text-white/70 mt-0.5 tabular-nums",
 								children: lang === "zh" ? `第 ${finishSnapshot.levelIndex + 1} 關 · 耗時 ${Math.round(finishSnapshot.seconds)} 秒` : `Level ${finishSnapshot.levelIndex + 1} · ${Math.round(finishSnapshot.seconds)}s`
 							})]
 						}),
 						/* @__PURE__ */ import_jsx_runtime.jsx("div", {
 							"data-testid": "finish-stars",
 							"data-stars": finishSnapshot.stars,
-							className: "flex items-center justify-center gap-3 md:gap-4",
+							className: `flex items-center justify-center ${viewportInfo.kind === "desktop" ? "gap-4" : "gap-2.5 sm:gap-3"}`,
 							children: [
 								0,
 								1,
 								2
 							].map((idx) => {
 								const earned = idx < finishSnapshot.stars;
+								const starPx = viewportInfo.kind === "desktop" ? 46 : viewportInfo.kind === "landscape-compact" ? 32 : viewportInfo.isPhoneWidth ? 34 : 40;
 								return /* @__PURE__ */ import_jsx_runtime.jsx("div", {
 									className: earned ? "animate-star-pop" : "",
 									style: earned ? { animationDelay: `${.45 + idx * .45}s` } : void 0,
 									children: /* @__PURE__ */ import_jsx_runtime.jsx(StarIcon, {
 										filled: earned,
-										size: 46
+										size: starPx
 									})
 								}, idx);
 							})
 						}),
 						/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-							className: "flex items-center justify-center gap-3.5 md:gap-4 pt-0.5",
+							className: `flex items-center justify-center pt-0.5 ${viewportInfo.kind === "desktop" ? "gap-4" : "gap-2.5 sm:gap-3.5"}`,
 							children: [
 								/* @__PURE__ */ import_jsx_runtime.jsx("button", {
 									type: "button",
 									onClick: returnToPackSelect,
 									"aria-label": "Back to level select",
 									title: lang === "zh" ? "返回選關" : "Levels",
-									className: "w-12 h-12 md:w-14 md:h-14 rounded-xl bg-gradient-to-b from-amber-300 via-amber-400 to-amber-600 border-2 border-amber-900 shadow-lg flex items-center justify-center text-neutral-950 hover:brightness-110 hover:scale-105 active:scale-95 transition cursor-pointer",
-									children: /* @__PURE__ */ import_jsx_runtime.jsx(ArrowLeft, { className: "w-6 h-6 md:w-7 md:h-7 stroke-[2.8]" })
+									className: `rounded-xl bg-gradient-to-b from-amber-300 via-amber-400 to-amber-600 border-2 border-amber-900 shadow-lg flex items-center justify-center text-neutral-950 hover:brightness-110 hover:scale-105 active:scale-95 transition cursor-pointer ${viewportInfo.kind === "desktop" ? "w-14 h-14" : viewportInfo.kind === "landscape-compact" ? "w-10 h-10" : "w-11 h-11 sm:w-12 sm:h-12"}`,
+									children: /* @__PURE__ */ import_jsx_runtime.jsx(ArrowLeft, { className: viewportInfo.kind === "desktop" ? "w-7 h-7 stroke-[2.8]" : "w-5 h-5 sm:w-6 sm:h-6 stroke-[2.8]" })
 								}),
 								/* @__PURE__ */ import_jsx_runtime.jsx("button", {
 									type: "button",
 									onClick: () => startLevel(finishSnapshot.packIndex, finishSnapshot.levelIndex),
 									"aria-label": "Restart level",
 									title: lang === "zh" ? "重新挑戰" : "Restart",
-									className: "w-12 h-12 md:w-14 md:h-14 rounded-xl bg-gradient-to-b from-amber-300 via-amber-400 to-amber-600 border-2 border-amber-900 shadow-lg flex items-center justify-center text-neutral-950 hover:brightness-110 hover:scale-105 active:scale-95 transition cursor-pointer",
-									children: /* @__PURE__ */ import_jsx_runtime.jsx(RotateCw, { className: "w-6 h-6 md:w-7 md:h-7 stroke-[2.8]" })
+									className: `rounded-xl bg-gradient-to-b from-amber-300 via-amber-400 to-amber-600 border-2 border-amber-900 shadow-lg flex items-center justify-center text-neutral-950 hover:brightness-110 hover:scale-105 active:scale-95 transition cursor-pointer ${viewportInfo.kind === "desktop" ? "w-14 h-14" : viewportInfo.kind === "landscape-compact" ? "w-10 h-10" : "w-11 h-11 sm:w-12 sm:h-12"}`,
+									children: /* @__PURE__ */ import_jsx_runtime.jsx(RotateCw, { className: viewportInfo.kind === "desktop" ? "w-7 h-7 stroke-[2.8]" : "w-5 h-5 sm:w-6 sm:h-6 stroke-[2.8]" })
 								}),
 								/* @__PURE__ */ import_jsx_runtime.jsx("button", {
 									type: "button",
@@ -17125,22 +17537,22 @@
 									},
 									"aria-label": "Next level",
 									title: lang === "zh" ? "下一關" : "Next Level",
-									className: "w-12 h-12 md:w-14 md:h-14 rounded-xl bg-gradient-to-b from-amber-300 via-amber-400 to-amber-600 border-2 border-amber-900 shadow-lg flex items-center justify-center text-neutral-950 hover:brightness-110 hover:scale-105 active:scale-95 transition cursor-pointer",
-									children: /* @__PURE__ */ import_jsx_runtime.jsx(ArrowRight, { className: "w-6 h-6 md:w-7 md:h-7 stroke-[2.8]" })
+									className: `rounded-xl bg-gradient-to-b from-amber-300 via-amber-400 to-amber-600 border-2 border-amber-900 shadow-lg flex items-center justify-center text-neutral-950 hover:brightness-110 hover:scale-105 active:scale-95 transition cursor-pointer ${viewportInfo.kind === "desktop" ? "w-14 h-14" : viewportInfo.kind === "landscape-compact" ? "w-10 h-10" : "w-11 h-11 sm:w-12 sm:h-12"}`,
+									children: /* @__PURE__ */ import_jsx_runtime.jsx(ArrowRight, { className: viewportInfo.kind === "desktop" ? "w-7 h-7 stroke-[2.8]" : "w-5 h-5 sm:w-6 sm:h-6 stroke-[2.8]" })
 								})
 							]
 						}),
 						/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-							className: "w-full pt-2 border-t border-white/15 flex items-center justify-center gap-2",
+							className: "w-full pt-1.5 sm:pt-2 border-t border-white/15 flex items-center justify-center gap-2",
 							children: [/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
 								type: "button",
 								onClick: returnToPackSelect,
-								className: "flex-1 py-1.5 px-2.5 bg-white/10 hover:bg-white/20 text-amber-200 rounded-lg text-xs font-semibold transition cursor-pointer flex items-center justify-center gap-1 whitespace-nowrap",
+								className: "flex-1 py-1.5 px-2 bg-white/10 hover:bg-white/20 text-amber-200 rounded-lg text-xs font-semibold transition cursor-pointer flex items-center justify-center gap-1 whitespace-nowrap",
 								children: [/* @__PURE__ */ import_jsx_runtime.jsx(LayoutGrid, { className: "w-3.5 h-3.5 shrink-0" }), lang === "zh" ? "題號單" : "Levels"]
 							}), /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
 								type: "button",
 								onClick: returnToTitle,
-								className: "flex-1 py-1.5 px-2.5 bg-white/10 hover:bg-white/20 text-cyan-200 rounded-lg text-xs font-semibold transition cursor-pointer flex items-center justify-center gap-1 whitespace-nowrap",
+								className: "flex-1 py-1.5 px-2 bg-white/10 hover:bg-white/20 text-cyan-200 rounded-lg text-xs font-semibold transition cursor-pointer flex items-center justify-center gap-1 whitespace-nowrap",
 								children: [/* @__PURE__ */ import_jsx_runtime.jsx(House, { className: "w-3.5 h-3.5 shrink-0" }), lang === "zh" ? "主選單" : "Main Menu"]
 							})]
 						})
@@ -17584,7 +17996,7 @@
 	// src/components/Modals.tsx
 	function RulesModal({ lang, onGoHome, onGoLevelList, onClose }) {
 		return /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-			className: "fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-4",
+			className: "fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-2.5 sm:p-4",
 			role: "dialog",
 			"aria-modal": "true",
 			"aria-labelledby": "rules-modal-title",
@@ -17592,7 +18004,7 @@
 				if (e.target === e.currentTarget) onClose();
 			},
 			children: /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-				className: "relative bg-neutral-900 border border-white/20 rounded-2xl max-w-lg w-full p-6 shadow-2xl text-left flex flex-col gap-5 max-h-[90vh] overflow-y-auto",
+				className: "relative bg-neutral-900 border border-white/20 rounded-2xl max-w-lg w-full p-4 sm:p-6 shadow-2xl text-left flex flex-col gap-4 sm:gap-5 max-h-[92dvh] overflow-y-auto",
 				children: [
 					/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 						className: "flex items-center justify-between border-b border-white/10 pb-3",
@@ -17884,7 +18296,7 @@
 		];
 		const selectedWsPack = PACK_DEFINITIONS[wsPackIndex] ?? PACK_DEFINITIONS[0];
 		return /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-			className: "fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-4",
+			className: "fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-2.5 sm:p-4",
 			role: "dialog",
 			"aria-modal": "true",
 			"aria-labelledby": "packs-modal-title",
@@ -17892,7 +18304,7 @@
 				if (e.target === e.currentTarget) onClose();
 			},
 			children: /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-				className: "relative bg-neutral-900 border border-white/20 rounded-2xl max-w-xl w-full p-6 shadow-2xl text-left flex flex-col gap-5 max-h-[90vh] overflow-y-auto",
+				className: "relative bg-neutral-900 border border-white/20 rounded-2xl max-w-xl w-full p-4 sm:p-6 shadow-2xl text-left flex flex-col gap-4 sm:gap-5 max-h-[92dvh] overflow-y-auto",
 				children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 					className: "flex items-center justify-between gap-2 border-b border-white/10 pb-3",
 					children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
@@ -18255,18 +18667,39 @@
 		});
 	}
 	// src/App.tsx
+	function detectCompactViewport() {
+		if (typeof window === "undefined") return false;
+		return window.innerWidth < 1024 || window.innerHeight < 640;
+	}
 	function App() {
 		const [isFullscreen, setIsFullscreen] = import_react.useState(false);
 		const [showRules, setShowRules] = import_react.useState(false);
 		const [showPacks, setShowPacks] = import_react.useState(false);
-		const [barCollapsed, setBarCollapsed] = import_react.useState(false);
+		const [isCompactViewport, setIsCompactViewport] = import_react.useState(() => detectCompactViewport());
+		const [barCollapsed, setBarCollapsed] = import_react.useState(() => detectCompactViewport());
 		const [lang] = import_react.useState("zh");
 		const [gameKey, setGameKey] = import_react.useState(0);
 		const [progress, setProgress] = import_react.useState(() => loadUserProgress());
 		const [externalNavRequest, setExternalNavRequest] = import_react.useState(null);
 		const [audioUnlocked, setAudioUnlocked] = import_react.useState(false);
 		const [musicOn, setMusicOn] = import_react.useState(() => soundEngine.isMusicEnabled());
+		const [gameScreen, setGameScreen] = import_react.useState("TITLE");
 		const rootRef = import_react.useRef(null);
+		import_react.useEffect(() => {
+			const onResize = () => {
+				const compact = detectCompactViewport();
+				setIsCompactViewport((prev) => {
+					if (prev !== compact) setBarCollapsed(compact);
+					return compact;
+				});
+			};
+			window.addEventListener("resize", onResize);
+			window.addEventListener("orientationchange", onResize);
+			return () => {
+				window.removeEventListener("resize", onResize);
+				window.removeEventListener("orientationchange", onResize);
+			};
+		}, []);
 		import_react.useEffect(() => {
 			return soundEngine.subscribe(() => {
 				setMusicOn(soundEngine.isMusicEnabled());
@@ -18355,6 +18788,12 @@
 		const handleSelectPackFromModal = import_react.useCallback((packIndex) => {
 			handleGoLevelList(packIndex);
 		}, [handleGoLevelList]);
+		const handleAudioToggle = import_react.useCallback(() => {
+			if (!soundEngine.isUnlocked()) {
+				soundEngine.unlock();
+				setAudioUnlocked(true);
+			} else soundEngine.toggleMusic();
+		}, []);
 		return /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 			ref: rootRef,
 			className: "relative w-screen h-full min-h-0 bg-black text-white overflow-hidden select-none flex flex-col font-sans",
@@ -18367,18 +18806,14 @@
 						progress,
 						externalNavRequest,
 						onLevelComplete: handleLevelComplete,
-						onAudioActivated: () => setAudioUnlocked(true)
-					}, gameKey), /* @__PURE__ */ import_jsx_runtime.jsx("div", {
+						onAudioActivated: () => setAudioUnlocked(true),
+						onScreenChange: setGameScreen
+					}, gameKey), !isCompactViewport && /* @__PURE__ */ import_jsx_runtime.jsx("div", {
 						className: "absolute bottom-3 left-3 z-20 pointer-events-auto",
 						children: /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
 							type: "button",
 							"data-testid": "audio-status-badge",
-							onClick: () => {
-								if (!soundEngine.isUnlocked()) {
-									soundEngine.unlock();
-									setAudioUnlocked(true);
-								} else soundEngine.toggleMusic();
-							},
+							onClick: handleAudioToggle,
 							"aria-label": !audioUnlocked ? lang === "zh" ? "點擊啟用音效（音樂預設關閉）" : "Click to enable SFX (music off by default)" : musicOn ? lang === "zh" ? "點擊關閉音樂" : "Click to mute music" : lang === "zh" ? "點擊開啟音樂" : "Click to unmute music",
 							className: "bg-black/70 hover:bg-black/85 border border-white/15 rounded-lg px-2.5 py-1 text-[11px] text-white/80 flex items-center gap-1.5 transition cursor-pointer",
 							children: [musicOn ? /* @__PURE__ */ import_jsx_runtime.jsx(Volume2, { className: "w-3.5 h-3.5 text-emerald-400 shrink-0" }) : /* @__PURE__ */ import_jsx_runtime.jsx(VolumeX, { className: "w-3.5 h-3.5 text-amber-400 shrink-0" }), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: !audioUnlocked ? /* @__PURE__ */ import_jsx_runtime.jsxs(import_jsx_runtime.Fragment, { children: [lang === "zh" ? "音效：開 · 音樂：關" : "SFX: ON · Music: OFF", /* @__PURE__ */ import_jsx_runtime.jsx("span", {
@@ -18394,12 +18829,62 @@
 						})
 					})]
 				}),
-				!isFullscreen && /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+				!isFullscreen && (isCompactViewport ? /* @__PURE__ */ import_jsx_runtime.jsx("div", {
+					"data-testid": "compact-bottom-bar",
+					className: "relative z-20 shrink-0 w-full bg-neutral-950/95 border-t border-white/15 px-2.5 pb-[env(safe-area-inset-bottom)]",
+					children: barCollapsed ? /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+						className: "h-8 flex items-center justify-between gap-2",
+						children: [/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+							type: "button",
+							"data-testid": "audio-status-badge",
+							onClick: handleAudioToggle,
+							"aria-label": musicOn ? "點擊關閉音樂" : "點擊開啟音樂",
+							className: "text-[11px] text-white/75 hover:text-white flex items-center gap-1 px-1.5 py-1 rounded transition cursor-pointer whitespace-nowrap",
+							children: [musicOn ? /* @__PURE__ */ import_jsx_runtime.jsx(Volume2, { className: "w-3.5 h-3.5 text-emerald-400 shrink-0" }) : /* @__PURE__ */ import_jsx_runtime.jsx(VolumeX, { className: "w-3.5 h-3.5 text-amber-400 shrink-0" }), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: gameScreen === "PLAYING" || gameScreen === "FINISH" ? musicOn ? "音樂開" : "音樂關" : musicOn ? "音效開 · 音樂開" : "音效開 · 音樂關" })]
+						}), /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+							type: "button",
+							onClick: () => setBarCollapsed(false),
+							className: "text-[11px] text-white/80 hover:text-white bg-white/8 hover:bg-white/15 border border-white/15 rounded-md px-2.5 py-0.5 flex items-center gap-1 transition cursor-pointer whitespace-nowrap",
+							children: [/* @__PURE__ */ import_jsx_runtime.jsx(ChevronUp, { className: "w-3 h-3 shrink-0" }), lang === "zh" ? "規則・關卡・全螢幕" : "Menu"]
+						})]
+					}) : /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+						className: "py-2 flex items-center justify-between gap-2",
+						children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
+							className: "flex items-center gap-1.5 sm:gap-2 overflow-x-auto no-scrollbar",
+							children: [
+								/* @__PURE__ */ import_jsx_runtime.jsx("button", {
+									type: "button",
+									onClick: () => setShowRules(true),
+									className: "px-2.5 py-1.5 bg-white/10 hover:bg-white/20 text-white rounded text-[13px] sm:text-[14px] leading-none font-medium transition cursor-pointer whitespace-nowrap",
+									children: lang === "zh" ? "規則指南" : "Rules"
+								}),
+								/* @__PURE__ */ import_jsx_runtime.jsx("button", {
+									type: "button",
+									onClick: () => setShowPacks(true),
+									className: "px-2.5 py-1.5 bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 border border-amber-500/30 rounded text-[13px] sm:text-[14px] leading-none font-medium transition cursor-pointer whitespace-nowrap",
+									children: lang === "zh" ? "關卡情報" : "Packs"
+								}),
+								/* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+									type: "button",
+									onClick: toggleFullscreen,
+									className: "px-2.5 py-1.5 bg-cyan-600/30 hover:bg-cyan-600/40 text-cyan-200 border border-cyan-500/30 rounded text-[13px] sm:text-[14px] leading-none font-medium transition cursor-pointer flex items-center gap-1 whitespace-nowrap",
+									children: [/* @__PURE__ */ import_jsx_runtime.jsx(Maximize2, { className: "w-3.5 h-3.5 shrink-0" }), lang === "zh" ? "全螢幕" : "Full"]
+								})
+							]
+						}), /* @__PURE__ */ import_jsx_runtime.jsxs("button", {
+							type: "button",
+							onClick: () => setBarCollapsed(true),
+							"aria-label": lang === "zh" ? "收起資訊欄" : "Hide Bar",
+							className: "shrink-0 px-2 py-1.5 bg-white/10 hover:bg-white/20 text-white/80 hover:text-white rounded text-xs flex items-center gap-1 transition cursor-pointer whitespace-nowrap",
+							children: [/* @__PURE__ */ import_jsx_runtime.jsx(ChevronDown, { className: "w-3.5 h-3.5 shrink-0" }), /* @__PURE__ */ import_jsx_runtime.jsx("span", { children: lang === "zh" ? "收起" : "Hide" })]
+						})]
+					})
+				}) : /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 					className: `relative z-20 w-full bg-neutral-950/95 border-t border-white/15 px-4 transition-all duration-300 flex flex-col justify-center ${barCollapsed ? "h-6 py-0" : "h-[84px] py-2"}`,
 					children: [/* @__PURE__ */ import_jsx_runtime.jsx("button", {
 						type: "button",
 						onClick: () => setBarCollapsed((v) => !v),
-						className: "absolute -top-6 right-3 sm:right-auto sm:left-1/2 sm:-translate-x-1/2 bg-neutral-900 border-t border-x border-white/20 text-white/70 hover:text-white px-3 py-0.5 rounded-t-md text-[10px] flex items-center gap-1 cursor-pointer transition shadow-lg whitespace-nowrap",
+						className: "absolute -top-6 left-1/2 -translate-x-1/2 bg-neutral-900 border-t border-x border-white/20 text-white/70 hover:text-white px-3 py-0.5 rounded-t-md text-[10px] flex items-center gap-1 cursor-pointer transition shadow-lg whitespace-nowrap",
 						children: barCollapsed ? /* @__PURE__ */ import_jsx_runtime.jsxs(import_jsx_runtime.Fragment, { children: [/* @__PURE__ */ import_jsx_runtime.jsx(ChevronUp, { className: "w-3 h-3" }), lang === "zh" ? "展開資訊欄" : "Show Bar"] }) : /* @__PURE__ */ import_jsx_runtime.jsxs(import_jsx_runtime.Fragment, { children: [/* @__PURE__ */ import_jsx_runtime.jsx(ChevronDown, { className: "w-3 h-3" }), lang === "zh" ? "收起資訊欄" : "Hide Bar"] })
 					}), !barCollapsed && /* @__PURE__ */ import_jsx_runtime.jsxs("div", {
 						className: "max-w-6xl mx-auto w-full flex items-center justify-between gap-4",
@@ -18433,7 +18918,7 @@
 							]
 						})]
 					})]
-				}),
+				})),
 				showRules && /* @__PURE__ */ import_jsx_runtime.jsx(RulesModal, {
 					lang,
 					onGoHome: handleGoHome,
